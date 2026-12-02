@@ -1,0 +1,328 @@
+[
+  {
+    "madhhab": "shafii",
+    "title": "Shafi'i Epistemic Authority & Tarjih Hierarchy",
+    "summary": "Post-classical Shafi'i tarjih flows from Imam al-Shafi'i's Qaul Jadid through the joint verification of al-Rafi'i and al-Nawawi (al-Shaykhan), and onward to the 10th-century commentators on Minhaj al-Thalibin — with well-documented regional preferences between Ibn Hajar al-Haytami and Shams al-Din al-Ramli.",
+    "tiers": [
+      {
+        "rank": 1,
+        "label": "Tier 1 — Consensus of al-Shaykhan (al-Nawawi & al-Rafi'i)",
+        "label_ar": "ما اتفق عليه الشيخان (النووي والرافعي)",
+        "description": "What al-Nawawi and al-Rafi'i agree upon in al-Minhaj, al-Rawdhah, and al-Muharrar is the undisputed baseline mu'tamad unless explicitly overturned by late muhaqqiqin consensus.",
+        "key_book_uris": [
+          "turath:minhaj-al-talibin",
+          "turath:rawdhat-al-talibin",
+          "turath:al-muharrar"
+        ]
+      },
+      {
+        "rank": 2,
+        "label": "Tier 2 — Imam al-Nawawi alone when diverging from al-Rafi'i",
+        "label_ar": "انفراد الإمام النووي عند الاختلاف",
+        "description": "When al-Nawawi and al-Rafi'i differ, al-Nawawi's tarjih takes precedence; within al-Nawawi's own works, Tahqiq > Majmu' > Tanqih > Rawdhah > Minhaj (for substantive verification order, with Minhaj anchoring teaching).",
+        "key_book_uris": [
+          "turath:al-majmu",
+          "turath:rawdhat-al-talibin",
+          "turath:minhaj-al-talibin"
+        ]
+      },
+      {
+        "rank": 3,
+        "label": "Tier 3 — Consensus of Late Muhaqqiqin (Ibn Hajar & al-Ramli)",
+        "label_ar": "اتفاق المحققين (ابن حجر الهيتمي والشمس الرملي)",
+        "description": "Where neither al-Shaykhan resolved a point or later commentators verified it, the agreement of Tuhfat al-Muhtaj and Nihayat al-Muhtaj (alongside al-Khatib al-Shirbini and Zakariyya al-Ansari) is authoritative.",
+        "key_book_uris": [
+          "turath:tuhfat-al-muhtaj",
+          "turath:nihayat-al-muhtaj",
+          "turath:mughni-al-muhtaj",
+          "turath:fath-al-wahhab"
+        ]
+      },
+      {
+        "rank": 4,
+        "label": "Tier 4 — Authoritative Glosses (Hawasyi) & Regional Primers",
+        "label_ar": "الحواشي المعتمدة والكتب المتداولة",
+        "description": "Glossators reconcile divergences between Ibn Hajar and al-Ramli and trace practical fatwa outcomes across Hijaz, Egypt, and Nusantara curricula.",
+        "key_book_uris": [
+          "turath:hashiyat-al-syarwani",
+          "turath:hashiyat-al-syabramallisi",
+          "turath:ianat-al-talibin",
+          "turath:hashiyat-al-bajuri"
+        ]
+      }
+    ],
+    "regional_conventions": [
+      {
+        "region": "Hijaz, Hadramaut, Yemen, Levant, & Nusantara (Indonesia/Malaysia)",
+        "preferred_authority": "Ibn Hajar al-Haytami (Tuhfat al-Muhtaj)",
+        "preferred_book_uris": [
+          "turath:tuhfat-al-muhtaj",
+          "turath:fath-al-muin",
+          "turath:ianat-al-talibin"
+        ],
+        "note": "As documented in al-Fawa'id al-Makkiyyah, scholars of Makkah, Hadramaut, and Southeast Asia treat Ibn Hajar's Tuhfat al-Muhtaj as primary when he and al-Ramli diverge, alongside Fath al-Mu'in."
+      },
+      {
+        "region": "Egypt (Al-Azhar)",
+        "preferred_authority": "Shams al-Din al-Ramli (Nihayat al-Muhtaj)",
+        "preferred_book_uris": [
+          "turath:nihayat-al-muhtaj",
+          "turath:hashiyat-al-syabramallisi",
+          "turath:hashiyat-al-bajuri"
+        ],
+        "note": "Egyptian Azhari jurists generally give priority to Shams al-Din al-Ramli's Nihayat al-Muhtaj because it was reviewed before hundreds of scholars in Cairo."
+      }
+    ],
+    "tie_breaking_rules": [
+      "Qaul Jadid (Egypt) supersedes Qaul Qadim (Baghdad) except in a limited set of enumerated questions.",
+      "Terminological ranking in Minhaj al-Thalibin: al-azhhar > al-masyhur (two+ aqwal of al-Shafi'i); al-ashah > al-shahih (wujuh of companions); al-madzhab indicates consensus after internal weighting.",
+      "If both Tuhfah and Nihayah differ, muftis follow their regional tradition (Ibn Hajar in Hijaz/Nusantara, al-Ramli in Egypt) unless one explicitly contradicts al-Shaykhan."
+    ],
+    "sources": [
+      { "bib_id": "saqqaf-fawaid-makkiyyah" },
+      { "bib_id": "qawasimi-madkhal-shafii" }
+    ]
+  },
+  {
+    "madhhab": "hanafi",
+    "title": "Hanafi Epistemic Authority & Tarjih Hierarchy",
+    "summary": "Hanafi tarjih is anchored by the distinction between Zahir al-Riwayah (transmitted in Muhammad al-Shaybani's six core works) and Nawadir, filtered through the canonical textbooks (al-Mutun al-Mu'tabarah) and culminating in Ibn 'Abidin's Radd al-Muhtar.",
+    "tiers": [
+      {
+        "rank": 1,
+        "label": "Tier 1 — Zahir al-Riwayah (Six Books of al-Shaybani & al-Kafi)",
+        "label_ar": "ظاهر الرواية (كتب محمد بن الحسن والكافي والمبسوط)",
+        "description": "Primary authoritative legal corpus of Abu Hanifah, Abu Yusuf, and Muhammad al-Shaybani preserved in al-Ashl, al-Jami' al-Shaghir, and al-Kafi / al-Mabsuth.",
+        "key_book_uris": [
+          "turath:al-ashl",
+          "turath:al-jami-al-shaghir",
+          "turath:al-kafi-hakim-shahid",
+          "turath:al-mabsuth-sarakhsi"
+        ]
+      },
+      {
+        "rank": 2,
+        "label": "Tier 2 — Al-Mutun al-Mu'tabarah (Canonical Authoritative Epitomes)",
+        "label_ar": "المتون المعتبرة (القدوري، بداية المبتدي، الكنز، المختار، تنوير الأبصار)",
+        "description": "Concise texts explicitly composed to codify the settled Zahir al-Riwayah fatwa position.",
+        "key_book_uris": [
+          "turath:mukhtashar-al-quduri",
+          "turath:bidayat-al-mubtadi",
+          "turath:kanz-al-daqaiq",
+          "turath:tanwir-al-abshar"
+        ]
+      },
+      {
+        "rank": 3,
+        "label": "Tier 3 — Classical Grand Commentaries (Shuruh)",
+        "label_ar": "الشروح الكبرى (الهداية، البدائع، فتح القدير، البحر الرائق، الدر المختار)",
+        "description": "Major commentaries providing legal reasoning, hadith verification, and post-classical fatwa adjustments.",
+        "key_book_uris": [
+          "turath:al-hidayah",
+          "turath:badai-al-shanai",
+          "turath:fath-al-qadir",
+          "turath:al-bahr-al-raiq",
+          "turath:al-durr-al-mukhtar"
+        ]
+      },
+      {
+        "rank": 4,
+        "label": "Tier 4 — Late Mu'tamad Verification & Fatwa Compendia",
+        "label_ar": "تحقيق المتأخرين والفتاوى المعتمدة (رد المحتار والفتاوى الهندية)",
+        "description": "Ibn 'Abidin's Radd al-Muhtar is the supreme late reference verifying earlier commentators, supplemented by al-Fatawa al-Hindiyyah and Taqrirat al-Rafi'i.",
+        "key_book_uris": [
+          "turath:radd-al-muhtar",
+          "turath:al-fatawa-al-hindiyyah",
+          "turath:taqrirat-al-rafii"
+        ]
+      }
+    ],
+    "regional_conventions": [
+      {
+        "region": "Levant, Ottoman Realm, & Egypt",
+        "preferred_authority": "Ibn 'Abidin (Radd al-Muhtar)",
+        "preferred_book_uris": [
+          "turath:radd-al-muhtar",
+          "turath:al-durr-al-mukhtar",
+          "turath:taqrirat-al-rafii"
+        ],
+        "note": "Ottoman, Levantine, and Egyptian Hanafi muftis rely directly on Radd al-Muhtar following the rules of 'Uqud Rasm al-Mufti."
+      },
+      {
+        "region": "South Asia (Deoband / Indian Subcontinent)",
+        "preferred_authority": "Radd al-Muhtar + al-Fatawa al-Hindiyyah + al-Hidayah",
+        "preferred_book_uris": [
+          "turath:radd-al-muhtar",
+          "turath:al-fatawa-al-hindiyyah",
+          "turath:al-hidayah"
+        ],
+        "note": "South Asian Hanafi seminaries pair al-Hidayah and al-Fatawa al-Hindiyyah with Ibn 'Abidin's Radd al-Muhtar for fatwa issuance."
+      }
+    ],
+    "tie_breaking_rules": [
+      "Zahir al-Riwayah takes precedence over Nawadir unless late jurists expressly issued fatwa on a minority/companion view out of public necessity (darurah).",
+      "When Abu Hanifah and al-Shahiban diverge, the Mufti ordinarily follows Abu Hanifah in 'ibadat, though in judicial/transactional cases later jurists occasionally adopt al-Shahiban or Abu Yusuf (e.g. Istishna' / muzara'ah / some testimony rules).",
+      "Explicit statements in al-Mutun al-Mu'tabarah prevail over isolated rulings in unverified fatawa collections."
+    ],
+    "sources": [
+      { "bib_id": "ibn-abidin-rasm-mufti" },
+      { "bib_id": "zarqa-madkhal-fiqhi" }
+    ]
+  },
+  {
+    "madhhab": "maliki",
+    "title": "Maliki Epistemic Authority & Tarjih Hierarchy",
+    "summary": "Maliki authority radiates from al-Muwaththa' and Sahnun's al-Mudawwanah through Ibn Abi Zayd and Ibn al-Hajib into Mukhtashar Khalil, whose terminology (al-masyhur / al-rajih) is settled by al-Hattab, al-Kharashi, al-Dardir, and al-Dasuqi.",
+    "tiers": [
+      {
+        "rank": 1,
+        "label": "Tier 1 — Primary Mothers of the School (al-Mudawwanah & al-Muwaththa')",
+        "label_ar": "الأمهات الأولى (الموطأ والمدونة الكبرى)",
+        "description": "Direct transmissions of Imam Malik's legal rulings and Medinan practice, anchored by Ibn al-Qasim's reports in al-Mudawwanah.",
+        "key_book_uris": [
+          "turath:al-mudawwanah",
+          "turath:al-muwaththa"
+        ]
+      },
+      {
+        "rank": 2,
+        "label": "Tier 2 — Classical Epitomes & Fatwa Anthologies",
+        "label_ar": "المختصرات المتقدمة (الرسالة، الكافي، جامع الأمهات)",
+        "description": "Early authoritative summaries synthesizing Iraqi, Andalusian, and North African Maliki transmissions prior to Khalil.",
+        "key_book_uris": [
+          "turath:risalah-ibn-abi-zaid",
+          "turath:al-kafi-ibn-abd-al-barr",
+          "turath:jami-al-ummahat"
+        ]
+      },
+      {
+        "rank": 3,
+        "label": "Tier 3 — Mukhtashar Khalil & Grand Commentaries",
+        "label_ar": "مختصر خليل وشروحه المعتمدة",
+        "description": "Khalil ibn Ishaq codified what had become al-masyhur; subsequent commentators weighed his exact wording against earlier mothers.",
+        "key_book_uris": [
+          "turath:mukhtashar-khalil",
+          "turath:mawahib-al-jalil",
+          "turath:al-taj-wa-al-iklil",
+          "turath:syarh-al-kharasyi"
+        ]
+      },
+      {
+        "rank": 4,
+        "label": "Tier 4 — Late Egyptian & Azhari Operative Mu'tamad (al-Dardir & al-Dasuqi)",
+        "label_ar": "تحقيق الدردير وحاشية الدسوقي",
+        "description": "Al-Dardir's al-Syarh al-Kabir with al-Dasuqi's gloss and al-Syarh al-Shaghir with al-Sawi's gloss constitute the operative late fatwa standard.",
+        "key_book_uris": [
+          "turath:al-syarh-al-kabir-dardir",
+          "turath:hashiyat-al-dasuqi",
+          "turath:al-syarh-al-shaghir",
+          "turath:bulghat-al-salik"
+        ]
+      }
+    ],
+    "regional_conventions": [
+      {
+        "region": "Egypt & Eastern Maliki Scholarship (Al-Azhar)",
+        "preferred_authority": "Al-Dardir & Hashiyat al-Dasuqi",
+        "preferred_book_uris": [
+          "turath:al-syarh-al-kabir-dardir",
+          "turath:hashiyat-al-dasuqi",
+          "turath:syarh-al-kharasyi"
+        ],
+        "note": "Al-Azhar's Maliki tradition anchors operative mu'tamad on al-Dasuqi's gloss over al-Dardir's al-Syarh al-Kabir."
+      },
+      {
+        "region": "Maghrib (Morocco / Fez) & West Africa",
+        "preferred_authority": "Ibn 'Ashir (al-Mursyid al-Mu'in), al-Risalah, & Mukhtashar Khalil + al-Mi'yar",
+        "preferred_book_uris": [
+          "turath:al-mursyid-al-muin",
+          "turath:risalah-ibn-abi-zaid",
+          "turath:mukhtashar-khalil",
+          "turath:al-miyar-al-murib"
+        ],
+        "note": "Maghribi and West African curricula begin with Ibn 'Ashir and al-Risalah before advancing to Mukhtashar Khalil and local judicial custom ('amal)."
+      }
+    ],
+    "tie_breaking_rules": [
+      "What is agreed upon by the school as al-masyhur takes precedence over shadz views.",
+      "Ibn al-Qasim's transmission from Malik in al-Mudawwanah enjoys baseline priority over other transmissions when sources conflict.",
+      "Where Khalil's wording implies disagreement with al-Mudawwanah without justification, late verifiers like al-Hattab and al-Dasuqi note and restore the verified school position."
+    ],
+    "sources": [
+      { "bib_id": "ali-istilah-malikiyyah" },
+      { "bib_id": "hajawi-fikr-sami" }
+    ]
+  },
+  {
+    "madhhab": "hanbali",
+    "title": "Hanbali Epistemic Authority & Tarjih Hierarchy",
+    "summary": "Hanbali tarjih transitions from Imam Ahmad's multiple recorded narrations (riwayat) through Ibn Qudamah's syntheses and al-Mardawi's sweeping verification in al-Inshaf into the twin late pillars: Ibn al-Najjar's Muntaha al-Iradat and al-Hajjawi's al-Iqna', explained by al-Buhuti.",
+    "tiers": [
+      {
+        "rank": 1,
+        "label": "Tier 1 — Late Operative Consensus (Muntaha al-Iradat & al-Iqna')",
+        "label_ar": "المعتمد عند المتأخرين (المنتهى والإقناع)",
+        "description": "What Ibn al-Najjar's Muntaha al-Iradat and al-Hajjawi's al-Iqna' agree upon constitutes the settled late Hanbali mu'tamad for fatwa and judgeship.",
+        "key_book_uris": [
+          "turath:muntaha-al-iradat",
+          "turath:al-iqna-hajjawi"
+        ]
+      },
+      {
+        "rank": 2,
+        "label": "Tier 2 — Muntaha al-Iradat on Divergence + al-Buhuti's Commentaries",
+        "label_ar": "تقديم المنتهى عند الاختلاف وشروح البهوتي",
+        "description": "When Muntaha and al-Iqna' diverge, later Hanbali jurists give priority to Muntaha al-Iradat; al-Buhuti's commentaries expound both together with Zad al-Mustaqni'.",
+        "key_book_uris": [
+          "turath:syarh-muntaha-al-iradat",
+          "turath:kasysyaf-al-qina",
+          "turath:al-raudh-al-murbi"
+        ]
+      },
+      {
+        "rank": 3,
+        "label": "Tier 3 — Al-Mardawi's Tashih Foundation (al-Inshaf & al-Tanqih)",
+        "label_ar": "تصحيح المذهب عند المرداوي (الإنصاف والتنقيح)",
+        "description": "Al-Mardawi's al-Inshaf catalogues earlier disagreements among Hanbali companions and identifies the rajih from Ibn Qudamah's al-Muqni'.",
+        "key_book_uris": [
+          "turath:al-inshaf",
+          "turath:al-tanqih-al-musybi"
+        ]
+      },
+      {
+        "rank": 4,
+        "label": "Tier 4 — Classical Foundations & Comparative Reference",
+        "label_ar": "الأصول المتقدمة (مختصر الخرقي وكتب ابن قدامة)",
+        "description": "Mukhtashar al-Khiraqi and Ibn Qudamah's al-Mughni remain indispensable for juristic proofs and inter-madhhab dialogue, though late mu'tamad follows al-Mardawi/Muntaha.",
+        "key_book_uris": [
+          "turath:al-muqni",
+          "turath:al-mughni",
+          "turath:mukhtashar-al-khiraqi",
+          "turath:hashiyat-al-raudh-al-murbi"
+        ]
+      }
+    ],
+    "regional_conventions": [
+      {
+        "region": "Damascus, Cairo (Al-Azhar), & Najd (Arabian Peninsula)",
+        "preferred_authority": "Muntaha al-Iradat & al-Buhuti's al-Raudh al-Murbi' / Kasysyaf al-Qina'",
+        "preferred_book_uris": [
+          "turath:muntaha-al-iradat",
+          "turath:zad-al-mustaqni",
+          "turath:al-raudh-al-murbi",
+          "turath:hashiyat-al-raudh-al-murbi"
+        ],
+        "note": "Damascene, Azhari, and Najdi Hanbali institutions teach Zad al-Mustaqni' and al-Raudh al-Murbi' for training while consulting Muntaha and al-Iqna' for official fatwa."
+      }
+    ],
+    "tie_breaking_rules": [
+      "Late Hanbali muftis follow what Muntaha al-Iradat and al-Iqna' agree upon.",
+      "If Muntaha al-Iradat and al-Iqna' conflict, Muntaha al-Iradat takes priority.",
+      "An individual scholar's ikhtiyarat (even of Ibn Taymiyyah) are distinguished from the official mu'tamad of the Hanbali madhhab unless corroborated by al-Inshaf/Muntaha."
+    ],
+    "sources": [
+      { "bib_id": "ibn-badran-madkhal-hanbali" },
+      { "bib_id": "abu-zayd-madkhal-mufassal" }
+    ]
+  }
+]

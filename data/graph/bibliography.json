@@ -1,0 +1,113 @@
+[
+  {
+    "id": "qawasimi-madkhal-shafii",
+    "title": "Al-Madkhal ila Madzhab al-Imam al-Syafi'i",
+    "title_ar": "المدخل إلى مذهب الإمام الشافعي",
+    "author": "Akram Yusuf 'Umar al-Qawasimi",
+    "category": "madkhal",
+    "notes": "Comprehensive academic manual on Shafi'i school history, foundational texts, tarjih methodology, and terminology."
+  },
+  {
+    "id": "saqqaf-fawaid-makkiyyah",
+    "title": "Al-Fawa'id al-Makkiyyah fima Yahtajuhu Thalabat al-Syafi'iyyah",
+    "title_ar": "الفوائد المكية فيما يحتاجه طلبة الشافعية",
+    "author": "'Alawi ibn Ahmad al-Saqqaf",
+    "category": "tarjih_manual",
+    "notes": "Classical manual detailing Shafi'i mu'tamad authority layers, regional preference (Ibn Hajar vs al-Ramli), and technical tarjih terms."
+  },
+  {
+    "id": "subki-tabaqat-shafiiyyah",
+    "title": "Tabaqat al-Syafi'iyyah al-Kubra",
+    "title_ar": "طبقات الشافعية الكبرى",
+    "author": "Taj al-Din 'Abd al-Wahhab al-Subki",
+    "category": "tabaqat",
+    "notes": "Primary biographical compendium for classical Shafi'i jurists through the 8th century AH."
+  },
+  {
+    "id": "ibn-abidin-rasm-mufti",
+    "title": "Sharh 'Uqud Rasm al-Mufti",
+    "title_ar": "شرح عقود رسم المفتي",
+    "author": "Muhammad Amin Ibn 'Abidin",
+    "category": "tarjih_manual",
+    "notes": "Foundational Hanafi treatise governing Zahir al-Riwayah, mutun mu'tabarah, and official fatwa/tarjih hierarchy."
+  },
+  {
+    "id": "zarqa-madkhal-fiqhi",
+    "title": "Al-Madkhal al-Fiqhi al-'Amm",
+    "title_ar": "المدخل الفقهي العام",
+    "author": "Mustafa Ahmad al-Zarqa",
+    "category": "madkhal",
+    "notes": "Standard general introduction to Islamic jurisprudence, codification history, and the four Sunni madhahib."
+  },
+  {
+    "id": "ali-istilah-malikiyyah",
+    "title": "Istilah al-Madzhab 'inda al-Malikiyyah",
+    "title_ar": "اصطلاح المذهب عند المالكية",
+    "author": "Muhammad Ibrahim 'Ali",
+    "category": "tarjih_manual",
+    "notes": "Detailed study of Maliki tarjih terminology (al-masyhur, al-rajih, ma bihi al-fatwa) and Mukhtashar Khalil commentary layers."
+  },
+  {
+    "id": "hajawi-fikr-sami",
+    "title": "Al-Fikr al-Sami fi Tarikh al-Fiqh al-Islami",
+    "title_ar": "الفكر السامي في تاريخ الفقه الإسلامي",
+    "author": "Muhammad ibn al-Hasan al-Hajawi",
+    "category": "tabaqat",
+    "notes": "Historical survey of Islamic legal schools, jurist generations, and Maliki North African/Egyptian scholarship."
+  },
+  {
+    "id": "ibn-badran-madkhal-hanbali",
+    "title": "Al-Madkhal ila Madzhab al-Imam Ahmad ibn Hanbal",
+    "title_ar": "المدخل إلى مذهب الإمام أحمد بن حنبل",
+    "author": "'Abd al-Qadir Ibn Badran",
+    "category": "madkhal",
+    "notes": "Canonical Hanbali introduction explaining riwayat, al-Mardawi's tashih, and late authoritative manuals."
+  },
+  {
+    "id": "abu-zayd-madkhal-mufassal",
+    "title": "Al-Madkhal al-Mufashshal ila Fiqh al-Imam Ahmad ibn Hanbal",
+    "title_ar": "المدخل المفصل إلى فقه الإمام أحمد بن حنبل وتخريجات الأصحاب",
+    "author": "Bakr ibn 'Abd Allah Abu Zaid",
+    "category": "madkhal",
+    "notes": "Encyclopedic Hanbali bibliographic and tarjih reference mapping Al-Inshaf, Al-Iqna', Muntaha al-Iradat, and Al-Buhuti's commentaries."
+  },
+  {
+    "id": "zirkili-alam",
+    "title": "Al-A'lam: Qamus Tarajim li-Asyhar al-Rijal wa al-Nisa'",
+    "title_ar": "الأعلام: قاموس تراجم",
+    "author": "Khair al-Din al-Zirikli",
+    "category": "biographical_dictionary",
+    "notes": "Standard biographical dictionary used to cross-verify scholar full names, regions, and Hijri death dates."
+  },
+  {
+    "id": "ibn-rushd-bidayah",
+    "title": "Bidayat al-Mujtahid wa Nihayat al-Muqtashid",
+    "title_ar": "بداية المجتهد ونهاية المقتصد",
+    "author": "Abu al-Walid Muhammad ibn Ahmad Ibn Rusyd al-Hafid",
+    "category": "comparative_fiqh",
+    "notes": "Classical comparative fiqh treatise analyzing causes of juristic disagreement across legal schools."
+  },
+  {
+    "id": "zuhayli-fiqh-islami",
+    "title": "Al-Fiqh al-Islami wa Adillatuhu",
+    "title_ar": "الفقه الإسلامي وأدلته",
+    "author": "Wahbah al-Zuhaili",
+    "category": "comparative_fiqh",
+    "notes": "Comprehensive comparative fiqh encyclopedia documenting majority and four-school positions with textual proofs."
+  },
+  {
+    "id": "jaziri-madhahib-arbaah",
+    "title": "Al-Fiqh 'ala al-Madzahib al-Arba'ah",
+    "title_ar": "الفقه على المذاهب الأربعة",
+    "author": "'Abd al-Rahman al-Jaziri",
+    "category": "comparative_fiqh",
+    "notes": "Standard Al-Azhar comparative reference summarizing the settled positions of the Hanafi, Maliki, Shafi'i, and Hanbali schools."
+  },
+  {
+    "id": "bruinessen-kitab-kuning",
+    "title": "Kitab Kuning, Pesantren dan Tarekat",
+    "author": "Martin van Bruinessen",
+    "category": "curriculum_study",
+    "notes": "Field-verified curriculum survey of Southeast Asian pesantren Shafi'i texts (Safinat al-Naja, Fath al-Qarib, Fath al-Mu'in, I'anat al-Thalibin, Kasyifat al-Saja)."
+  }
+]

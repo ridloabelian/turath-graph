@@ -1,0 +1,7695 @@
+[
+  {
+    "id": "e-lin-01",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:mukhtashar-al-muzani",
+    "target": "turath:al-umm",
+    "note": "Abridgment of Imam al-Shafi'i's Egyptian teachings",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-02",
+    "type": "SHARH_OF",
+    "source": "turath:al-hawi-al-kabir",
+    "target": "turath:mukhtashar-al-muzani",
+    "note": "Iraqi-wing grand commentary on Mukhtashar al-Muzani",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-03",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-muhadzdzab",
+    "target": "turath:al-umm",
+    "note": "Synthesizes Imam al-Shafi'i's usul and furu' into Iraqi textbook",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-04",
+    "type": "SHARH_OF",
+    "source": "turath:nihayat-al-mathlab",
+    "target": "turath:mukhtashar-al-muzani",
+    "note": "Khurasani-wing encyclopedic commentary on Mukhtashar al-Muzani",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-05",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:al-basith",
+    "target": "turath:nihayat-al-mathlab",
+    "note": "Al-Ghazali's first abridgment of al-Juwayni's Nihayat al-Mathlab",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-06",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:al-wasith",
+    "target": "turath:al-basith",
+    "note": "Intermediate abridgment of al-Basith",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-07",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:al-wajiz",
+    "target": "turath:al-wasith",
+    "note": "Concise abridgment of al-Wasith",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-08",
+    "type": "SHARH_OF",
+    "source": "turath:fath-al-aziz",
+    "target": "turath:al-wajiz",
+    "note": "Al-Rafi'i's al-Sharh al-Kabir on al-Wajiz",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-09",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-muharrar",
+    "target": "turath:al-wajiz",
+    "note": "Often described as condensed from al-Wajiz; Ibn Hajar al-Haytami considered it an independent verification work",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-10",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:al-muharrar",
+    "note": "Al-Nawawi's canonical abridgment and tarjih refinement of al-Muharrar",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-11",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:rawdhat-al-talibin",
+    "target": "turath:fath-al-aziz",
+    "note": "Al-Nawawi's abridgment and revision of Fath al-Aziz",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-12",
+    "type": "SHARH_OF",
+    "source": "turath:al-majmu",
+    "target": "turath:al-muhadzdzab",
+    "note": "Proof-grounded comparative commentary on al-Shirazi's al-Muhadzdzab",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-13",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:kitab-al-zubad",
+    "target": "turath:fath-al-aziz",
+    "note": "Al-Barizi's prose epitome drawn from al-Rafi'i's al-Sharh al-Kabir",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-14",
+    "type": "NAZM_OF",
+    "source": "turath:safwat-al-zubad",
+    "target": "turath:kitab-al-zubad",
+    "note": "Ibn Ruslan's 1,000-verse rajaz versification of al-Barizi's prose Zubad",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-15",
+    "type": "SHARH_OF",
+    "source": "turath:kanz-al-raghibin",
+    "target": "turath:minhaj-al-talibin",
+    "note": "Jalal al-Din al-Mahalli's compact commentary on Minhaj al-Thalibin",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-16",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:manhaj-al-thullab",
+    "target": "turath:minhaj-al-talibin",
+    "note": "Zakariyya al-Ansari's abridgment of Minhaj al-Thalibin",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-17",
+    "type": "SHARH_OF",
+    "source": "turath:fath-al-wahhab",
+    "target": "turath:manhaj-al-thullab",
+    "note": "Auto-commentary on Manhaj al-Thullab",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-18",
+    "type": "SHARH_OF",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:minhaj-al-talibin",
+    "note": "Ibn Hajar al-Haytami's commentary on Minhaj al-Thalibin (Makkan/Nusantara mu'tamad)",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-19",
+    "type": "SHARH_OF",
+    "source": "turath:mughni-al-muhtaj",
+    "target": "turath:minhaj-al-talibin",
+    "note": "Al-Khatib al-Shirbini's commentary on Minhaj al-Thalibin",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-20",
+    "type": "SHARH_OF",
+    "source": "turath:nihayat-al-muhtaj",
+    "target": "turath:minhaj-al-talibin",
+    "note": "Shams al-Din al-Ramli's commentary on Minhaj al-Thalibin (Egyptian mu'tamad)",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-21",
+    "type": "HASHIYAH_OF",
+    "source": "turath:hashiyat-ibn-qasim-al-abbadi",
+    "target": "turath:tuhfat-al-muhtaj",
+    "note": "Classical gloss on Tuhfat al-Muhtaj",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-22",
+    "type": "HASHIYAH_OF",
+    "source": "turath:hashiyat-al-syabramallisi",
+    "target": "turath:nihayat-al-muhtaj",
+    "note": "Primary Egyptian gloss on Nihayat al-Muhtaj",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-23",
+    "type": "HASHIYAH_OF",
+    "source": "turath:hashiyat-al-syarwani",
+    "target": "turath:tuhfat-al-muhtaj",
+    "note": "Encyclopedic late gloss on Tuhfat al-Muhtaj",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-24",
+    "type": "HASHIYAH_OF",
+    "source": "turath:hashiyata-qalyubi-wa-umairah",
+    "target": "turath:kanz-al-raghibin",
+    "note": "Joint Egyptian glosses on al-Mahalli's commentary",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-25",
+    "type": "SHARH_OF",
+    "source": "turath:kifayat-al-akhyar",
+    "target": "turath:matan-abi-syuja",
+    "note": "Al-Hisni's commentary on Matan Abi Syuja'",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-26",
+    "type": "SHARH_OF",
+    "source": "turath:fath-al-qarib",
+    "target": "turath:matan-abi-syuja",
+    "note": "Ibn Qasim al-Ghazzi's elementary commentary on Matan Abi Syuja'",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-27",
+    "type": "SHARH_OF",
+    "source": "turath:al-iqna-sharbini",
+    "target": "turath:matan-abi-syuja",
+    "note": "Al-Khatib al-Shirbini's comprehensive commentary on Matan Abi Syuja'",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-28",
+    "type": "HASHIYAH_OF",
+    "source": "turath:hashiyat-al-bujairimi-ala-al-iqna",
+    "target": "turath:al-iqna-sharbini",
+    "note": "Al-Bujayrimi's supercommentary on al-Iqna'",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-29",
+    "type": "HASHIYAH_OF",
+    "source": "turath:hashiyat-al-bajuri",
+    "target": "turath:fath-al-qarib",
+    "note": "Al-Bajuri's Azhari gloss on Fath al-Qarib",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-30",
+    "type": "SHARH_OF",
+    "source": "turath:kasyifat-al-saja",
+    "target": "turath:safinat-al-naja",
+    "note": "Nawawi al-Bantani's commentary on Safinat al-Naja",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-31",
+    "type": "SHARH_OF",
+    "source": "turath:fath-al-muin",
+    "target": "turath:qurrat-al-ain",
+    "note": "Al-Malibari's auto-commentary on Qurrat al-'Ain",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-32",
+    "type": "HASHIYAH_OF",
+    "source": "turath:ianat-al-talibin",
+    "target": "turath:fath-al-muin",
+    "note": "Sayyid Bakri Shatha's four-volume gloss on Fath al-Mu'in",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-33",
+    "type": "DEPENDS_ON",
+    "source": "turath:qurrat-al-ain",
+    "target": "turath:tuhfat-al-muhtaj",
+    "note": "Al-Malibari studied under Ibn Hajar al-Haytami and structured tarjih following Tuhfat al-Muhtaj",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-34",
+    "type": "SUPERSEDES_IN_TARJIH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:al-muharrar",
+    "note": "Where al-Nawawi and al-Rafi'i diverge, al-Nawawi's Minhaj takes priority in Shafi'i tarjih",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-35",
+    "type": "SUPERSEDES_IN_TARJIH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:fath-al-aziz",
+    "note": "Post-classical Makkan/Nusantara fatwa practice relies on Tuhfat al-Muhtaj's verification over pre-Nawawi commentaries",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-36",
+    "type": "SUPERSEDES_IN_TARJIH",
+    "source": "turath:nihayat-al-muhtaj",
+    "target": "turath:rawdhat-al-talibin",
+    "note": "Operative late Egyptian fatwa settles on Nihayat al-Muhtaj when resolving post-Nawawi mu'tamad questions",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-37",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:al-kafi-hakim-shahid",
+    "target": "turath:al-ashl",
+    "note": "Synthesizes al-Shaybani's Zahir al-Riwayah corpus headed by al-Ashl",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-38",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-kafi-hakim-shahid",
+    "target": "turath:al-jami-al-shaghir",
+    "note": "Incorporates al-Jami' al-Shaghir within Zahir al-Riwayah",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-39",
+    "type": "SHARH_OF",
+    "source": "turath:al-mabsuth-sarakhsi",
+    "target": "turath:al-kafi-hakim-shahid",
+    "note": "Al-Sarakhsi's monumental commentary on al-Hakim al-Shahid's al-Kafi",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-40",
+    "type": "SHARH_OF",
+    "source": "turath:badai-al-shanai",
+    "target": "turath:tuhfat-al-fuqaha",
+    "note": "Al-Kasani's systematic commentary on his teacher al-Samarqandi's Tuhfat al-Fuqaha'",
+    "sources": [
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-41",
+    "type": "DEPENDS_ON",
+    "source": "turath:bidayat-al-mubtadi",
+    "target": "turath:mukhtashar-al-quduri",
+    "note": "Al-Marghinani merged Mukhtashar al-Quduri with al-Jami' al-Shaghir",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-42",
+    "type": "DEPENDS_ON",
+    "source": "turath:bidayat-al-mubtadi",
+    "target": "turath:al-jami-al-shaghir",
+    "note": "Second source merged into Bidayat al-Mubtadi",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-43",
+    "type": "SHARH_OF",
+    "source": "turath:al-hidayah",
+    "target": "turath:bidayat-al-mubtadi",
+    "note": "Al-Marghinani's canonical commentary on his own Bidayat al-Mubtadi",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-44",
+    "type": "SHARH_OF",
+    "source": "turath:fath-al-qadir",
+    "target": "turath:al-hidayah",
+    "note": "Ibn al-Humam's critical commentary on al-Hidayah",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-45",
+    "type": "SHARH_OF",
+    "source": "turath:al-ikhtiyar",
+    "target": "turath:al-mukhtar-lil-fatwa",
+    "note": "Al-Mawsili's auto-commentary explaining legal causes of al-Mukhtar",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-46",
+    "type": "SHARH_OF",
+    "source": "turath:al-bahr-al-raiq",
+    "target": "turath:kanz-al-daqaiq",
+    "note": "Ibn Nujaym's major commentary on al-Nasafi's Kanz al-Daqa'iq",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-47",
+    "type": "SHARH_OF",
+    "source": "turath:al-durr-al-mukhtar",
+    "target": "turath:tanwir-al-abshar",
+    "note": "Al-Haskafi's concise commentary on Tanwir al-Abshar",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-48",
+    "type": "HASHIYAH_OF",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:al-durr-al-mukhtar",
+    "note": "Ibn 'Abidin's authoritative supercommentary on al-Durr al-Mukhtar",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-49",
+    "type": "TAQRIRAT_OF",
+    "source": "turath:taqrirat-al-rafii",
+    "target": "turath:radd-al-muhtar",
+    "note": "Grand Mufti al-Rafi'i's critical annotations on Ibn 'Abidin's Radd al-Muhtar",
+    "sources": [
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-50",
+    "type": "SUPERSEDES_IN_TARJIH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:al-durr-al-mukhtar",
+    "note": "Where Ibn 'Abidin explicitly corrects or qualifies al-Haskafi's ruling, Radd al-Muhtar prevails in Hanafi fatwa",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-51",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:al-muwaththa",
+    "note": "Applies and expounds Imam Malik's Medinan jurisprudence rooted in al-Muwaththa'",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-52",
+    "type": "DEPENDS_ON",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:jami-al-ummahat",
+    "note": "Khalil synthesized and refined Ibn al-Hajib's Jami' al-Ummahat to establish al-masyhur",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-53",
+    "type": "DEPENDS_ON",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:al-mudawwanah",
+    "note": "Anchors masyhur terminology directly in Ibn al-Qasim's Mudawwanah transmission",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-54",
+    "type": "SHARH_OF",
+    "source": "turath:al-taj-wa-al-iklil",
+    "target": "turath:mukhtashar-khalil",
+    "note": "Al-Mawwaq's Granadan commentary tying Mukhtashar Khalil back to the Mudawwanah",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-55",
+    "type": "SHARH_OF",
+    "source": "turath:mawahib-al-jalil",
+    "target": "turath:mukhtashar-khalil",
+    "note": "Al-Hattab's encyclopedic commentary on Mukhtashar Khalil",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-56",
+    "type": "SHARH_OF",
+    "source": "turath:syarh-al-kharasyi",
+    "target": "turath:mukhtashar-khalil",
+    "note": "Al-Kharashi's Azhari commentary on Mukhtashar Khalil",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-57",
+    "type": "SHARH_OF",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:mukhtashar-khalil",
+    "note": "Al-Dardir's canonical commentary on Mukhtashar Khalil",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-58",
+    "type": "HASHIYAH_OF",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:al-syarh-al-kabir-dardir",
+    "note": "Al-Dasuqi's authoritative gloss on al-Dardir's al-Syarh al-Kabir",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-59",
+    "type": "DEPENDS_ON",
+    "source": "turath:aqrab-al-masalik",
+    "target": "turath:mukhtashar-khalil",
+    "note": "Streamlines Mukhtashar Khalil into a single-opinion accessible matan",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-60",
+    "type": "SHARH_OF",
+    "source": "turath:al-syarh-al-shaghir",
+    "target": "turath:aqrab-al-masalik",
+    "note": "Al-Dardir's concise auto-commentary on Aqrab al-Masalik",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-61",
+    "type": "HASHIYAH_OF",
+    "source": "turath:bulghat-al-salik",
+    "target": "turath:al-syarh-al-shaghir",
+    "note": "Al-Sawi's gloss on al-Syarh al-Shaghir",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-62",
+    "type": "SHARH_OF",
+    "source": "turath:al-durr-al-tsamin",
+    "target": "turath:al-mursyid-al-muin",
+    "note": "Mayyarah's Moroccan commentary on Ibn 'Ashir's poem",
+    "sources": [
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-63",
+    "type": "SUPERSEDES_IN_TARJIH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:jami-al-ummahat",
+    "note": "Khalil's Mukhtashar replaced Ibn al-Hajib's text as the central Maliki masyhur reference",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-64",
+    "type": "SHARH_OF",
+    "source": "turath:al-mughni",
+    "target": "turath:mukhtashar-al-khiraqi",
+    "note": "Ibn Qudamah's monumental comparative commentary on Mukhtashar al-Khiraqi",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-65",
+    "type": "SHARH_OF",
+    "source": "turath:al-inshaf",
+    "target": "turath:al-muqni",
+    "note": "Al-Mardawi's verification commentary identifying the rajih in Ibn Qudamah's al-Muqni'",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-66",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:al-tanqih-al-musybi",
+    "target": "turath:al-inshaf",
+    "note": "Distills the settled tarjih verdicts from al-Inshaf",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-67",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-tanqih-al-musybi",
+    "target": "turath:al-muqni",
+    "note": "Directly refines and corrects dual narrations left unresolved in al-Muqni'",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-68",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:zad-al-mustaqni",
+    "target": "turath:al-muqni",
+    "note": "Al-Hajjawi's single-position abridgment of al-Muqni'",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-69",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-iqna-hajjawi",
+    "target": "turath:al-inshaf",
+    "note": "Incorporates al-Mardawi's tarjih verifications from al-Inshaf",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-70",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-iqna-hajjawi",
+    "target": "turath:al-tanqih-al-musybi",
+    "note": "Relies on al-Tanqih al-Musybi' for late Hanbali codification",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-71",
+    "type": "DEPENDS_ON",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:al-muqni",
+    "note": "Base synthesis combining al-Muqni' and al-Tanqih",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-72",
+    "type": "DEPENDS_ON",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:al-tanqih-al-musybi",
+    "note": "Integrates al-Tanqih al-Musybi' into the supreme late Hanbali matan",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-73",
+    "type": "SHARH_OF",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:zad-al-mustaqni",
+    "note": "Al-Buhuti's canonical commentary on Zad al-Mustaqni'",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-74",
+    "type": "SHARH_OF",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:al-iqna-hajjawi",
+    "note": "Al-Buhuti's encyclopedic commentary on al-Iqna'",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-75",
+    "type": "SHARH_OF",
+    "source": "turath:syarh-muntaha-al-iradat",
+    "target": "turath:muntaha-al-iradat",
+    "note": "Al-Buhuti's authoritative commentary on Muntaha al-Iradat",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-76",
+    "type": "MUKHTASHAR_OF",
+    "source": "turath:dalil-al-talib",
+    "target": "turath:muntaha-al-iradat",
+    "note": "Mar'i al-Karmi's pedagogical abridgment of Muntaha al-Iradat",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-77",
+    "type": "HASHIYAH_OF",
+    "source": "turath:hashiyat-al-raudh-al-murbi",
+    "target": "turath:al-raudh-al-murbi",
+    "note": "Ibn Qasim al-Najdi's 7-volume gloss on al-Raudh al-Murbi'",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-78",
+    "type": "SUPERSEDES_IN_TARJIH",
+    "source": "turath:al-inshaf",
+    "target": "turath:al-muqni",
+    "note": "Al-Mardawi's tashih establishes which opinion in al-Muqni' is mu'tamad",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-79",
+    "type": "SUPERSEDES_IN_TARJIH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:al-iqna-hajjawi",
+    "note": "When Muntaha al-Iradat and al-Iqna' diverge, late Hanbali tarjih follows Muntaha",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-001",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-umm",
+    "target": "turath:author:al-shafii",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "subki-tabaqat-shafiiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-002",
+    "type": "AUTHORED_BY",
+    "source": "turath:mukhtashar-al-muzani",
+    "target": "turath:author:al-muzani",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "subki-tabaqat-shafiiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-003",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-hawi-al-kabir",
+    "target": "turath:author:al-mawardi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "subki-tabaqat-shafiiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-004",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-muhadzdzab",
+    "target": "turath:author:al-shirazi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "subki-tabaqat-shafiiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-005",
+    "type": "AUTHORED_BY",
+    "source": "turath:nihayat-al-mathlab",
+    "target": "turath:author:al-juwayni",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "subki-tabaqat-shafiiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-006",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-basith",
+    "target": "turath:author:al-ghazali",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "subki-tabaqat-shafiiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-007",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-wasith",
+    "target": "turath:author:al-ghazali",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "subki-tabaqat-shafiiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-008",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-wajiz",
+    "target": "turath:author:al-ghazali",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-009",
+    "type": "AUTHORED_BY",
+    "source": "turath:fath-al-aziz",
+    "target": "turath:author:al-rafii",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-010",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-muharrar",
+    "target": "turath:author:al-rafii",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-011",
+    "type": "AUTHORED_BY",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:author:al-nawawi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-012",
+    "type": "AUTHORED_BY",
+    "source": "turath:rawdhat-al-talibin",
+    "target": "turath:author:al-nawawi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-013",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-majmu",
+    "target": "turath:author:al-nawawi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-014",
+    "type": "AUTHORED_BY",
+    "source": "turath:kitab-al-zubad",
+    "target": "turath:author:al-barizi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-015",
+    "type": "AUTHORED_BY",
+    "source": "turath:fatawa-al-subki",
+    "target": "turath:author:taqi-al-din-al-subki",
+    "sources": [
+      {
+        "bib_id": "subki-tabaqat-shafiiyyah"
+      },
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-016",
+    "type": "AUTHORED_BY",
+    "source": "turath:safwat-al-zubad",
+    "target": "turath:author:ibn-ruslan",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-017",
+    "type": "AUTHORED_BY",
+    "source": "turath:kanz-al-raghibin",
+    "target": "turath:author:al-mahalli",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-018",
+    "type": "AUTHORED_BY",
+    "source": "turath:manhaj-al-thullab",
+    "target": "turath:author:zakariyya-al-ansari",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-019",
+    "type": "AUTHORED_BY",
+    "source": "turath:fath-al-wahhab",
+    "target": "turath:author:zakariyya-al-ansari",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-020",
+    "type": "AUTHORED_BY",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:author:ibn-hajar-al-haytami",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      },
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-021",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-fatawa-al-fiqhiyyah-al-kubra",
+    "target": "turath:author:ibn-hajar-al-haytami",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      },
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-022",
+    "type": "AUTHORED_BY",
+    "source": "turath:mughni-al-muhtaj",
+    "target": "turath:author:al-khatib-al-shirbini",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-023",
+    "type": "AUTHORED_BY",
+    "source": "turath:nihayat-al-muhtaj",
+    "target": "turath:author:shams-al-din-al-ramli",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      },
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-024",
+    "type": "AUTHORED_BY",
+    "source": "turath:hashiyat-ibn-qasim-al-abbadi",
+    "target": "turath:author:ibn-qasim-al-abbadi",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      },
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-025",
+    "type": "AUTHORED_BY",
+    "source": "turath:hashiyat-al-syabramallisi",
+    "target": "turath:author:al-shabramallisi",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      },
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-026",
+    "type": "AUTHORED_BY",
+    "source": "turath:hashiyat-al-syarwani",
+    "target": "turath:author:al-shirwani",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      },
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-027",
+    "type": "AUTHORED_BY",
+    "source": "turath:hashiyata-qalyubi-wa-umairah",
+    "target": "turath:author:al-qalyubi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-028",
+    "type": "AUTHORED_BY",
+    "source": "turath:hashiyata-qalyubi-wa-umairah",
+    "target": "turath:author:umayrah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-029",
+    "type": "AUTHORED_BY",
+    "source": "turath:matan-abi-syuja",
+    "target": "turath:author:abu-shuja",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-030",
+    "type": "AUTHORED_BY",
+    "source": "turath:kifayat-al-akhyar",
+    "target": "turath:author:al-hisni",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-031",
+    "type": "AUTHORED_BY",
+    "source": "turath:fath-al-qarib",
+    "target": "turath:author:ibn-qasim-al-ghazzi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-032",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-iqna-sharbini",
+    "target": "turath:author:al-khatib-al-shirbini",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-033",
+    "type": "AUTHORED_BY",
+    "source": "turath:hashiyat-al-bujairimi-ala-al-iqna",
+    "target": "turath:author:al-bujayrimi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-034",
+    "type": "AUTHORED_BY",
+    "source": "turath:hashiyat-al-bajuri",
+    "target": "turath:author:al-bajuri",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-035",
+    "type": "AUTHORED_BY",
+    "source": "turath:safinat-al-naja",
+    "target": "turath:author:salim-ibn-sumayr",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-036",
+    "type": "AUTHORED_BY",
+    "source": "turath:kasyifat-al-saja",
+    "target": "turath:author:nawawi-al-bantani",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-037",
+    "type": "AUTHORED_BY",
+    "source": "turath:qurrat-al-ain",
+    "target": "turath:author:al-malibari",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-038",
+    "type": "AUTHORED_BY",
+    "source": "turath:fath-al-muin",
+    "target": "turath:author:al-malibari",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-039",
+    "type": "AUTHORED_BY",
+    "source": "turath:ianat-al-talibin",
+    "target": "turath:author:bakri-shatha",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-040",
+    "type": "AUTHORED_BY",
+    "source": "turath:kitab-al-kharaj",
+    "target": "turath:author:abu-yusuf",
+    "sources": [
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      },
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-041",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-ashl",
+    "target": "turath:author:al-shaybani",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-042",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-jami-al-shaghir",
+    "target": "turath:author:al-shaybani",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-043",
+    "type": "AUTHORED_BY",
+    "source": "turath:mukhtashar-al-tahawi",
+    "target": "turath:author:al-tahawi",
+    "sources": [
+      {
+        "bib_id": "hajawi-fikr-sami"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-044",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-kafi-hakim-shahid",
+    "target": "turath:author:al-hakim-al-shahid",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-045",
+    "type": "AUTHORED_BY",
+    "source": "turath:mukhtashar-al-quduri",
+    "target": "turath:author:al-quduri",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-046",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-mabsuth-sarakhsi",
+    "target": "turath:author:al-sarakhsi",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-047",
+    "type": "AUTHORED_BY",
+    "source": "turath:tuhfat-al-fuqaha",
+    "target": "turath:author:al-samarqandi",
+    "sources": [
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-048",
+    "type": "AUTHORED_BY",
+    "source": "turath:badai-al-shanai",
+    "target": "turath:author:al-kasani",
+    "sources": [
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      },
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-049",
+    "type": "AUTHORED_BY",
+    "source": "turath:bidayat-al-mubtadi",
+    "target": "turath:author:al-marghinani",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-050",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-hidayah",
+    "target": "turath:author:al-marghinani",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-051",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-mukhtar-lil-fatwa",
+    "target": "turath:author:al-mawsili",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-052",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-ikhtiyar",
+    "target": "turath:author:al-mawsili",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-053",
+    "type": "AUTHORED_BY",
+    "source": "turath:kanz-al-daqaiq",
+    "target": "turath:author:al-nasafi",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-054",
+    "type": "AUTHORED_BY",
+    "source": "turath:fath-al-qadir",
+    "target": "turath:author:ibn-al-humam",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-055",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-bahr-al-raiq",
+    "target": "turath:author:ibn-nujaym",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-056",
+    "type": "AUTHORED_BY",
+    "source": "turath:tanwir-al-abshar",
+    "target": "turath:author:al-timurtashi",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-057",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-durr-al-mukhtar",
+    "target": "turath:author:al-haskafi",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-058",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-fatawa-al-hindiyyah",
+    "target": "turath:author:nizam-al-din-al-burhanpuri",
+    "sources": [
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      },
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-059",
+    "type": "AUTHORED_BY",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:author:ibn-abidin",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-060",
+    "type": "AUTHORED_BY",
+    "source": "turath:taqrirat-al-rafii",
+    "target": "turath:author:abd-al-qadir-al-rafii",
+    "sources": [
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-061",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-muwaththa",
+    "target": "turath:author:malik-ibn-anas",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-062",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:author:sahnun",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-063",
+    "type": "AUTHORED_BY",
+    "source": "turath:risalah-ibn-abi-zaid",
+    "target": "turath:author:ibn-abi-zayd",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-064",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-kafi-ibn-abd-al-barr",
+    "target": "turath:author:ibn-abd-al-barr",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-065",
+    "type": "AUTHORED_BY",
+    "source": "turath:jami-al-ummahat",
+    "target": "turath:author:ibn-al-hajib",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-066",
+    "type": "AUTHORED_BY",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:author:khalil-ibn-ishaq",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-067",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-taj-wa-al-iklil",
+    "target": "turath:author:al-mawwaq",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-068",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-miyar-al-murib",
+    "target": "turath:author:al-wansharisi",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-069",
+    "type": "AUTHORED_BY",
+    "source": "turath:mawahib-al-jalil",
+    "target": "turath:author:al-hattab",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-070",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-mursyid-al-muin",
+    "target": "turath:author:ibn-ashir",
+    "sources": [
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-071",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-durr-al-tsamin",
+    "target": "turath:author:mayyarah",
+    "sources": [
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-072",
+    "type": "AUTHORED_BY",
+    "source": "turath:syarh-al-kharasyi",
+    "target": "turath:author:al-kharashi",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-073",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:author:al-dardir",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-074",
+    "type": "AUTHORED_BY",
+    "source": "turath:aqrab-al-masalik",
+    "target": "turath:author:al-dardir",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-075",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-syarh-al-shaghir",
+    "target": "turath:author:al-dardir",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-076",
+    "type": "AUTHORED_BY",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:author:al-dasuqi",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-077",
+    "type": "AUTHORED_BY",
+    "source": "turath:bulghat-al-salik",
+    "target": "turath:author:al-sawi",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-078",
+    "type": "AUTHORED_BY",
+    "source": "turath:mukhtashar-al-khiraqi",
+    "target": "turath:author:al-khiraqi",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-079",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-mughni",
+    "target": "turath:author:ibn-qudamah",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-080",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-muqni",
+    "target": "turath:author:ibn-qudamah",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-081",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-kafi-ibn-qudamah",
+    "target": "turath:author:ibn-qudamah",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-082",
+    "type": "AUTHORED_BY",
+    "source": "turath:umdat-al-fiqh",
+    "target": "turath:author:ibn-qudamah",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-083",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-inshaf",
+    "target": "turath:author:al-mardawi",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-084",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-tanqih-al-musybi",
+    "target": "turath:author:al-mardawi",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-085",
+    "type": "AUTHORED_BY",
+    "source": "turath:zad-al-mustaqni",
+    "target": "turath:author:al-hajjawi",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-086",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-iqna-hajjawi",
+    "target": "turath:author:al-hajjawi",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-087",
+    "type": "AUTHORED_BY",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:author:ibn-al-najjar",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-088",
+    "type": "AUTHORED_BY",
+    "source": "turath:dalil-al-talib",
+    "target": "turath:author:mari-al-karmi",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-089",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:author:al-buhuti",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-090",
+    "type": "AUTHORED_BY",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:author:al-buhuti",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-091",
+    "type": "AUTHORED_BY",
+    "source": "turath:syarh-muntaha-al-iradat",
+    "target": "turath:author:al-buhuti",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-092",
+    "type": "AUTHORED_BY",
+    "source": "turath:hashiyat-al-raudh-al-murbi",
+    "target": "turath:author:ibn-qasim-al-najdi",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-093",
+    "type": "AUTHORED_BY",
+    "source": "turath:bidayat-al-mujtahid",
+    "target": "turath:author:ibn-rushd-al-hafid",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-094",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-fiqh-ala-al-madzahib-al-arbaah",
+    "target": "turath:author:al-jaziri",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-095",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-fiqh-al-islami-wa-adillatuhu",
+    "target": "turath:author:wahbah-al-zuhayli",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-001",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:rukun-wudhu-hanafi",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-002",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-003",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-004",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-al-quduri",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-005",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:rukun-wudhu-maliki",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-006",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-007",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-008",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-009",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:rukun-wudhu-shafii",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-010",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-011",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-012",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:nihayat-al-muhtaj",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-013",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:safinat-al-naja",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-014",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:rukun-wudhu-hanbali",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-015",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-016",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:zad-al-mustaqni",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-017",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:rukun-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-018",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:sentuh-lawan-jenis-hanafi",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-019",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-020",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-021",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:sentuh-lawan-jenis-maliki",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-022",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-023",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-024",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-025",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:sentuh-lawan-jenis-shafii",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-026",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-027",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-028",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:nihayat-al-muhtaj",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-029",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:sentuh-lawan-jenis-shafii-marjuh",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-030",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mughni-al-muhtaj",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-031",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:sentuh-lawan-jenis-hanbali",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-032",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-033",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-034",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-035",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:usap-kepala-hanafi",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-036",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-037",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-038",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:usap-kepala-maliki",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-039",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-040",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-041",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-042",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:usap-kepala-shafii",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-043",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-044",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:fath-al-qarib",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-045",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-046",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:usap-kepala-hanbali",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-047",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-048",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-049",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:mengusap-kepala-wudhu",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-050",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:basmalah-hanafi",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-051",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-052",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-053",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:basmalah-maliki",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-054",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-055",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-056",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-057",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:basmalah-shafii",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-058",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-umm",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-059",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-060",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-majmu",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-061",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-062",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:basmalah-hanbali",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-063",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-064",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-065",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:basmalah-dalam-alfatihah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-066",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:fatihah-makmum-hanafi",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-067",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-068",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-069",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:fatihah-makmum-maliki",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-070",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-071",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-072",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-073",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:fatihah-makmum-shafii",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-074",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-umm",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-075",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-076",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-majmu",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-077",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-078",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:fatihah-makmum-shafii-qadim",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-079",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:fatihah-makmum-hanbali",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-080",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-081",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-082",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:bacaan-alfatihah-makmum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-083",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:qunut-subuh-hanafi",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-084",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-085",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-086",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:qunut-subuh-maliki",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-087",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:risalah-ibn-abi-zaid",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-088",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-089",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-090",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:qunut-subuh-shafii",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-091",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-092",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-093",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:fath-al-muin",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-094",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:qunut-subuh-hanbali",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-095",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mughni",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-096",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-097",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:qunut-subuh",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-098",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:witir-hanafi",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-099",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-100",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-101",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:witir-maliki",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-102",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:risalah-ibn-abi-zaid",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-103",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-104",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-105",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:witir-shafii",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-106",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-107",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-108",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:fath-al-muin",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-109",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:witir-hanbali",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-110",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-111",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-112",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:shalat-witir-hukum",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-113",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-perhiasan-hanafi",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-114",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-115",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-116",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mabsuth-sarakhsi",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-117",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-perhiasan-maliki",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-118",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-119",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-120",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-121",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-perhiasan-shafii",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-122",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-123",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-majmu",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-124",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-125",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-perhiasan-hanbali",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-126",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-127",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-iqna-hajjawi",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-128",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:zakat-perhiasan-wanita",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-129",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-dagang-hanafi",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-130",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-131",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-132",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-dagang-maliki",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-133",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-134",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-135",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-136",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-dagang-shafii",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-137",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-138",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-139",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:fath-al-muin",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-140",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-dagang-hanbali",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-141",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-142",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-143",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:zakat-perdagangan",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-144",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-fitrah-uang-hanafi",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-145",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-146",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-147",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-fitrah-uang-maliki",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-148",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-149",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-150",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-fitrah-uang-shafii",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-151",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-152",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-153",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ianat-al-talibin",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-154",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:zakat-fitrah-uang-hanbali",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-155",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-156",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-157",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:zakat-fitrah-dengan-uang",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-158",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:niat-puasa-hanafi",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-159",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-160",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-161",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:niat-puasa-maliki",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-162",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-163",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-164",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mursyid-al-muin",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-165",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:niat-puasa-shafii",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-166",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-167",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-168",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:fath-al-muin",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-169",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ianat-al-talibin",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-170",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:niat-puasa-hanbali",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-171",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-172",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-173",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-174",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:puasa-musafir-hanafi",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-175",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-176",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-177",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:puasa-musafir-maliki",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-178",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-179",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-180",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-181",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:puasa-musafir-shafii",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-182",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-183",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-majmu",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-184",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-185",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:puasa-musafir-hanbali",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-186",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mughni",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-187",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-188",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-189",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:salam-modal-hanafi",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-190",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-191",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:badai-al-shanai",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-192",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-193",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:salam-modal-maliki",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-194",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-195",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-196",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-197",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:salam-modal-shafii",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-198",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-199",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-200",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mughni-al-muhtaj",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-201",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:salam-modal-hanbali",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-202",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mughni",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-203",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-204",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:jual-beli-salam-modal",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-205",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:istishna-hanafi",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-206",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:badai-al-shanai",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-207",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-208",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-209",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:istishna-maliki",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-210",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-211",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-212",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-213",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:istishna-shafii",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-214",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-umm",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-215",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-216",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-217",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:istishna-hanbali",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-218",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mughni",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-219",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-inshaf",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-220",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:akad-istishna",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-221",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:illa-riba-hanafi",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-222",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-223",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mabsuth-sarakhsi",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-224",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-225",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:illa-riba-maliki",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-226",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-227",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-228",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:bidayat-al-mujtahid",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-229",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:illa-riba-shafii",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-230",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-231",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-majmu",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-232",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-233",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:illa-riba-hanbali",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-234",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-235",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-inshaf",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-236",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:illat-riba-fadhl-nasiah",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-237",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:khiyar-majlis-hanafi",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-238",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-239",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:badai-al-shanai",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-240",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-241",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:khiyar-majlis-maliki",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-242",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-muwaththa",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-243",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-244",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-245",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:khiyar-majlis-shafii",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-246",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-umm",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-247",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-248",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-249",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:khiyar-majlis-hanbali",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-250",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mughni",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-251",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-252",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:khiyar-al-majlis",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-253",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:nikah-wali-hanafi",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-254",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-255",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:badai-al-shanai",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-256",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-257",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:nikah-wali-maliki",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-258",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-259",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-260",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-261",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:nikah-wali-shafii",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-262",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-umm",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-263",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-264",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-265",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:nikah-wali-hanbali",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-266",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mughni",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-267",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-268",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:nikah-tanpa-wali",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-269",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:talak-tiga-hanafi",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-270",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-271",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-272",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:talak-tiga-maliki",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-273",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-274",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-275",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-276",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:talak-tiga-shafii",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-277",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-278",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-279",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:nihayat-al-muhtaj",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-280",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:talak-tiga-hanbali",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-281",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-inshaf",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-282",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-283",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-284",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:talak-tiga-khilaf-ali",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-285",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-fiqh-al-islami-wa-adillatuhu",
+    "target": "turath:masalah:talak-tiga-sekaligus",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-001",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:rukun-wudhu",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-002",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:rukun-wudhu",
+    "target": "hadith:bukhari:1",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-003",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "target": "quran:4:43",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-004",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:menyentuh-lawan-jenis-batal-wudhu",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-005",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:mengusap-kepala-wudhu",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-006",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:basmalah-dalam-alfatihah",
+    "target": "quran:1:1",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-007",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:basmalah-dalam-alfatihah",
+    "target": "hadith:muslim:399",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-008",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:bacaan-alfatihah-makmum",
+    "target": "quran:7:204",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-009",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:bacaan-alfatihah-makmum",
+    "target": "hadith:bukhari:756",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-010",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:zakat-perhiasan-wanita",
+    "target": "quran:9:34",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-011",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:zakat-perhiasan-wanita",
+    "target": "hadith:bukhari:1454",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-012",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:zakat-perdagangan",
+    "target": "quran:2:267",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-013",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:zakat-perdagangan",
+    "target": "hadith:abudawud:1562",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-014",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "target": "quran:2:185",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-015",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:niat-puasa-ramadhan-setiap-malam",
+    "target": "hadith:bukhari:1",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-016",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "target": "quran:2:184",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-017",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:puasa-vs-berbuka-bagi-musafir",
+    "target": "quran:2:185",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-018",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:jual-beli-salam-modal",
+    "target": "quran:2:282",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-019",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:jual-beli-salam-modal",
+    "target": "hadith:bukhari:2240",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-020",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:illat-riba-fadhl-nasiah",
+    "target": "quran:2:275",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-021",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:illat-riba-fadhl-nasiah",
+    "target": "hadith:muslim:1587",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-022",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:khiyar-al-majlis",
+    "target": "hadith:bukhari:2079",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-023",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:nikah-tanpa-wali",
+    "target": "quran:2:232",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-024",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:nikah-tanpa-wali",
+    "target": "hadith:abudawud:2083",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-025",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:nikah-tanpa-wali",
+    "target": "hadith:abudawud:2085",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-026",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:talak-tiga-sekaligus",
+    "target": "quran:2:229",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-027",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:talak-tiga-sekaligus",
+    "target": "quran:2:230",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-028",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:rukun-wudhu-hanafi",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-029",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:rukun-wudhu-maliki",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-030",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:rukun-wudhu-maliki",
+    "target": "hadith:bukhari:1",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-031",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:rukun-wudhu-shafii",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-032",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:rukun-wudhu-shafii",
+    "target": "hadith:bukhari:1",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-033",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:rukun-wudhu-hanbali",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-034",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:rukun-wudhu-hanbali",
+    "target": "hadith:bukhari:1",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-035",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:sentuh-lawan-jenis-hanafi",
+    "target": "quran:4:43",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-036",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:sentuh-lawan-jenis-maliki",
+    "target": "quran:4:43",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-037",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:sentuh-lawan-jenis-shafii",
+    "target": "quran:4:43",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-038",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:sentuh-lawan-jenis-shafii",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-039",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:sentuh-lawan-jenis-shafii-marjuh",
+    "target": "quran:4:43",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-040",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:sentuh-lawan-jenis-hanbali",
+    "target": "quran:4:43",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-041",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:usap-kepala-hanafi",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-042",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:usap-kepala-maliki",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-043",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:usap-kepala-shafii",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-044",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:usap-kepala-hanbali",
+    "target": "quran:5:6",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-045",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:basmalah-hanafi",
+    "target": "hadith:muslim:399",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-046",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:basmalah-maliki",
+    "target": "hadith:muslim:399",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-047",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:basmalah-shafii",
+    "target": "quran:1:1",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-048",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:basmalah-shafii",
+    "target": "hadith:bukhari:756",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-049",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:basmalah-hanbali",
+    "target": "quran:1:1",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-050",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:basmalah-hanbali",
+    "target": "hadith:muslim:399",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-051",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:fatihah-makmum-hanafi",
+    "target": "quran:7:204",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-052",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:fatihah-makmum-maliki",
+    "target": "quran:7:204",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-053",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:fatihah-makmum-maliki",
+    "target": "hadith:bukhari:756",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-054",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:fatihah-makmum-shafii",
+    "target": "hadith:bukhari:756",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-055",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:fatihah-makmum-shafii-qadim",
+    "target": "quran:7:204",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-056",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:fatihah-makmum-hanbali",
+    "target": "quran:7:204",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-057",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:fatihah-makmum-hanbali",
+    "target": "hadith:bukhari:756",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-058",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-perhiasan-hanafi",
+    "target": "quran:9:34",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-059",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-perhiasan-hanafi",
+    "target": "hadith:bukhari:1454",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-060",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-perhiasan-maliki",
+    "target": "hadith:bukhari:1454",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-061",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-perhiasan-shafii",
+    "target": "hadith:bukhari:1454",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-062",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-perhiasan-hanbali",
+    "target": "hadith:bukhari:1454",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-063",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-hanafi",
+    "target": "quran:2:267",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-064",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-hanafi",
+    "target": "hadith:abudawud:1562",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-065",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-maliki",
+    "target": "quran:2:267",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-066",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-maliki",
+    "target": "hadith:abudawud:1562",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-067",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-shafii",
+    "target": "quran:2:267",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-068",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-shafii",
+    "target": "hadith:abudawud:1562",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-069",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-hanbali",
+    "target": "quran:2:267",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-070",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-hanbali",
+    "target": "hadith:abudawud:1562",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-071",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:niat-puasa-hanafi",
+    "target": "quran:2:185",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-072",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:niat-puasa-hanafi",
+    "target": "hadith:bukhari:1",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-073",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:niat-puasa-maliki",
+    "target": "quran:2:185",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-074",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:niat-puasa-maliki",
+    "target": "hadith:bukhari:1",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-075",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:niat-puasa-shafii",
+    "target": "quran:2:185",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-076",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:niat-puasa-shafii",
+    "target": "hadith:bukhari:1",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-077",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:niat-puasa-hanbali",
+    "target": "quran:2:185",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-078",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:niat-puasa-hanbali",
+    "target": "hadith:bukhari:1",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-079",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:puasa-musafir-hanafi",
+    "target": "quran:2:184",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-080",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:puasa-musafir-maliki",
+    "target": "quran:2:184",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-081",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:puasa-musafir-shafii",
+    "target": "quran:2:184",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-082",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:puasa-musafir-hanbali",
+    "target": "quran:2:185",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-083",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:salam-modal-hanafi",
+    "target": "hadith:bukhari:2240",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-084",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:salam-modal-maliki",
+    "target": "hadith:bukhari:2240",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-085",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:salam-modal-shafii",
+    "target": "hadith:bukhari:2240",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-086",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:salam-modal-hanbali",
+    "target": "hadith:bukhari:2240",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-087",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:illa-riba-hanafi",
+    "target": "hadith:muslim:1587",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-088",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:illa-riba-maliki",
+    "target": "hadith:muslim:1587",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-089",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:illa-riba-shafii",
+    "target": "hadith:muslim:1587",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-090",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:illa-riba-hanbali",
+    "target": "hadith:muslim:1587",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-091",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:khiyar-majlis-shafii",
+    "target": "hadith:bukhari:2079",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-092",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:khiyar-majlis-hanbali",
+    "target": "hadith:bukhari:2079",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-093",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:nikah-wali-hanafi",
+    "target": "quran:2:232",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-094",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:nikah-wali-maliki",
+    "target": "hadith:abudawud:2083",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-095",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:nikah-wali-maliki",
+    "target": "hadith:abudawud:2085",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-096",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:nikah-wali-shafii",
+    "target": "hadith:abudawud:2083",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-097",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:nikah-wali-shafii",
+    "target": "hadith:abudawud:2085",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-098",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:nikah-wali-hanbali",
+    "target": "hadith:abudawud:2083",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-099",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:nikah-wali-hanbali",
+    "target": "hadith:abudawud:2085",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-100",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-hanafi",
+    "target": "quran:2:229",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-101",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-hanafi",
+    "target": "quran:2:230",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-102",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-maliki",
+    "target": "quran:2:229",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-103",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-maliki",
+    "target": "quran:2:230",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-104",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-shafii",
+    "target": "quran:2:229",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-105",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-shafii",
+    "target": "quran:2:230",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-106",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-hanbali",
+    "target": "quran:2:229",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-107",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-hanbali",
+    "target": "quran:2:230",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-108",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-khilaf-ali",
+    "target": "quran:2:229",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  }
+]

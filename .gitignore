@@ -1,0 +1,11 @@
+node_modules/
+dist/
+web/dist/
+web/public/turath-graph.json
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+.DS_Store
+.env*
+coverage/

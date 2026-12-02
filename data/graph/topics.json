@@ -1,0 +1,62 @@
+[
+  {
+    "uri": "turath:topic:taharah",
+    "type": "topic",
+    "slug": "taharah",
+    "name": "Purification (Kitab al-Taharah)",
+    "name_ar": "كتاب الطهارة",
+    "name_id": "Thaharah (Bersuci)",
+    "order": 1,
+    "description": "Legal rulings on ritual purity, wudhu pillars, nullifiers of ablution, and wiping in ablution."
+  },
+  {
+    "uri": "turath:topic:salah",
+    "type": "topic",
+    "slug": "salah",
+    "name": "Prayer (Kitab al-Salah)",
+    "name_ar": "كتاب الصلاة",
+    "name_id": "Shalat",
+    "order": 2,
+    "description": "Legal rulings on Al-Fatihah, Basmalah recitation, Qunut in Fajr, and Witr prayer."
+  },
+  {
+    "uri": "turath:topic:zakah",
+    "type": "topic",
+    "slug": "zakah",
+    "name": "Obligatory Alms (Kitab al-Zakah)",
+    "name_ar": "كتاب الزكاة",
+    "name_id": "Zakat",
+    "order": 3,
+    "description": "Legal rulings on zakatable wealth including gold jewelry, trade inventory, and Zakat al-Fitr."
+  },
+  {
+    "uri": "turath:topic:siyam",
+    "type": "topic",
+    "slug": "siyam",
+    "name": "Fasting (Kitab al-Siyam)",
+    "name_ar": "كتاب الصيام",
+    "name_id": "Puasa (Shiyam)",
+    "order": 4,
+    "description": "Legal rulings on Ramadhan intention timing and fasting vs breaking fast while traveling."
+  },
+  {
+    "uri": "turath:topic:muamalat",
+    "type": "topic",
+    "slug": "muamalat",
+    "name": "Commercial Transactions (Kitab al-Buyu')",
+    "name_ar": "كتاب البيوع والمعاملات",
+    "name_id": "Muamalat & Jual Beli",
+    "order": 5,
+    "description": "Contract rules for Salam, Istishna', Riba 'illah, and Khiyar al-Majlis."
+  },
+  {
+    "uri": "turath:topic:munakahat",
+    "type": "topic",
+    "slug": "munakahat",
+    "name": "Marriage & Family Law (Kitab al-Nikah)",
+    "name_ar": "كتاب النكاح والطلاق",
+    "name_id": "Munakahat (Nikah & Talak)",
+    "order": 6,
+    "description": "Marriage guardianship (wali) requirements and triple divorce pronouncements."
+  }
+]

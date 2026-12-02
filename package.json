@@ -1,0 +1,69 @@
+{
+  "name": "turath-graph",
+  "version": "0.1.0",
+  "description": "Open Epistemic Knowledge Graph for classical Sunni Islamic jurisprudence (4 madhahib: Matan-Sharh-Hashiyah lineage, tarjih hierarchy, and comparative fiqh)",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ridlo Abelian <ridlofalaky@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ridloabelian/turath-graph.git"
+  },
+  "homepage": "https://github.com/ridloabelian/turath-graph#readme",
+  "bugs": {
+    "url": "https://github.com/ridloabelian/turath-graph/issues"
+  },
+  "keywords": [
+    "islamic-jurisprudence",
+    "fiqh",
+    "knowledge-graph",
+    "madhhab",
+    "turath",
+    "mcp",
+    "sqlite",
+    "graphml",
+    "json-ld"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "bin": {
+    "turath-graph": "./dist/cli.js",
+    "turath-graph-mcp": "./dist/mcp.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "data",
+    "LICENSE",
+    "LICENSE-DATA",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit && tsc -p web/tsconfig.json --noEmit",
+    "test": "vitest run",
+    "validate": "tsx src/cli.ts validate",
+    "build:exports": "tsx scripts/build-exports.ts",
+    "build:core": "tsc",
+    "build:web": "vite build --config web/vite.config.ts",
+    "build": "npm run build:exports && npm run build:core && npm run build:web",
+    "dev:web": "vite --config web/vite.config.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "cytoscape": "^3.35.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
