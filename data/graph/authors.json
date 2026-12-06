@@ -1448,5 +1448,423 @@
     "sources": [
       { "bib_id": "zuhayli-fiqh-islami" }
     ]
+  },
+  {
+    "uri": "turath:author:ba-fadl-al-hadrami",
+    "type": "author",
+    "slug": "ba-fadl-al-hadrami",
+    "name": "'Abd Allah Ba Fadl al-Hadrami",
+    "name_ar": "عبد الله بن عبد الرحمن بافضل الحضرمي",
+    "full_name": "'Abd Allah ibn 'Abd al-Rahman Ba Fadl al-Hadrami",
+    "death_ah": 918,
+    "century_ah": 10,
+    "madhhab": "shafii",
+    "tabaqah": "Muta'akhkhirin / Hadrami Verifier",
+    "rank_in_madhhab": "mujtahid_fatwa",
+    "region": "Hadramaut (Yemen)",
+    "verified_summary": "Hadrami Shafi'i jurist who authored al-Muqaddimah al-Hadramiyyah, widely studied in Yemen, Hijaz, and Southeast Asia.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "qawasimi-madkhal-shafii" }
+    ]
+  },
+  {
+    "uri": "turath:author:said-ba-asyin",
+    "type": "author",
+    "slug": "said-ba-asyin",
+    "name": "Sa'id ibn Muhammad Ba 'Asyin",
+    "name_ar": "سعيد بن محمد باعشن",
+    "full_name": "Sa'id ibn Muhammad Ba 'Asyin al-Daw'ani al-Hadrami",
+    "death_ah": 1270,
+    "century_ah": 13,
+    "madhhab": "shafii",
+    "tabaqah": "Late Hadrami Muhaqqiq",
+    "rank_in_madhhab": "muhaqqiq",
+    "region": "Hadramaut (Yemen)",
+    "verified_summary": "Hadrami Shafi'i scholar best known for Busyra al-Karim, a major commentary on al-Muqaddimah al-Hadramiyyah.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "saqqaf-fawaid-makkiyyah" }
+    ]
+  },
+  {
+    "uri": "turath:author:ba-alawi-al-hadrami",
+    "type": "author",
+    "slug": "ba-alawi-al-hadrami",
+    "name": "Sayyid 'Abd Allah ibn Husayn Ba 'Alawi",
+    "name_ar": "عبد الله بن حسين بن طاهر باعلوي",
+    "full_name": "'Abd Allah ibn Husayn ibn Tahir Ba 'Alawi al-Hadrami",
+    "death_ah": 1272,
+    "century_ah": 13,
+    "madhhab": "shafii",
+    "tabaqah": "Late Hadrami Scholar",
+    "rank_in_madhhab": "muhaqqiq",
+    "region": "Hadramaut (Yemen)",
+    "verified_summary": "Hadrami Shafi'i jurist who composed Sullam al-Taufiq, a foundational primer in Nusantara pesantren curricula.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "bruinessen-kitab-kuning" }
+    ]
+  },
+  {
+    "uri": "turath:author:abd-al-rahman-ba-alawi",
+    "type": "author",
+    "slug": "abd-al-rahman-ba-alawi",
+    "name": "'Abd al-Rahman al-Mashhur Ba 'Alawi",
+    "name_ar": "عبد الرحمن بن محمد المشهور باعلوي",
+    "full_name": "'Abd al-Rahman ibn Muhammad al-Mashhur Ba 'Alawi",
+    "death_ah": 1320,
+    "century_ah": 14,
+    "madhhab": "shafii",
+    "tabaqah": "Late Hadrami Mufti",
+    "rank_in_madhhab": "mujtahid_fatwa",
+    "region": "Hadramaut (Yemen)",
+    "verified_summary": "Mufti of Tarim who compiled Bughyat al-Mustarsyidin synthesizing fatwas of late Hadrami, Hijazi, and Egyptian Shafi'i verifiers.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "bruinessen-kitab-kuning" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-saqqaf-alawi",
+    "type": "author",
+    "slug": "al-saqqaf-alawi",
+    "name": "'Alawi ibn Ahmad al-Saqqaf",
+    "name_ar": "علوي بن أحمد السقاف",
+    "full_name": "'Alawi ibn Ahmad ibn 'Abd al-Rahman al-Saqqaf",
+    "death_ah": 1335,
+    "century_ah": 14,
+    "madhhab": "shafii",
+    "tabaqah": "Late Makkan Muhashshi",
+    "rank_in_madhhab": "muhashshi",
+    "region": "Makkah (Hijaz)",
+    "verified_summary": "Makkan Shafi'i jurist and author of al-Fawa'id al-Makkiyyah and Tarsyih al-Mustafidin on Fath al-Mu'in.",
+    "sources": [
+      { "bib_id": "saqqaf-fawaid-makkiyyah" },
+      { "bib_id": "zirkili-alam" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-jassas",
+    "type": "author",
+    "slug": "al-jassas",
+    "name": "Abu Bakr al-Jassas al-Razi",
+    "name_ar": "أبو بكر الجصاص الرازي",
+    "full_name": "Ahmad ibn 'Ali Abu Bakr al-Razi al-Jassas",
+    "death_ah": 370,
+    "century_ah": 4,
+    "madhhab": "hanafi",
+    "tabaqah": "Ahl al-Takhrij (Classical Hanafi Imam)",
+    "rank_in_madhhab": "mujtahid_madhhab",
+    "region": "Baghdad",
+    "verified_summary": "Leading fourth-century Hanafi jurist and exegete who authored Syarh Mukhtashar al-Tahawi and Ahkam al-Qur'an.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "zarqa-madkhal-fiqhi" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-zaylai",
+    "type": "author",
+    "slug": "al-zaylai",
+    "name": "Fakhr al-Din al-Zayla'i",
+    "name_ar": "فخر الدين عثمان الزيلعي",
+    "full_name": "'Uthman ibn 'Ali Fakhr al-Din al-Zayla'i",
+    "death_ah": 743,
+    "century_ah": 8,
+    "madhhab": "hanafi",
+    "tabaqah": "Ahl al-Tarjih",
+    "rank_in_madhhab": "mujtahid_tarjih",
+    "region": "Egypt (Cairo)",
+    "verified_summary": "Renowned Cairene Hanafi verifier whose Tabyin al-Haqa'iq is one of the primary commentaries on Kanz al-Daqa'iq.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "ibn-abidin-rasm-mufti" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-babarti",
+    "type": "author",
+    "slug": "al-babarti",
+    "name": "Akmal al-Din al-Babarti",
+    "name_ar": "أكمل الدين محمد البابرتي",
+    "full_name": "Muhammad ibn Mahmud Akmal al-Din al-Babarti",
+    "death_ah": 786,
+    "century_ah": 8,
+    "madhhab": "hanafi",
+    "tabaqah": "Sharih al-Hidayah",
+    "rank_in_madhhab": "muhaqqiq",
+    "region": "Egypt (Cairo)",
+    "verified_summary": "Mamluk-era Hanafi authority in Cairo who authored al-'Inayah Syarh al-Hidayah, regularly printed in the margins of Fath al-Qadir.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "ibn-abidin-rasm-mufti" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-shurunbulali",
+    "type": "author",
+    "slug": "al-shurunbulali",
+    "name": "Hasan ibn 'Ammar al-Shurunbulali",
+    "name_ar": "حسن بن عمار الشرنبلالي",
+    "full_name": "Hasan ibn 'Ammar al-Wafa'i al-Shurunbulali",
+    "death_ah": 1069,
+    "century_ah": 11,
+    "madhhab": "hanafi",
+    "tabaqah": "Muta'akhkhirin (Al-Azhar Hanafi Authority)",
+    "rank_in_madhhab": "mujtahid_fatwa",
+    "region": "Egypt (Al-Azhar)",
+    "verified_summary": "Preeminent Azhari Hanafi jurist of the 11th century AH who authored Nur al-Idhah and its commentary Maraqi al-Falah.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "ibn-abidin-rasm-mufti" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-tahtawi",
+    "type": "author",
+    "slug": "al-tahtawi",
+    "name": "Ahmad ibn Muhammad al-Tahtawi",
+    "name_ar": "أحمد بن محمد الطحطاوي",
+    "full_name": "Ahmad ibn Muhammad ibn Isma'il al-Tahtawi",
+    "death_ah": 1231,
+    "century_ah": 13,
+    "madhhab": "hanafi",
+    "tabaqah": "Late Egyptian Muhashshi",
+    "rank_in_madhhab": "muhashshi",
+    "region": "Egypt (Al-Azhar)",
+    "verified_summary": "Leading Egyptian Hanafi mufti and glossator whose Hashiyah on Maraqi al-Falah and al-Durr al-Mukhtar is widely relied upon for worship rulings.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "ibn-abidin-rasm-mufti" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-qadi-abd-al-wahhab",
+    "type": "author",
+    "slug": "al-qadi-abd-al-wahhab",
+    "name": "Al-Qadi 'Abd al-Wahhab al-Baghdadi",
+    "name_ar": "القاضي عبد الوهاب البغدادي",
+    "full_name": "'Abd al-Wahhab ibn 'Ali ibn Nasr al-Tha'labi al-Baghdadi",
+    "death_ah": 422,
+    "century_ah": 5,
+    "madhhab": "maliki",
+    "tabaqah": "Iraqi Maliki School Pillar",
+    "rank_in_madhhab": "mujtahid_madhhab",
+    "region": "Baghdad / Egypt",
+    "verified_summary": "Eminent Iraqi Maliki judge and systematizer whose al-Talqin condensed the school's substantive law and shaped later manuals.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "hajawi-fikr-sami" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-qarafi",
+    "type": "author",
+    "slug": "al-qarafi",
+    "name": "Shihab al-Din al-Qarafi",
+    "name_ar": "شهاب الدين أحمد القرافي",
+    "full_name": "Ahmad ibn Idris Shihab al-Din al-Qarafi",
+    "death_ah": 684,
+    "century_ah": 7,
+    "madhhab": "maliki",
+    "tabaqah": "Ahl al-Tarjih wa al-Qawa'id",
+    "rank_in_madhhab": "mujtahid_tarjih",
+    "region": "Egypt",
+    "verified_summary": "Major Egyptian Maliki legal theorist and jurist whose al-Dzakhirah synthesized four primary school mothers into a comprehensive reference.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "ali-istilah-malikiyyah" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-nafrawi",
+    "type": "author",
+    "slug": "al-nafrawi",
+    "name": "Ahmad ibn Ghunaym al-Nafrawi",
+    "name_ar": "أحمد بن غنيم النفراوي",
+    "full_name": "Ahmad ibn Ghunaym ibn Salim al-Nafrawi al-Azhari",
+    "death_ah": 1126,
+    "century_ah": 12,
+    "madhhab": "maliki",
+    "tabaqah": "Muta'akhkhirin (Al-Azhar Maliki Verifier)",
+    "rank_in_madhhab": "muhaqqiq",
+    "region": "Egypt (Al-Azhar)",
+    "verified_summary": "Azhari Maliki scholar whose al-Fawakih al-Dawani is the standard late commentary on Risalah Ibn Abi Zayd.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "ali-istilah-malikiyyah" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-adawi",
+    "type": "author",
+    "slug": "al-adawi",
+    "name": "'Ali al-Sa'idi al-'Adawi",
+    "name_ar": "علي بن أحمد الصعيدي العدوي",
+    "full_name": "'Ali ibn Ahmad al-Sa'idi al-'Adawi al-Maliki",
+    "death_ah": 1189,
+    "century_ah": 12,
+    "madhhab": "maliki",
+    "tabaqah": "Late Egyptian Muhashshi",
+    "rank_in_madhhab": "muhashshi",
+    "region": "Egypt (Al-Azhar)",
+    "verified_summary": "Influential Upper Egyptian Azhari Maliki glossator whose Hashiyah on Syarh al-Kharasyi (and on Kifayat al-Thalib) mentored al-Dardir's generation.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "ali-istilah-malikiyyah" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-abi-al-azhari",
+    "type": "author",
+    "slug": "al-abi-al-azhari",
+    "name": "Salih 'Abd al-Sami' al-Abi al-Azhari",
+    "name_ar": "صالح عبد السميع الآبي الأزهري",
+    "full_name": "Salih ibn 'Abd al-Sami' al-Abi al-Azhari",
+    "death_ah": 1335,
+    "century_ah": 14,
+    "madhhab": "maliki",
+    "tabaqah": "Modern Azhari Maliki Commentator",
+    "rank_in_madhhab": "muhaqqiq",
+    "region": "Egypt (Al-Azhar)",
+    "verified_summary": "Late Azhari Maliki teacher who composed al-Thamar al-Dani, a clear teaching commentary on Risalah Ibn Abi Zayd.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "ali-istilah-malikiyyah" }
+    ]
+  },
+  {
+    "uri": "turath:author:baha-al-din-al-maqdisi",
+    "type": "author",
+    "slug": "baha-al-din-al-maqdisi",
+    "name": "Baha' al-Din al-Maqdisi",
+    "name_ar": "بهاء الدين عبد الرحمن المقدسي",
+    "full_name": "'Abd al-Rahman ibn Ibrahim Baha' al-Din al-Maqdisi",
+    "death_ah": 624,
+    "century_ah": 7,
+    "madhhab": "hanbali",
+    "tabaqah": "Middle Hanbali Commentator",
+    "rank_in_madhhab": "muhaqqiq",
+    "region": "Damascus",
+    "verified_summary": "Student of Ibn Qudamah who wrote al-'Uddah Syarh al-'Umdah, the classic instructional commentary on 'Umdat al-Fiqh.",
+    "sources": [
+      { "bib_id": "ibn-badran-madkhal-hanbali" },
+      { "bib_id": "abu-zayd-madkhal-mufassal" }
+    ]
+  },
+  {
+    "uri": "turath:author:shams-al-din-ibn-qudamah",
+    "type": "author",
+    "slug": "shams-al-din-ibn-qudamah",
+    "name": "Shams al-Din Ibn Qudamah",
+    "name_ar": "شمس الدين عبد الرحمن بن محمد ابن قدامة",
+    "full_name": "'Abd al-Rahman ibn Muhammad Shams al-Din Ibn Qudamah al-Maqdisi",
+    "death_ah": 682,
+    "century_ah": 7,
+    "madhhab": "hanbali",
+    "tabaqah": "Middle Hanbali Verifier",
+    "rank_in_madhhab": "mujtahid_tarjih",
+    "region": "Damascus",
+    "verified_summary": "Nephew of Muwaffaq al-Din Ibn Qudamah and first Hanbali chief judge of Damascus, author of al-Syarh al-Kabir on al-Muqni'.",
+    "sources": [
+      { "bib_id": "ibn-badran-madkhal-hanbali" },
+      { "bib_id": "zirkili-alam" }
+    ]
+  },
+  {
+    "uri": "turath:author:ibn-muflih",
+    "type": "author",
+    "slug": "ibn-muflih",
+    "name": "Shams al-Din Ibn Muflih",
+    "name_ar": "شمس الدين محمد بن مفلح المقدسي",
+    "full_name": "Muhammad ibn Muflih ibn Muhammad al-Maqdisi",
+    "death_ah": 763,
+    "century_ah": 8,
+    "madhhab": "hanbali",
+    "tabaqah": "Middle Hanbali Verifier (Pre-Tashih)",
+    "rank_in_madhhab": "mujtahid_tarjih",
+    "region": "Damascus",
+    "verified_summary": "Foremost student of Ibn Taymiyyah and author of Kitab al-Furu', which directly prompted al-Mardawi's tashih in al-Inshaf.",
+    "sources": [
+      { "bib_id": "ibn-badran-madkhal-hanbali" },
+      { "bib_id": "abu-zayd-madkhal-mufassal" }
+    ]
+  },
+  {
+    "uri": "turath:author:ibn-rajab",
+    "type": "author",
+    "slug": "ibn-rajab",
+    "name": "Zayn al-Din Ibn Rajab al-Hanbali",
+    "name_ar": "زين الدين عبد الرحمن بن رجب الحنبلي",
+    "full_name": "'Abd al-Rahman ibn Ahmad ibn Rajab al-Baghdadi al-Dimashqi",
+    "death_ah": 795,
+    "century_ah": 8,
+    "madhhab": "hanbali",
+    "tabaqah": "Middle Hanbali Muhaqqiq",
+    "rank_in_madhhab": "muhaqqiq",
+    "region": "Damascus",
+    "verified_summary": "Master Hanbali hadith scholar and jurist whose al-Qawa'id fi al-Fiqh al-Islami systematized cross-chapter Hanbali legal maxims.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "abu-zayd-madkhal-mufassal" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-taghlibi",
+    "type": "author",
+    "slug": "al-taghlibi",
+    "name": "'Abd al-Qadir al-Taghlibi",
+    "name_ar": "عبد القادر بن عمر التغلبي",
+    "full_name": "'Abd al-Qadir ibn 'Umar al-Taghlibi al-Shaybani",
+    "death_ah": 1135,
+    "century_ah": 12,
+    "madhhab": "hanbali",
+    "tabaqah": "Late Damascene Hanbali Commentator",
+    "rank_in_madhhab": "muhaqqiq",
+    "region": "Damascus",
+    "verified_summary": "Damascene Hanbali jurist who authored Nayl al-Ma'arib bi-Syarh Dalil al-Thalib.",
+    "sources": [
+      { "bib_id": "ibn-badran-madkhal-hanbali" },
+      { "bib_id": "abu-zayd-madkhal-mufassal" }
+    ]
+  },
+  {
+    "uri": "turath:author:al-ruhaybani",
+    "type": "author",
+    "slug": "al-ruhaybani",
+    "name": "Mustafa al-Suyuti al-Ruhaybani",
+    "name_ar": "مصطفى بن سعد السيوطي الرحيباني",
+    "full_name": "Mustafa ibn Sa'd ibn 'Abduh al-Suyuti al-Ruhaybani",
+    "death_ah": 1243,
+    "century_ah": 13,
+    "madhhab": "hanbali",
+    "tabaqah": "Late Damascene Hanbali Authority",
+    "rank_in_madhhab": "muhaqqiq",
+    "region": "Damascus",
+    "verified_summary": "Major late Damascene Hanbali authority who authored Mathalib Uli al-Nuha fi Syarh Ghayat al-Muntaha.",
+    "sources": [
+      { "bib_id": "zirkili-alam" },
+      { "bib_id": "abu-zayd-madkhal-mufassal" }
+    ]
+  },
+  {
+    "uri": "turath:author:ibn-duwayyan",
+    "type": "author",
+    "slug": "ibn-duwayyan",
+    "name": "Ibrahim Ibn Duwayyan",
+    "name_ar": "إبراهيم بن محمد بن ضويان",
+    "full_name": "Ibrahim ibn Muhammad ibn Salim Ibn Duwayyan",
+    "death_ah": 1353,
+    "century_ah": 14,
+    "madhhab": "hanbali",
+    "tabaqah": "Modern Najdi Hanbali Commentator",
+    "rank_in_madhhab": "muhaqqiq",
+    "region": "Najd (Arabian Peninsula)",
+    "verified_summary": "Najdi Hanbali judge and author of Manar al-Sabil fi Syarh al-Dalil, a concise proof-oriented commentary on Dalil al-Thalib.",
+    "sources": [
+      { "bib_id": "abu-zayd-madkhal-mufassal" },
+      { "bib_id": "zirkili-alam" }
+    ]
   }
 ]

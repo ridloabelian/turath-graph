@@ -58,5 +58,35 @@
     "name_id": "Munakahat (Nikah & Talak)",
     "order": 6,
     "description": "Marriage guardianship (wali) requirements and triple divorce pronouncements."
+  },
+  {
+    "uri": "turath:topic:hajj",
+    "type": "topic",
+    "slug": "hajj",
+    "name": "Hajj & Umrah (Kitab al-Hajj)",
+    "name_ar": "كتاب الحج",
+    "name_id": "Haji & Umrah",
+    "order": 7,
+    "description": "Legal rulings on the obligatory status of Umrah and immediacy vs deferment of Hajj performance."
+  },
+  {
+    "uri": "turath:topic:waqf",
+    "type": "topic",
+    "slug": "waqf",
+    "name": "Endowment & Charity (Kitab al-Waqf wa al-Hibah)",
+    "name_ar": "كتاب الوقف والهبة",
+    "name_id": "Wakaf & Hibah",
+    "order": 8,
+    "description": "Legal rulings on cash endowments (waqf al-nuqud) and ownership/bindingness of endowed property."
+  },
+  {
+    "uri": "turath:topic:faraidh",
+    "type": "topic",
+    "slug": "faraidh",
+    "name": "Inheritance & Estate Law (Kitab al-Fara'id)",
+    "name_ar": "كتاب الفرائض والمواريث",
+    "name_id": "Fara'idh (Waris)",
+    "order": 9,
+    "description": "Estate distribution rules governing the paternal grandfather with siblings and surplus return (radd)."
   }
 ]

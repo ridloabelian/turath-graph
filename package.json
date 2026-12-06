@@ -1,6 +1,6 @@
 {
   "name": "turath-graph",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Open Epistemic Knowledge Graph for classical Sunni Islamic jurisprudence (4 madhahib: Matan-Sharh-Hashiyah lineage, tarjih hierarchy, and comparative fiqh)",
   "type": "module",
   "license": "MIT",
@@ -48,11 +48,13 @@
     "typecheck": "tsc --noEmit && tsc -p web/tsconfig.json --noEmit",
     "test": "vitest run",
     "validate": "tsx src/cli.ts validate",
+    "sync:edges": "tsx scripts/sync-derived-edges.ts",
     "build:exports": "tsx scripts/build-exports.ts",
     "build:core": "tsc",
     "build:web": "vite build --config web/vite.config.ts",
     "build": "npm run build:exports && npm run build:core && npm run build:web",
-    "dev:web": "vite --config web/vite.config.ts"
+    "dev:web": "vite --config web/vite.config.ts",
+    "deploy:pages": "tsx scripts/deploy-pages.ts"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",

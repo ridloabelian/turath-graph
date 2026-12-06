@@ -10,6 +10,7 @@ export interface ExportArtifacts {
   jsonldPath: string;
   jsonPath: string;
   webJsonPath?: string;
+  webExportsDir?: string;
   stats: DatasetStats;
 }
 
@@ -224,7 +225,7 @@ export function buildJsonLd(dataset: TurathDataset): Record<string, unknown> {
       description: 'schema:description',
       author: 'schema:author'
     },
-    '@id': 'turath:dataset:v0.1.0',
+    '@id': `turath:dataset:v${dataset.metadata.version}`,
     licenseCode: dataset.metadata.license_code,
     licenseData: dataset.metadata.license_data,
     '@graph': graph
@@ -233,12 +234,13 @@ export function buildJsonLd(dataset: TurathDataset): Record<string, unknown> {
 
 /**
  * Compile and write all open graph exports (SQLite, GraphML, JSON-LD, JSON bundle)
- * plus optional `web/public/turath-graph.json`.
+ * plus optional `web/public/turath-graph.json` and `web/public/exports/`.
  */
 export function exportAll(
   dataset: TurathDataset,
   outDir: string,
-  webPublicPath?: string
+  webPublicPath?: string,
+  webExportsDir?: string
 ): ExportArtifacts {
   fs.mkdirSync(outDir, { recursive: true });
 
@@ -266,12 +268,25 @@ export function exportAll(
     fs.writeFileSync(webPublicPath, webBundle, 'utf8');
   }
 
+  if (webExportsDir) {
+    fs.mkdirSync(webExportsDir, { recursive: true });
+    for (const fileName of [
+      'turath-graph.sqlite',
+      'turath-graph.graphml',
+      'turath-graph.jsonld',
+      'turath-graph.json'
+    ]) {
+      fs.copyFileSync(path.join(outDir, fileName), path.join(webExportsDir, fileName));
+    }
+  }
+
   return {
     sqlitePath,
     graphmlPath,
     jsonldPath,
     jsonPath,
     ...(webPublicPath ? { webJsonPath: webPublicPath } : {}),
+    ...(webExportsDir ? { webExportsDir } : {}),
     stats
   };
 }

@@ -1,5 +1,6 @@
 import { DatabaseSync } from 'node:sqlite';
 import type { TurathDataset } from '../schema/graph.js';
+import { normalizeSearchText } from './normalize.js';
 
 export interface SqliteSearchOptions {
   type?: 'author' | 'book' | 'topic' | 'masalah' | 'ruling_position';
@@ -93,6 +94,7 @@ export function compileToSqlite(dataset: TurathDataset, dbPath = ':memory:'): Da
       title_ar,
       alt_titles,
       summary,
+      search_norm,
       tokenize = 'unicode61 remove_diacritics 2'
     );
 
@@ -116,8 +118,8 @@ export function compileToSqlite(dataset: TurathDataset, dbPath = ':memory:'): Da
   `);
 
   const insertFts = db.prepare(`
-    INSERT INTO nodes_fts (uri, type, madhhab, title, title_ar, alt_titles, summary)
-    VALUES (?, ?, ?, ?, ?, ?, ?)
+    INSERT INTO nodes_fts (uri, type, madhhab, title, title_ar, alt_titles, summary, search_norm)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?)
   `);
 
   const insertEdge = db.prepare(`
@@ -142,6 +144,7 @@ export function compileToSqlite(dataset: TurathDataset, dbPath = ':memory:'): Da
     }
 
     for (const a of dataset.authors) {
+      const altText = `${a.full_name} ${a.slug.replace(/-/g, ' ')} ${a.tabaqah} ${a.region} ${a.madhhab}`;
       insertNode.run(
         a.uri,
         a.type,
@@ -161,8 +164,9 @@ export function compileToSqlite(dataset: TurathDataset, dbPath = ':memory:'): Da
         a.madhhab,
         a.name,
         a.name_ar,
-        `${a.full_name} ${a.slug.replace(/-/g, ' ')} ${a.tabaqah} ${a.region}`,
-        a.verified_summary
+        altText,
+        a.verified_summary,
+        normalizeSearchText(`${a.name} ${a.name_ar} ${altText} ${a.verified_summary}`)
       );
     }
 
@@ -173,6 +177,7 @@ export function compileToSqlite(dataset: TurathDataset, dbPath = ':memory:'): Da
           return auth ? `${auth.name} ${auth.name_ar} ${auth.full_name}` : uri;
         })
         .join(' ');
+      const altText = `${b.alternate_titles.join(' ')} ${b.slug.replace(/-/g, ' ')} ${b.book_type} ${b.madhhab} ${authorNames}`;
       insertNode.run(
         b.uri,
         b.type,
@@ -192,12 +197,14 @@ export function compileToSqlite(dataset: TurathDataset, dbPath = ':memory:'): Da
         b.madhhab,
         b.title,
         b.title_ar,
-        `${b.alternate_titles.join(' ')} ${b.slug.replace(/-/g, ' ')} ${b.book_type} ${authorNames}`,
-        b.verified_summary
+        altText,
+        b.verified_summary,
+        normalizeSearchText(`${b.title} ${b.title_ar} ${altText} ${b.verified_summary}`)
       );
     }
 
     for (const t of dataset.topics) {
+      const altText = `${t.name_id} ${t.slug.replace(/-/g, ' ')}`;
       insertNode.run(
         t.uri,
         t.type,
@@ -217,12 +224,15 @@ export function compileToSqlite(dataset: TurathDataset, dbPath = ':memory:'): Da
         '',
         t.name,
         t.name_ar,
-        `${t.name_id} ${t.slug.replace(/-/g, ' ')}`,
-        t.description
+        altText,
+        t.description,
+        normalizeSearchText(`${t.name} ${t.name_ar} ${altText} ${t.description}`)
       );
     }
 
     for (const m of dataset.masalah) {
+      const altText = `${m.title_id} ${m.slug.replace(/-/g, ' ')} ${m.question_id}`;
+      const summaryText = `${m.question} ${m.consensus_note}`;
       insertNode.run(
         m.uri,
         m.type,
@@ -242,14 +252,17 @@ export function compileToSqlite(dataset: TurathDataset, dbPath = ':memory:'): Da
         'comparative',
         m.title,
         m.title_ar,
-        `${m.title_id} ${m.slug.replace(/-/g, ' ')} ${m.question_id}`,
-        `${m.question} ${m.consensus_note}`
+        altText,
+        summaryText,
+        normalizeSearchText(`${m.title} ${m.title_ar} ${altText} ${summaryText}`)
       );
     }
 
     for (const r of dataset.rulings) {
       const parentMasalah = masalahMap.get(r.masalah_uri);
       const title = `${parentMasalah?.title ?? r.masalah_uri} — ${r.madhhab} (${r.epistemic_rank})`;
+      const titleAr = parentMasalah?.title_ar ?? '';
+      const altText = `${r.madhhab_term} ${r.summary_id} ${r.slug.replace(/-/g, ' ')} ${r.madhhab}`;
       insertNode.run(
         r.uri,
         r.type,
@@ -268,9 +281,10 @@ export function compileToSqlite(dataset: TurathDataset, dbPath = ':memory:'): Da
         r.type,
         r.madhhab,
         title,
-        parentMasalah?.title_ar ?? '',
-        `${r.madhhab_term} ${r.summary_id} ${r.slug.replace(/-/g, ' ')}`,
-        r.summary
+        titleAr,
+        altText,
+        r.summary,
+        normalizeSearchText(`${title} ${titleAr} ${altText} ${r.summary}`)
       );
     }
 
@@ -292,7 +306,8 @@ export function compileToSqlite(dataset: TurathDataset, dbPath = ':memory:'): Da
 }
 
 /**
- * Search the compiled SQLite FTS5 index safely with optional `type` and `madhhab` filters.
+ * Search the compiled SQLite FTS5 index safely with optional `type` and `madhhab` filters,
+ * supporting normalized Arabic orthography and Latin transliteration variants.
  */
 export function searchSqliteFts(
   db: DatabaseSync,
@@ -301,7 +316,7 @@ export function searchSqliteFts(
 ): SqliteSearchHit[] {
   const limit = Math.max(1, Math.min(100, opts.limit ?? 20));
 
-  const runMatch = (matchExpr: string): SqliteSearchHit[] => {
+  const runMatch = (matchExpr: string, fetchLimit = limit): SqliteSearchHit[] => {
     const filters: string[] = ['nodes_fts MATCH ?'];
     const params: (string | number)[] = [matchExpr];
 
@@ -313,7 +328,7 @@ export function searchSqliteFts(
       filters.push('n.madhhab = ?');
       params.push(opts.madhhab);
     }
-    params.push(limit);
+    params.push(fetchLimit);
 
     const sql = `
       SELECT
@@ -325,7 +340,7 @@ export function searchSqliteFts(
         n.madhhab,
         n.sub_type,
         n.summary,
-        bm25(nodes_fts, 10.0, 10.0, 4.0, 2.0) AS rank
+        bm25(nodes_fts, 10.0, 10.0, 4.0, 2.0, 3.0) AS rank
       FROM nodes_fts
       JOIN nodes n ON n.uri = nodes_fts.uri
       WHERE ${filters.join(' AND ')}
@@ -337,7 +352,10 @@ export function searchSqliteFts(
   };
 
   const andQuery = buildSafeFtsMatchQuery(rawQuery, 'AND');
-  if (!andQuery) {
+  const normQueryText = normalizeSearchText(rawQuery);
+  const normAndQuery = buildSafeFtsMatchQuery(normQueryText, 'AND');
+
+  if (!andQuery && !normAndQuery) {
     // Empty/punctuation-only query returns filtered browse slice
     const filters: string[] = ['1=1'];
     const params: (string | number)[] = [];
@@ -358,14 +376,40 @@ export function searchSqliteFts(
       .all(...params) as unknown as SqliteSearchHit[];
   }
 
-  const hits = runMatch(andQuery);
-  if (hits.length > 0 || !andQuery.includes(' AND ')) {
-    return hits;
+  const mergeHits = (primary: SqliteSearchHit[], secondary: SqliteSearchHit[]): SqliteSearchHit[] => {
+    const byUri = new Map<string, SqliteSearchHit>();
+    for (const h of primary) {
+      byUri.set(h.uri, h);
+    }
+    for (const h of secondary) {
+      const existing = byUri.get(h.uri);
+      if (!existing || h.rank < existing.rank) {
+        byUri.set(h.uri, h);
+      }
+    }
+    return [...byUri.values()]
+      .sort((a, b) => a.rank - b.rank || a.type.localeCompare(b.type) || a.title.localeCompare(b.title))
+      .slice(0, limit);
+  };
+
+  const rawHits = andQuery ? runMatch(andQuery) : [];
+  const normHits =
+    normAndQuery && normAndQuery.toLowerCase() !== (andQuery ?? '').toLowerCase()
+      ? runMatch(normAndQuery)
+      : [];
+
+  const combinedAndHits = mergeHits(rawHits, normHits);
+  if (combinedAndHits.length > 0) {
+    return combinedAndHits;
   }
 
-  const orQuery = buildSafeFtsMatchQuery(rawQuery, 'OR');
-  if (!orQuery) {
-    return [];
-  }
-  return runMatch(orQuery);
+  const normOrQuery = buildSafeFtsMatchQuery(normQueryText, 'OR');
+  const rawOrQuery = buildSafeFtsMatchQuery(rawQuery, 'OR');
+  const orHits = normOrQuery ? runMatch(normOrQuery) : [];
+  const rawOrHits =
+    rawOrQuery && rawOrQuery.toLowerCase() !== (normOrQuery ?? '').toLowerCase()
+      ? runMatch(rawOrQuery)
+      : [];
+
+  return mergeHits(orHits, rawOrHits);
 }

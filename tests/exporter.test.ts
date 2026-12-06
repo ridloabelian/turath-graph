@@ -17,12 +17,15 @@ describe('Open Graph Exporters (SQLite, GraphML, JSON-LD, JSON)', () => {
     tempDirs.length = 0;
   });
 
-  it('exports queryable SQLite, well-formed GraphML, and valid JSON-LD', () => {
+  it('exports queryable SQLite, well-formed GraphML, valid JSON-LD, and webExportsDir copies', () => {
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'turath-export-'));
     tempDirs.push(tmp);
+    const outDir = path.join(tmp, 'exports');
+    const webPublic = path.join(tmp, 'web', 'turath-graph.json');
+    const webExports = path.join(tmp, 'web', 'exports');
 
     const dataset = loadDataset();
-    const artifacts = exportAll(dataset, tmp);
+    const artifacts = exportAll(dataset, outDir, webPublic, webExports);
 
     // 1. SQLite verification
     expect(fs.existsSync(artifacts.sqlitePath)).toBe(true);
@@ -38,6 +41,8 @@ describe('Open Graph Exporters (SQLite, GraphML, JSON-LD, JSON)', () => {
       );
       const hits = searchSqliteFts(db, 'Muntaha al-Iradat');
       expect(hits.some((h) => h.slug === 'muntaha-al-iradat')).toBe(true);
+      const arabicNormHits = searchSqliteFts(db, 'الام');
+      expect(arabicNormHits.some((h) => h.slug === 'al-umm')).toBe(true);
     } finally {
       db.close();
     }
@@ -51,18 +56,29 @@ describe('Open Graph Exporters (SQLite, GraphML, JSON-LD, JSON)', () => {
 
     // 3. JSON-LD verification
     const jsonld = JSON.parse(fs.readFileSync(artifacts.jsonldPath, 'utf8')) as {
+      '@id': string;
       '@context': Record<string, string>;
       '@graph': Array<Record<string, unknown>>;
     };
+    expect(jsonld['@id']).toBe('turath:dataset:v0.2.0');
     expect(jsonld['@context']?.turath).toBeDefined();
     expect(jsonld['@context']?.shamela).toBeDefined();
     expect(jsonld['@graph'].length).toBeGreaterThan(dataset.books.length + dataset.edges.length);
 
-    // 4. JSON bundle verification
+    // 4. JSON bundle & webExportsDir verification
     const jsonBundle = JSON.parse(fs.readFileSync(artifacts.jsonPath, 'utf8')) as {
       books: unknown[];
       stats: { books: number };
     };
     expect(jsonBundle.books.length).toBe(jsonBundle.stats.books);
+    expect(fs.existsSync(webPublic)).toBe(true);
+    for (const fileName of [
+      'turath-graph.sqlite',
+      'turath-graph.graphml',
+      'turath-graph.jsonld',
+      'turath-graph.json'
+    ]) {
+      expect(fs.existsSync(path.join(webExports, fileName))).toBe(true);
+    }
   });
 });

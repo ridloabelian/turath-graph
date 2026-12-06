@@ -2,6 +2,7 @@ node_modules/
 dist/
 web/dist/
 web/public/turath-graph.json
+web/public/exports/
 *.sqlite
 *.sqlite-journal
 *.sqlite-wal

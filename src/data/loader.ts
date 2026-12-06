@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { TURATH_GRAPH_VERSION } from '../version.js';
 import {
   TurathDatasetSchema,
   type TurathDataset
@@ -38,10 +39,10 @@ function readJsonFile(filePath: string): unknown {
 export function loadRawDataset(dataDir: string = resolveDefaultDataDir()): unknown {
   return {
     metadata: {
-      version: '0.1.0',
+      version: TURATH_GRAPH_VERSION,
       license_code: 'MIT',
       license_data: 'CC-BY-4.0',
-      generated_note: 'turath-graph v0.1.0 verified open epistemic dataset'
+      generated_note: `turath-graph v${TURATH_GRAPH_VERSION} verified open epistemic dataset`
     },
     bibliography: readJsonFile(path.join(dataDir, 'bibliography.json')),
     authors: readJsonFile(path.join(dataDir, 'authors.json')),

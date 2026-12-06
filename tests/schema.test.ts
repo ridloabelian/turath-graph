@@ -11,8 +11,9 @@ import {
   authorUri,
   bookUri,
   extractSlug,
-  masalahUri
-} from '../src/schema/graph.js';
+  masalahUri,
+  normalizeSearchText
+} from '../src/index.js';
 
 describe('Canonical URI & Schema Validation', () => {
   it('validates canonical turath URIs and helpers', () => {
@@ -57,5 +58,15 @@ describe('Canonical URI & Schema Validation', () => {
       target: 'turath:al-majmu'
     });
     expect(res.success).toBe(false);
+  });
+
+  it('normalizes Arabic orthography and Latin transliteration variants deterministically', () => {
+    expect(normalizeSearchText('الأُمّ')).toBe('الام');
+    expect(normalizeSearchText('الإِقْناع')).toBe('الاقناع');
+    expect(normalizeSearchText('تحفة المحتاج')).toBe('تحفه المحتاج');
+    expect(normalizeSearchText('مختصر المزنى')).toBe('مختصر المزني');
+    expect(normalizeSearchText("Imam al-Syafi'i")).toBe('imam al-shafi');
+    expect(normalizeSearchText('Al-Furuʿ wa al-Tsawab')).toBe('al-furu wa al-thawab');
+    expect(normalizeSearchText('al-Dzakhiirah')).toBe('al-dhakhirah');
   });
 });

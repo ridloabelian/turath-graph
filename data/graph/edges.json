@@ -972,6 +972,510 @@
     ]
   },
   {
+    "id": "e-lin-80",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-muqaddimah-al-hadramiyyah",
+    "target": "turath:minhaj-al-talibin",
+    "note": "Hadrami 'ibadat matan following al-Nawawi's tarjih in Minhaj",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-81",
+    "type": "SHARH_OF",
+    "source": "turath:al-manhaj-al-qawim",
+    "target": "turath:al-muqaddimah-al-hadramiyyah",
+    "note": "Ibn Hajar al-Haytami's commentary on al-Muqaddimah al-Hadramiyyah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-82",
+    "type": "SHARH_OF",
+    "source": "turath:busyra-al-karim",
+    "target": "turath:al-muqaddimah-al-hadramiyyah",
+    "note": "Sa'id Ba 'Asyin's detailed commentary on al-Muqaddimah al-Hadramiyyah",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-83",
+    "type": "SHARH_OF",
+    "source": "turath:mirqat-suud-al-tashdiq",
+    "target": "turath:sullam-al-taufiq",
+    "note": "Nawawi al-Bantani's commentary on Sullam al-Taufiq",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-84",
+    "type": "SHARH_OF",
+    "source": "turath:nihayat-al-zain",
+    "target": "turath:qurrat-al-ain",
+    "note": "Nawawi al-Bantani's Nusantara commentary on Qurrat al-'Ain",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-85",
+    "type": "HASHIYAH_OF",
+    "source": "turath:tawsyih-ala-ibn-qasim",
+    "target": "turath:fath-al-qarib",
+    "note": "Nawawi al-Bantani's supercommentary on Fath al-Qarib",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-86",
+    "type": "DEPENDS_ON",
+    "source": "turath:bughyat-al-mustarsyidin",
+    "target": "turath:tuhfat-al-muhtaj",
+    "note": "Synthesizes late Hadrami fatwas anchored in Tuhfat al-Muhtaj",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-87",
+    "type": "DEPENDS_ON",
+    "source": "turath:bughyat-al-mustarsyidin",
+    "target": "turath:nihayat-al-muhtaj",
+    "note": "Documents points of comparison with al-Ramli's Nihayat al-Muhtaj",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-88",
+    "type": "HASHIYAH_OF",
+    "source": "turath:tarsyih-al-mustafidin",
+    "target": "turath:fath-al-muin",
+    "note": "Al-Saqqaf's Makkan gloss on Fath al-Mu'in",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-89",
+    "type": "DEPENDS_ON",
+    "source": "turath:fatawa-al-subki",
+    "target": "turath:al-majmu",
+    "note": "Taqi al-Din al-Subki's fatwas engage and extend al-Nawawi's al-Majmu'",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-90",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-fatawa-al-fiqhiyyah-al-kubra",
+    "target": "turath:minhaj-al-talibin",
+    "note": "Ibn Hajar's major fatwa collection applies the Minhaj tarjih framework",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-91",
+    "type": "DEPENDS_ON",
+    "source": "turath:mukhtashar-al-tahawi",
+    "target": "turath:al-ashl",
+    "note": "Distills Hanafi Zahir al-Riwayah positions from al-Shaybani's corpus",
+    "sources": [
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-92",
+    "type": "SHARH_OF",
+    "source": "turath:syarh-mukhtashar-al-tahawi",
+    "target": "turath:mukhtashar-al-tahawi",
+    "note": "Al-Jassas's foundational Iraqi commentary on Mukhtashar al-Tahawi",
+    "sources": [
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-93",
+    "type": "SHARH_OF",
+    "source": "turath:tabyin-al-haqaiq",
+    "target": "turath:kanz-al-daqaiq",
+    "note": "Al-Zayla'i's classical commentary on Kanz al-Daqa'iq",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-94",
+    "type": "SHARH_OF",
+    "source": "turath:al-inayah-syarh-al-hidayah",
+    "target": "turath:al-hidayah",
+    "note": "Al-Babarti's analytical commentary on al-Hidayah",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-95",
+    "type": "DEPENDS_ON",
+    "source": "turath:nur-al-idhah",
+    "target": "turath:kanz-al-daqaiq",
+    "note": "Codifies settled Hanafi 'ibadat rulings drawing on Kanz al-Daqa'iq",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-96",
+    "type": "SHARH_OF",
+    "source": "turath:maraqi-al-falah",
+    "target": "turath:nur-al-idhah",
+    "note": "Al-Shurunbulali's own commentary on Nur al-Idhah",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-97",
+    "type": "HASHIYAH_OF",
+    "source": "turath:hashiyat-al-tahtawi",
+    "target": "turath:maraqi-al-falah",
+    "note": "Al-Tahtawi's standard Azhari Hanafi gloss on Maraqi al-Falah",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-98",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-fatawa-al-hindiyyah",
+    "target": "turath:al-hidayah",
+    "note": "Imperial South Asian compilation structured upon al-Hidayah's order and fatwa weighting",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-99",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-fatawa-al-hindiyyah",
+    "target": "turath:al-mabsuth-sarakhsi",
+    "note": "Draws substantive Zahir al-Riwayah case material from al-Mabsuth",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-100",
+    "type": "DEPENDS_ON",
+    "source": "turath:risalah-ibn-abi-zaid",
+    "target": "turath:al-mudawwanah",
+    "note": "Summarizes foundational Maliki doctrine rooted in al-Mudawwanah",
+    "sources": [
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-101",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-talqin",
+    "target": "turath:al-mudawwanah",
+    "note": "Systematizes Iraqi Maliki jurisprudence anchored in al-Mudawwanah",
+    "sources": [
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-102",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-kafi-ibn-abd-al-barr",
+    "target": "turath:al-mudawwanah",
+    "note": "Synthesizes Medinan-Egyptian Maliki transmissions in al-Mudawwanah",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-103",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-kafi-ibn-abd-al-barr",
+    "target": "turath:al-muwaththa",
+    "note": "Grounds Cordoban Maliki teaching in Imam Malik's al-Muwaththa'",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-104",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-dzakhirah",
+    "target": "turath:al-mudawwanah",
+    "note": "Incorporates al-Mudawwanah as one of its foundational Maliki mothers",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-105",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-dzakhirah",
+    "target": "turath:al-talqin",
+    "note": "Incorporates al-Qadi 'Abd al-Wahhab's al-Talqin structurally and substantively",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-106",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-miyar-al-murib",
+    "target": "turath:al-mudawwanah",
+    "note": "North African and Andalusian fatwas adjudicated upon the al-Mudawwanah canon",
+    "sources": [
+      {
+        "bib_id": "hajawi-fikr-sami"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-107",
+    "type": "SHARH_OF",
+    "source": "turath:al-fawakih-al-dawani",
+    "target": "turath:risalah-ibn-abi-zaid",
+    "note": "Al-Nafrawi's Azhari commentary on Risalah Ibn Abi Zayd",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-108",
+    "type": "HASHIYAH_OF",
+    "source": "turath:hashiyat-al-adawi",
+    "target": "turath:syarh-al-kharasyi",
+    "note": "Al-'Adawi's gloss on al-Kharashi's commentary on Mukhtashar Khalil",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-109",
+    "type": "SHARH_OF",
+    "source": "turath:al-thamar-al-dani",
+    "target": "turath:risalah-ibn-abi-zaid",
+    "note": "Al-Abi al-Azhari's pedagogical commentary on Risalah Ibn Abi Zayd",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-110",
+    "type": "DEPENDS_ON",
+    "source": "turath:umdat-al-fiqh",
+    "target": "turath:mukhtashar-al-khiraqi",
+    "note": "Ibn Qudamah's entry-level matan building on the Hanbali primer tradition of al-Khiraqi",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-111",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-kafi-ibn-qudamah",
+    "target": "turath:mukhtashar-al-khiraqi",
+    "note": "Mid-level Hanbali manual systematizing riwayat from the Khiraqi tradition",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-112",
+    "type": "SHARH_OF",
+    "source": "turath:al-uddah-syarh-al-umdah",
+    "target": "turath:umdat-al-fiqh",
+    "note": "Baha' al-Din al-Maqdisi's standard commentary on 'Umdat al-Fiqh",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-113",
+    "type": "SHARH_OF",
+    "source": "turath:al-syarh-al-kabir-hanbali",
+    "target": "turath:al-muqni",
+    "note": "Shams al-Din Ibn Qudamah's grand commentary on al-Muqni'",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-114",
+    "type": "DEPENDS_ON",
+    "source": "turath:kitab-al-furu",
+    "target": "turath:al-muqni",
+    "note": "Expands al-Muqni's riwayat and post-Qudamah Hanbali positions",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-115",
+    "type": "DEPENDS_ON",
+    "source": "turath:al-inshaf",
+    "target": "turath:kitab-al-furu",
+    "note": "Al-Mardawi's tashih resolves the divergent transmissions catalogued in al-Furu'",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-116",
+    "type": "DEPENDS_ON",
+    "source": "turath:qawaid-ibn-rajab",
+    "target": "turath:kitab-al-furu",
+    "note": "Extracts cross-chapter Hanbali legal maxims engaging al-Furu' and earlier works",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-117",
+    "type": "DEPENDS_ON",
+    "source": "turath:ghayat-al-muntaha",
+    "target": "turath:muntaha-al-iradat",
+    "note": "Synthesizes Muntaha al-Iradat with al-Iqna' into a unified late Hanbali code",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-118",
+    "type": "DEPENDS_ON",
+    "source": "turath:ghayat-al-muntaha",
+    "target": "turath:al-iqna-hajjawi",
+    "note": "Integrates al-Hajjawi's al-Iqna' alongside Muntaha al-Iradat",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-119",
+    "type": "SHARH_OF",
+    "source": "turath:nayl-al-maarib",
+    "target": "turath:dalil-al-talib",
+    "note": "Al-Taghlibi's commentary on Mar'i al-Karmi's Dalil al-Thalib",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-120",
+    "type": "SHARH_OF",
+    "source": "turath:mathalib-uli-al-nuha",
+    "target": "turath:ghayat-al-muntaha",
+    "note": "Al-Ruhaybani's comprehensive late commentary on Ghayat al-Muntaha",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-lin-121",
+    "type": "SHARH_OF",
+    "source": "turath:manar-al-sabil",
+    "target": "turath:dalil-al-talib",
+    "note": "Ibn Duwayyan's proof-oriented commentary on Dalil al-Thalib",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
     "id": "e-auth-001",
     "type": "AUTHORED_BY",
     "source": "turath:al-umm",
@@ -2226,6 +2730,389 @@
     "sources": [
       {
         "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-096",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-muqaddimah-al-hadramiyyah",
+    "target": "turath:author:ba-fadl-al-hadrami",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-097",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-manhaj-al-qawim",
+    "target": "turath:author:ibn-hajar-al-haytami",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-098",
+    "type": "AUTHORED_BY",
+    "source": "turath:busyra-al-karim",
+    "target": "turath:author:said-ba-asyin",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-099",
+    "type": "AUTHORED_BY",
+    "source": "turath:sullam-al-taufiq",
+    "target": "turath:author:ba-alawi-al-hadrami",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-100",
+    "type": "AUTHORED_BY",
+    "source": "turath:mirqat-suud-al-tashdiq",
+    "target": "turath:author:nawawi-al-bantani",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-101",
+    "type": "AUTHORED_BY",
+    "source": "turath:nihayat-al-zain",
+    "target": "turath:author:nawawi-al-bantani",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-102",
+    "type": "AUTHORED_BY",
+    "source": "turath:tawsyih-ala-ibn-qasim",
+    "target": "turath:author:nawawi-al-bantani",
+    "sources": [
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-103",
+    "type": "AUTHORED_BY",
+    "source": "turath:bughyat-al-mustarsyidin",
+    "target": "turath:author:abd-al-rahman-ba-alawi",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-104",
+    "type": "AUTHORED_BY",
+    "source": "turath:tarsyih-al-mustafidin",
+    "target": "turath:author:al-saqqaf-alawi",
+    "sources": [
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      },
+      {
+        "bib_id": "bruinessen-kitab-kuning"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-105",
+    "type": "AUTHORED_BY",
+    "source": "turath:syarh-mukhtashar-al-tahawi",
+    "target": "turath:author:al-jassas",
+    "sources": [
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-106",
+    "type": "AUTHORED_BY",
+    "source": "turath:tabyin-al-haqaiq",
+    "target": "turath:author:al-zaylai",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-107",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-inayah-syarh-al-hidayah",
+    "target": "turath:author:al-babarti",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-108",
+    "type": "AUTHORED_BY",
+    "source": "turath:nur-al-idhah",
+    "target": "turath:author:al-shurunbulali",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-109",
+    "type": "AUTHORED_BY",
+    "source": "turath:maraqi-al-falah",
+    "target": "turath:author:al-shurunbulali",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-110",
+    "type": "AUTHORED_BY",
+    "source": "turath:hashiyat-al-tahtawi",
+    "target": "turath:author:al-tahtawi",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-111",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-talqin",
+    "target": "turath:author:al-qadi-abd-al-wahhab",
+    "sources": [
+      {
+        "bib_id": "hajawi-fikr-sami"
+      },
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-112",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-dzakhirah",
+    "target": "turath:author:al-qarafi",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-113",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-fawakih-al-dawani",
+    "target": "turath:author:al-nafrawi",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-114",
+    "type": "AUTHORED_BY",
+    "source": "turath:hashiyat-al-adawi",
+    "target": "turath:author:al-adawi",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-115",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-thamar-al-dani",
+    "target": "turath:author:al-abi-al-azhari",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-116",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-uddah-syarh-al-umdah",
+    "target": "turath:author:baha-al-din-al-maqdisi",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-117",
+    "type": "AUTHORED_BY",
+    "source": "turath:al-syarh-al-kabir-hanbali",
+    "target": "turath:author:shams-al-din-ibn-qudamah",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-118",
+    "type": "AUTHORED_BY",
+    "source": "turath:kitab-al-furu",
+    "target": "turath:author:ibn-muflih",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-119",
+    "type": "AUTHORED_BY",
+    "source": "turath:qawaid-ibn-rajab",
+    "target": "turath:author:ibn-rajab",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-120",
+    "type": "AUTHORED_BY",
+    "source": "turath:ghayat-al-muntaha",
+    "target": "turath:author:mari-al-karmi",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-121",
+    "type": "AUTHORED_BY",
+    "source": "turath:nayl-al-maarib",
+    "target": "turath:author:al-taghlibi",
+    "sources": [
+      {
+        "bib_id": "ibn-badran-madkhal-hanbali"
+      },
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-122",
+    "type": "AUTHORED_BY",
+    "source": "turath:mathalib-uli-al-nuha",
+    "target": "turath:author:al-ruhaybani",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zirkili-alam"
+      }
+    ]
+  },
+  {
+    "id": "e-auth-123",
+    "type": "AUTHORED_BY",
+    "source": "turath:manar-al-sabil",
+    "target": "turath:author:ibn-duwayyan",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zirkili-alam"
       }
     ]
   },
@@ -6187,6 +7074,2031 @@
     ]
   },
   {
+    "id": "e-ruling-masalah-286",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:hukum-umrah-hanafi",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-287",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-288",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-289",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tabyin-al-haqaiq",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-290",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:hukum-umrah-maliki",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-291",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-292",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-293",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-294",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:hukum-umrah-shafii",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-295",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-296",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-297",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:nihayat-al-muhtaj",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-298",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:hukum-umrah-shafii-marjuh",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-299",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-umm",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-300",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-majmu",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-301",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:hukum-umrah-hanbali",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-302",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mughni",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-303",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-inshaf",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-304",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:hukum-umrah",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-305",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:haji-fawr-vs-tarakhi-hanafi",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-306",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-307",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-308",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-bahr-al-raiq",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-309",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:haji-fawr-vs-tarakhi-hanafi-marjuh",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-310",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-ashl",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-311",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:haji-fawr-vs-tarakhi-maliki",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-312",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-313",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-314",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-315",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:haji-fawr-vs-tarakhi-shafii",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-316",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-317",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-318",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mughni-al-muhtaj",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-319",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:haji-fawr-vs-tarakhi-hanbali",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-320",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-inshaf",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-321",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:zad-al-mustaqni",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-322",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:haji-fawr-vs-tarakhi",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-323",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:wakaf-uang-tunai-hanafi",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-324",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-325",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-durr-al-mukhtar",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-326",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:wakaf-uang-tunai-hanafi-marjuh",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-327",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-328",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:wakaf-uang-tunai-maliki",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-329",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-330",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-331",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-332",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:wakaf-uang-tunai-shafii",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-333",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-334",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-335",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mughni-al-muhtaj",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-336",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:wakaf-uang-tunai-hanbali",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-337",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-inshaf",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-338",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-339",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-340",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:wakaf-uang-tunai-hanbali-khilaf-ali",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-341",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-fiqh-al-islami-wa-adillatuhu",
+    "target": "turath:masalah:wakaf-uang-tunai",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-342",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:status-kepemilikan-harta-wakaf-hanafi",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-343",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-344",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:fath-al-qadir",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-345",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-346",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:status-kepemilikan-harta-wakaf-hanafi-marjuh",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-347",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:status-kepemilikan-harta-wakaf-maliki",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-348",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-349",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-350",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-351",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:status-kepemilikan-harta-wakaf-shafii",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-352",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-353",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-354",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mughni-al-muhtaj",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-355",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:status-kepemilikan-harta-wakaf-hanbali",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-356",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-inshaf",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-357",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-358",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-359",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:waris-kakek-bersama-saudara-hanafi",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-360",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-361",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-362",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tabyin-al-haqaiq",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-363",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:waris-kakek-bersama-saudara-maliki",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-364",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-muwaththa",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-365",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-366",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-367",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:waris-kakek-bersama-saudara-shafii",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-368",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-369",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-370",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mughni-al-muhtaj",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-371",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:waris-kakek-bersama-saudara-hanbali",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-372",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-inshaf",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-373",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-374",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-375",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:waris-kakek-bersama-saudara-hanbali-khilaf-ali",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-376",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mughni",
+    "target": "turath:masalah:waris-kakek-bersama-saudara",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-377",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:radd-kelebihan-harta-waris-hanafi",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-378",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-379",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-380",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:radd-kelebihan-harta-waris-maliki",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-381",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-382",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-383",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-384",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:radd-kelebihan-harta-waris-shafii",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-385",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-386",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-387",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:nihayat-al-muhtaj",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-388",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:radd-kelebihan-harta-waris-hanbali",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-389",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mughni",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-390",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-inshaf",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-391",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:muntaha-al-iradat",
+    "target": "turath:masalah:radd-kelebihan-harta-waris",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-392",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:hukum-shalat-berjamaah-hanafi",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-393",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-394",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-395",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:maraqi-al-falah",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-396",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:hukum-shalat-berjamaah-maliki",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-397",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-398",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-399",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:hashiyat-al-dasuqi",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-400",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:hukum-shalat-berjamaah-shafii",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-401",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-402",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:tuhfat-al-muhtaj",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-403",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:nihayat-al-muhtaj",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-404",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:hukum-shalat-berjamaah-shafii-marjuh",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-405",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:fath-al-aziz",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-406",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-majmu",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-407",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:hukum-shalat-berjamaah-hanbali",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-408",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-inshaf",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-409",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:zad-al-mustaqni",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-410",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kasysyaf-al-qina",
+    "target": "turath:masalah:hukum-shalat-berjamaah",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-411",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:air-mustamal-untuk-bersuci-hanafi",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-412",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-hidayah",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-413",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:radd-al-muhtar",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-414",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:nur-al-idhah",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-415",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:air-mustamal-untuk-bersuci-maliki",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-416",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-mudawwanah",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-417",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:mukhtashar-khalil",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-418",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-syarh-al-kabir-dardir",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-419",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:air-mustamal-untuk-bersuci-shafii",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-420",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-umm",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-421",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:minhaj-al-talibin",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-422",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:fath-al-qarib",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-423",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:air-mustamal-untuk-bersuci-shafii-qadim",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-424",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-majmu",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-425",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:kifayat-al-akhyar",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-ruling-masalah-426",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:ruling:air-mustamal-untuk-bersuci-hanbali",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-427",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-inshaf",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-428",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:zad-al-mustaqni",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-book-masalah-429",
+    "type": "ADDRESSES_MASALAH",
+    "source": "turath:al-raudh-al-murbi",
+    "target": "turath:masalah:air-mustamal-untuk-bersuci",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
     "id": "e-dalil-001",
     "type": "CITES_DALIL",
     "source": "turath:masalah:rukun-wudhu",
@@ -6567,6 +9479,152 @@
   {
     "id": "e-dalil-028",
     "type": "CITES_DALIL",
+    "source": "turath:masalah:hukum-umrah",
+    "target": "quran:2:196",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-029",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:haji-fawr-vs-tarakhi",
+    "target": "quran:3:97",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-030",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:wakaf-uang-tunai",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-031",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:status-kepemilikan-harta-wakaf",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-032",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:waris-kakek-bersama-saudara",
+    "target": "quran:4:11",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-033",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:waris-kakek-bersama-saudara",
+    "target": "quran:4:176",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-034",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:radd-kelebihan-harta-waris",
+    "target": "quran:8:75",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-035",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:radd-kelebihan-harta-waris",
+    "target": "quran:33:6",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-036",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:hukum-shalat-berjamaah",
+    "target": "quran:4:102",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-037",
+    "type": "CITES_DALIL",
+    "source": "turath:masalah:air-mustamal-untuk-bersuci",
+    "target": "quran:25:48",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-038",
+    "type": "CITES_DALIL",
     "source": "turath:ruling:rukun-wudhu-hanafi",
     "target": "quran:5:6",
     "sources": [
@@ -6579,7 +9637,7 @@
     ]
   },
   {
-    "id": "e-dalil-029",
+    "id": "e-dalil-039",
     "type": "CITES_DALIL",
     "source": "turath:ruling:rukun-wudhu-maliki",
     "target": "quran:5:6",
@@ -6593,7 +9651,7 @@
     ]
   },
   {
-    "id": "e-dalil-030",
+    "id": "e-dalil-040",
     "type": "CITES_DALIL",
     "source": "turath:ruling:rukun-wudhu-maliki",
     "target": "hadith:bukhari:1",
@@ -6607,7 +9665,7 @@
     ]
   },
   {
-    "id": "e-dalil-031",
+    "id": "e-dalil-041",
     "type": "CITES_DALIL",
     "source": "turath:ruling:rukun-wudhu-shafii",
     "target": "quran:5:6",
@@ -6621,7 +9679,7 @@
     ]
   },
   {
-    "id": "e-dalil-032",
+    "id": "e-dalil-042",
     "type": "CITES_DALIL",
     "source": "turath:ruling:rukun-wudhu-shafii",
     "target": "hadith:bukhari:1",
@@ -6635,7 +9693,7 @@
     ]
   },
   {
-    "id": "e-dalil-033",
+    "id": "e-dalil-043",
     "type": "CITES_DALIL",
     "source": "turath:ruling:rukun-wudhu-hanbali",
     "target": "quran:5:6",
@@ -6649,7 +9707,7 @@
     ]
   },
   {
-    "id": "e-dalil-034",
+    "id": "e-dalil-044",
     "type": "CITES_DALIL",
     "source": "turath:ruling:rukun-wudhu-hanbali",
     "target": "hadith:bukhari:1",
@@ -6663,7 +9721,7 @@
     ]
   },
   {
-    "id": "e-dalil-035",
+    "id": "e-dalil-045",
     "type": "CITES_DALIL",
     "source": "turath:ruling:sentuh-lawan-jenis-hanafi",
     "target": "quran:4:43",
@@ -6677,7 +9735,7 @@
     ]
   },
   {
-    "id": "e-dalil-036",
+    "id": "e-dalil-046",
     "type": "CITES_DALIL",
     "source": "turath:ruling:sentuh-lawan-jenis-maliki",
     "target": "quran:4:43",
@@ -6691,7 +9749,7 @@
     ]
   },
   {
-    "id": "e-dalil-037",
+    "id": "e-dalil-047",
     "type": "CITES_DALIL",
     "source": "turath:ruling:sentuh-lawan-jenis-shafii",
     "target": "quran:4:43",
@@ -6705,7 +9763,7 @@
     ]
   },
   {
-    "id": "e-dalil-038",
+    "id": "e-dalil-048",
     "type": "CITES_DALIL",
     "source": "turath:ruling:sentuh-lawan-jenis-shafii",
     "target": "quran:5:6",
@@ -6719,7 +9777,7 @@
     ]
   },
   {
-    "id": "e-dalil-039",
+    "id": "e-dalil-049",
     "type": "CITES_DALIL",
     "source": "turath:ruling:sentuh-lawan-jenis-shafii-marjuh",
     "target": "quran:4:43",
@@ -6730,7 +9788,7 @@
     ]
   },
   {
-    "id": "e-dalil-040",
+    "id": "e-dalil-050",
     "type": "CITES_DALIL",
     "source": "turath:ruling:sentuh-lawan-jenis-hanbali",
     "target": "quran:4:43",
@@ -6744,7 +9802,7 @@
     ]
   },
   {
-    "id": "e-dalil-041",
+    "id": "e-dalil-051",
     "type": "CITES_DALIL",
     "source": "turath:ruling:usap-kepala-hanafi",
     "target": "quran:5:6",
@@ -6758,7 +9816,7 @@
     ]
   },
   {
-    "id": "e-dalil-042",
+    "id": "e-dalil-052",
     "type": "CITES_DALIL",
     "source": "turath:ruling:usap-kepala-maliki",
     "target": "quran:5:6",
@@ -6772,7 +9830,7 @@
     ]
   },
   {
-    "id": "e-dalil-043",
+    "id": "e-dalil-053",
     "type": "CITES_DALIL",
     "source": "turath:ruling:usap-kepala-shafii",
     "target": "quran:5:6",
@@ -6786,7 +9844,7 @@
     ]
   },
   {
-    "id": "e-dalil-044",
+    "id": "e-dalil-054",
     "type": "CITES_DALIL",
     "source": "turath:ruling:usap-kepala-hanbali",
     "target": "quran:5:6",
@@ -6800,7 +9858,7 @@
     ]
   },
   {
-    "id": "e-dalil-045",
+    "id": "e-dalil-055",
     "type": "CITES_DALIL",
     "source": "turath:ruling:basmalah-hanafi",
     "target": "hadith:muslim:399",
@@ -6814,7 +9872,7 @@
     ]
   },
   {
-    "id": "e-dalil-046",
+    "id": "e-dalil-056",
     "type": "CITES_DALIL",
     "source": "turath:ruling:basmalah-maliki",
     "target": "hadith:muslim:399",
@@ -6828,7 +9886,7 @@
     ]
   },
   {
-    "id": "e-dalil-047",
+    "id": "e-dalil-057",
     "type": "CITES_DALIL",
     "source": "turath:ruling:basmalah-shafii",
     "target": "quran:1:1",
@@ -6842,7 +9900,7 @@
     ]
   },
   {
-    "id": "e-dalil-048",
+    "id": "e-dalil-058",
     "type": "CITES_DALIL",
     "source": "turath:ruling:basmalah-shafii",
     "target": "hadith:bukhari:756",
@@ -6856,7 +9914,7 @@
     ]
   },
   {
-    "id": "e-dalil-049",
+    "id": "e-dalil-059",
     "type": "CITES_DALIL",
     "source": "turath:ruling:basmalah-hanbali",
     "target": "quran:1:1",
@@ -6870,7 +9928,7 @@
     ]
   },
   {
-    "id": "e-dalil-050",
+    "id": "e-dalil-060",
     "type": "CITES_DALIL",
     "source": "turath:ruling:basmalah-hanbali",
     "target": "hadith:muslim:399",
@@ -6884,7 +9942,7 @@
     ]
   },
   {
-    "id": "e-dalil-051",
+    "id": "e-dalil-061",
     "type": "CITES_DALIL",
     "source": "turath:ruling:fatihah-makmum-hanafi",
     "target": "quran:7:204",
@@ -6898,7 +9956,7 @@
     ]
   },
   {
-    "id": "e-dalil-052",
+    "id": "e-dalil-062",
     "type": "CITES_DALIL",
     "source": "turath:ruling:fatihah-makmum-maliki",
     "target": "quran:7:204",
@@ -6912,7 +9970,7 @@
     ]
   },
   {
-    "id": "e-dalil-053",
+    "id": "e-dalil-063",
     "type": "CITES_DALIL",
     "source": "turath:ruling:fatihah-makmum-maliki",
     "target": "hadith:bukhari:756",
@@ -6926,7 +9984,7 @@
     ]
   },
   {
-    "id": "e-dalil-054",
+    "id": "e-dalil-064",
     "type": "CITES_DALIL",
     "source": "turath:ruling:fatihah-makmum-shafii",
     "target": "hadith:bukhari:756",
@@ -6940,7 +9998,7 @@
     ]
   },
   {
-    "id": "e-dalil-055",
+    "id": "e-dalil-065",
     "type": "CITES_DALIL",
     "source": "turath:ruling:fatihah-makmum-shafii-qadim",
     "target": "quran:7:204",
@@ -6951,7 +10009,7 @@
     ]
   },
   {
-    "id": "e-dalil-056",
+    "id": "e-dalil-066",
     "type": "CITES_DALIL",
     "source": "turath:ruling:fatihah-makmum-hanbali",
     "target": "quran:7:204",
@@ -6965,7 +10023,7 @@
     ]
   },
   {
-    "id": "e-dalil-057",
+    "id": "e-dalil-067",
     "type": "CITES_DALIL",
     "source": "turath:ruling:fatihah-makmum-hanbali",
     "target": "hadith:bukhari:756",
@@ -6979,7 +10037,7 @@
     ]
   },
   {
-    "id": "e-dalil-058",
+    "id": "e-dalil-068",
     "type": "CITES_DALIL",
     "source": "turath:ruling:zakat-perhiasan-hanafi",
     "target": "quran:9:34",
@@ -6993,7 +10051,7 @@
     ]
   },
   {
-    "id": "e-dalil-059",
+    "id": "e-dalil-069",
     "type": "CITES_DALIL",
     "source": "turath:ruling:zakat-perhiasan-hanafi",
     "target": "hadith:bukhari:1454",
@@ -7007,7 +10065,7 @@
     ]
   },
   {
-    "id": "e-dalil-060",
+    "id": "e-dalil-070",
     "type": "CITES_DALIL",
     "source": "turath:ruling:zakat-perhiasan-maliki",
     "target": "hadith:bukhari:1454",
@@ -7021,7 +10079,7 @@
     ]
   },
   {
-    "id": "e-dalil-061",
+    "id": "e-dalil-071",
     "type": "CITES_DALIL",
     "source": "turath:ruling:zakat-perhiasan-shafii",
     "target": "hadith:bukhari:1454",
@@ -7035,7 +10093,7 @@
     ]
   },
   {
-    "id": "e-dalil-062",
+    "id": "e-dalil-072",
     "type": "CITES_DALIL",
     "source": "turath:ruling:zakat-perhiasan-hanbali",
     "target": "hadith:bukhari:1454",
@@ -7049,153 +10107,13 @@
     ]
   },
   {
-    "id": "e-dalil-063",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:zakat-dagang-hanafi",
-    "target": "quran:2:267",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-064",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:zakat-dagang-hanafi",
-    "target": "hadith:abudawud:1562",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-065",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:zakat-dagang-maliki",
-    "target": "quran:2:267",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-066",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:zakat-dagang-maliki",
-    "target": "hadith:abudawud:1562",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-067",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:zakat-dagang-shafii",
-    "target": "quran:2:267",
-    "sources": [
-      {
-        "bib_id": "qawasimi-madkhal-shafii"
-      },
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-068",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:zakat-dagang-shafii",
-    "target": "hadith:abudawud:1562",
-    "sources": [
-      {
-        "bib_id": "qawasimi-madkhal-shafii"
-      },
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-069",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:zakat-dagang-hanbali",
-    "target": "quran:2:267",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-070",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:zakat-dagang-hanbali",
-    "target": "hadith:abudawud:1562",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-071",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:niat-puasa-hanafi",
-    "target": "quran:2:185",
-    "sources": [
-      {
-        "bib_id": "ibn-rushd-bidayah"
-      },
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-072",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:niat-puasa-hanafi",
-    "target": "hadith:bukhari:1",
-    "sources": [
-      {
-        "bib_id": "ibn-rushd-bidayah"
-      },
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      }
-    ]
-  },
-  {
     "id": "e-dalil-073",
     "type": "CITES_DALIL",
-    "source": "turath:ruling:niat-puasa-maliki",
-    "target": "quran:2:185",
+    "source": "turath:ruling:zakat-dagang-hanafi",
+    "target": "quran:2:267",
     "sources": [
       {
-        "bib_id": "ibn-rushd-bidayah"
+        "bib_id": "zuhayli-fiqh-islami"
       },
       {
         "bib_id": "jaziri-madhahib-arbaah"
@@ -7205,6 +10123,146 @@
   {
     "id": "e-dalil-074",
     "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-hanafi",
+    "target": "hadith:abudawud:1562",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-075",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-maliki",
+    "target": "quran:2:267",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-076",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-maliki",
+    "target": "hadith:abudawud:1562",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-077",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-shafii",
+    "target": "quran:2:267",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-078",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-shafii",
+    "target": "hadith:abudawud:1562",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-079",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-hanbali",
+    "target": "quran:2:267",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-080",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:zakat-dagang-hanbali",
+    "target": "hadith:abudawud:1562",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-081",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:niat-puasa-hanafi",
+    "target": "quran:2:185",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-082",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:niat-puasa-hanafi",
+    "target": "hadith:bukhari:1",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-083",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:niat-puasa-maliki",
+    "target": "quran:2:185",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-084",
+    "type": "CITES_DALIL",
     "source": "turath:ruling:niat-puasa-maliki",
     "target": "hadith:bukhari:1",
     "sources": [
@@ -7217,7 +10275,7 @@
     ]
   },
   {
-    "id": "e-dalil-075",
+    "id": "e-dalil-085",
     "type": "CITES_DALIL",
     "source": "turath:ruling:niat-puasa-shafii",
     "target": "quran:2:185",
@@ -7231,7 +10289,7 @@
     ]
   },
   {
-    "id": "e-dalil-076",
+    "id": "e-dalil-086",
     "type": "CITES_DALIL",
     "source": "turath:ruling:niat-puasa-shafii",
     "target": "hadith:bukhari:1",
@@ -7245,7 +10303,7 @@
     ]
   },
   {
-    "id": "e-dalil-077",
+    "id": "e-dalil-087",
     "type": "CITES_DALIL",
     "source": "turath:ruling:niat-puasa-hanbali",
     "target": "quran:2:185",
@@ -7259,7 +10317,7 @@
     ]
   },
   {
-    "id": "e-dalil-078",
+    "id": "e-dalil-088",
     "type": "CITES_DALIL",
     "source": "turath:ruling:niat-puasa-hanbali",
     "target": "hadith:bukhari:1",
@@ -7273,7 +10331,7 @@
     ]
   },
   {
-    "id": "e-dalil-079",
+    "id": "e-dalil-089",
     "type": "CITES_DALIL",
     "source": "turath:ruling:puasa-musafir-hanafi",
     "target": "quran:2:184",
@@ -7287,7 +10345,7 @@
     ]
   },
   {
-    "id": "e-dalil-080",
+    "id": "e-dalil-090",
     "type": "CITES_DALIL",
     "source": "turath:ruling:puasa-musafir-maliki",
     "target": "quran:2:184",
@@ -7301,7 +10359,7 @@
     ]
   },
   {
-    "id": "e-dalil-081",
+    "id": "e-dalil-091",
     "type": "CITES_DALIL",
     "source": "turath:ruling:puasa-musafir-shafii",
     "target": "quran:2:184",
@@ -7315,7 +10373,7 @@
     ]
   },
   {
-    "id": "e-dalil-082",
+    "id": "e-dalil-092",
     "type": "CITES_DALIL",
     "source": "turath:ruling:puasa-musafir-hanbali",
     "target": "quran:2:185",
@@ -7329,7 +10387,7 @@
     ]
   },
   {
-    "id": "e-dalil-083",
+    "id": "e-dalil-093",
     "type": "CITES_DALIL",
     "source": "turath:ruling:salam-modal-hanafi",
     "target": "hadith:bukhari:2240",
@@ -7343,7 +10401,7 @@
     ]
   },
   {
-    "id": "e-dalil-084",
+    "id": "e-dalil-094",
     "type": "CITES_DALIL",
     "source": "turath:ruling:salam-modal-maliki",
     "target": "hadith:bukhari:2240",
@@ -7357,7 +10415,7 @@
     ]
   },
   {
-    "id": "e-dalil-085",
+    "id": "e-dalil-095",
     "type": "CITES_DALIL",
     "source": "turath:ruling:salam-modal-shafii",
     "target": "hadith:bukhari:2240",
@@ -7371,7 +10429,7 @@
     ]
   },
   {
-    "id": "e-dalil-086",
+    "id": "e-dalil-096",
     "type": "CITES_DALIL",
     "source": "turath:ruling:salam-modal-hanbali",
     "target": "hadith:bukhari:2240",
@@ -7385,7 +10443,7 @@
     ]
   },
   {
-    "id": "e-dalil-087",
+    "id": "e-dalil-097",
     "type": "CITES_DALIL",
     "source": "turath:ruling:illa-riba-hanafi",
     "target": "hadith:muslim:1587",
@@ -7399,7 +10457,7 @@
     ]
   },
   {
-    "id": "e-dalil-088",
+    "id": "e-dalil-098",
     "type": "CITES_DALIL",
     "source": "turath:ruling:illa-riba-maliki",
     "target": "hadith:muslim:1587",
@@ -7413,7 +10471,7 @@
     ]
   },
   {
-    "id": "e-dalil-089",
+    "id": "e-dalil-099",
     "type": "CITES_DALIL",
     "source": "turath:ruling:illa-riba-shafii",
     "target": "hadith:muslim:1587",
@@ -7427,7 +10485,7 @@
     ]
   },
   {
-    "id": "e-dalil-090",
+    "id": "e-dalil-100",
     "type": "CITES_DALIL",
     "source": "turath:ruling:illa-riba-hanbali",
     "target": "hadith:muslim:1587",
@@ -7441,7 +10499,7 @@
     ]
   },
   {
-    "id": "e-dalil-091",
+    "id": "e-dalil-101",
     "type": "CITES_DALIL",
     "source": "turath:ruling:khiyar-majlis-shafii",
     "target": "hadith:bukhari:2079",
@@ -7455,7 +10513,7 @@
     ]
   },
   {
-    "id": "e-dalil-092",
+    "id": "e-dalil-102",
     "type": "CITES_DALIL",
     "source": "turath:ruling:khiyar-majlis-hanbali",
     "target": "hadith:bukhari:2079",
@@ -7469,7 +10527,7 @@
     ]
   },
   {
-    "id": "e-dalil-093",
+    "id": "e-dalil-103",
     "type": "CITES_DALIL",
     "source": "turath:ruling:nikah-wali-hanafi",
     "target": "quran:2:232",
@@ -7483,181 +10541,41 @@
     ]
   },
   {
-    "id": "e-dalil-094",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:nikah-wali-maliki",
-    "target": "hadith:abudawud:2083",
-    "sources": [
-      {
-        "bib_id": "ibn-rushd-bidayah"
-      },
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-095",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:nikah-wali-maliki",
-    "target": "hadith:abudawud:2085",
-    "sources": [
-      {
-        "bib_id": "ibn-rushd-bidayah"
-      },
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-096",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:nikah-wali-shafii",
-    "target": "hadith:abudawud:2083",
-    "sources": [
-      {
-        "bib_id": "qawasimi-madkhal-shafii"
-      },
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-097",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:nikah-wali-shafii",
-    "target": "hadith:abudawud:2085",
-    "sources": [
-      {
-        "bib_id": "qawasimi-madkhal-shafii"
-      },
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-098",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:nikah-wali-hanbali",
-    "target": "hadith:abudawud:2083",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-099",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:nikah-wali-hanbali",
-    "target": "hadith:abudawud:2085",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-100",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:talak-tiga-hanafi",
-    "target": "quran:2:229",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-101",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:talak-tiga-hanafi",
-    "target": "quran:2:230",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-102",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:talak-tiga-maliki",
-    "target": "quran:2:229",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
-    "id": "e-dalil-103",
-    "type": "CITES_DALIL",
-    "source": "turath:ruling:talak-tiga-maliki",
-    "target": "quran:2:230",
-    "sources": [
-      {
-        "bib_id": "zuhayli-fiqh-islami"
-      },
-      {
-        "bib_id": "jaziri-madhahib-arbaah"
-      }
-    ]
-  },
-  {
     "id": "e-dalil-104",
     "type": "CITES_DALIL",
-    "source": "turath:ruling:talak-tiga-shafii",
-    "target": "quran:2:229",
+    "source": "turath:ruling:nikah-wali-maliki",
+    "target": "hadith:abudawud:2083",
     "sources": [
       {
-        "bib_id": "zuhayli-fiqh-islami"
+        "bib_id": "ibn-rushd-bidayah"
       },
       {
-        "bib_id": "jaziri-madhahib-arbaah"
+        "bib_id": "zuhayli-fiqh-islami"
       }
     ]
   },
   {
     "id": "e-dalil-105",
     "type": "CITES_DALIL",
-    "source": "turath:ruling:talak-tiga-shafii",
-    "target": "quran:2:230",
+    "source": "turath:ruling:nikah-wali-maliki",
+    "target": "hadith:abudawud:2085",
     "sources": [
       {
-        "bib_id": "zuhayli-fiqh-islami"
+        "bib_id": "ibn-rushd-bidayah"
       },
       {
-        "bib_id": "jaziri-madhahib-arbaah"
+        "bib_id": "zuhayli-fiqh-islami"
       }
     ]
   },
   {
     "id": "e-dalil-106",
     "type": "CITES_DALIL",
-    "source": "turath:ruling:talak-tiga-hanbali",
-    "target": "quran:2:229",
+    "source": "turath:ruling:nikah-wali-shafii",
+    "target": "hadith:abudawud:2083",
     "sources": [
       {
-        "bib_id": "abu-zayd-madkhal-mufassal"
+        "bib_id": "qawasimi-madkhal-shafii"
       },
       {
         "bib_id": "zuhayli-fiqh-islami"
@@ -7667,6 +10585,146 @@
   {
     "id": "e-dalil-107",
     "type": "CITES_DALIL",
+    "source": "turath:ruling:nikah-wali-shafii",
+    "target": "hadith:abudawud:2085",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-108",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:nikah-wali-hanbali",
+    "target": "hadith:abudawud:2083",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-109",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:nikah-wali-hanbali",
+    "target": "hadith:abudawud:2085",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-110",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-hanafi",
+    "target": "quran:2:229",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-111",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-hanafi",
+    "target": "quran:2:230",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-112",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-maliki",
+    "target": "quran:2:229",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-113",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-maliki",
+    "target": "quran:2:230",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-114",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-shafii",
+    "target": "quran:2:229",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-115",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-shafii",
+    "target": "quran:2:230",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-116",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:talak-tiga-hanbali",
+    "target": "quran:2:229",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-117",
+    "type": "CITES_DALIL",
     "source": "turath:ruling:talak-tiga-hanbali",
     "target": "quran:2:230",
     "sources": [
@@ -7679,10 +10737,626 @@
     ]
   },
   {
-    "id": "e-dalil-108",
+    "id": "e-dalil-118",
     "type": "CITES_DALIL",
     "source": "turath:ruling:talak-tiga-khilaf-ali",
     "target": "quran:2:229",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-119",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:hukum-umrah-hanafi",
+    "target": "quran:2:196",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-120",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:hukum-umrah-maliki",
+    "target": "quran:2:196",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-121",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:hukum-umrah-shafii",
+    "target": "quran:2:196",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-122",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:hukum-umrah-shafii-marjuh",
+    "target": "quran:2:196",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-123",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:hukum-umrah-hanbali",
+    "target": "quran:2:196",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-124",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:haji-fawr-vs-tarakhi-hanafi",
+    "target": "quran:3:97",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-125",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:haji-fawr-vs-tarakhi-hanafi-marjuh",
+    "target": "quran:3:97",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-126",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:haji-fawr-vs-tarakhi-maliki",
+    "target": "quran:3:97",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-127",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:haji-fawr-vs-tarakhi-shafii",
+    "target": "quran:3:97",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-128",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:haji-fawr-vs-tarakhi-hanbali",
+    "target": "quran:3:97",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-129",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:wakaf-uang-tunai-hanafi",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-130",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:wakaf-uang-tunai-hanafi-marjuh",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-131",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:wakaf-uang-tunai-maliki",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-132",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:wakaf-uang-tunai-shafii",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-133",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:wakaf-uang-tunai-hanbali",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-134",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:wakaf-uang-tunai-hanbali-khilaf-ali",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-135",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:status-kepemilikan-harta-wakaf-hanafi",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-136",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:status-kepemilikan-harta-wakaf-hanafi-marjuh",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "ibn-abidin-rasm-mufti"
+      },
+      {
+        "bib_id": "zarqa-madkhal-fiqhi"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-137",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:status-kepemilikan-harta-wakaf-maliki",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-138",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:status-kepemilikan-harta-wakaf-shafii",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-139",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:status-kepemilikan-harta-wakaf-hanbali",
+    "target": "quran:3:92",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-140",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:waris-kakek-bersama-saudara-hanafi",
+    "target": "quran:4:11",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-141",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:waris-kakek-bersama-saudara-hanafi",
+    "target": "quran:4:176",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-142",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:waris-kakek-bersama-saudara-maliki",
+    "target": "quran:4:11",
+    "sources": [
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-143",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:waris-kakek-bersama-saudara-shafii",
+    "target": "quran:4:11",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-144",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:waris-kakek-bersama-saudara-hanbali",
+    "target": "quran:4:11",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-145",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:waris-kakek-bersama-saudara-hanbali-khilaf-ali",
+    "target": "quran:4:11",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-146",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:radd-kelebihan-harta-waris-hanafi",
+    "target": "quran:8:75",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-147",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:radd-kelebihan-harta-waris-hanafi",
+    "target": "quran:33:6",
+    "sources": [
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      },
+      {
+        "bib_id": "ibn-rushd-bidayah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-148",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:radd-kelebihan-harta-waris-maliki",
+    "target": "quran:8:75",
+    "sources": [
+      {
+        "bib_id": "ali-istilah-malikiyyah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-149",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:radd-kelebihan-harta-waris-shafii",
+    "target": "quran:8:75",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-150",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:radd-kelebihan-harta-waris-shafii",
+    "target": "quran:33:6",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-151",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:radd-kelebihan-harta-waris-hanbali",
+    "target": "quran:8:75",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-152",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:radd-kelebihan-harta-waris-hanbali",
+    "target": "quran:33:6",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-153",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:hukum-shalat-berjamaah-hanafi",
+    "target": "quran:4:102",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-154",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:hukum-shalat-berjamaah-maliki",
+    "target": "quran:4:102",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-155",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:hukum-shalat-berjamaah-shafii",
+    "target": "quran:4:102",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-156",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:hukum-shalat-berjamaah-shafii-marjuh",
+    "target": "quran:4:102",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "saqqaf-fawaid-makkiyyah"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-157",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:hukum-shalat-berjamaah-hanbali",
+    "target": "quran:4:102",
+    "sources": [
+      {
+        "bib_id": "abu-zayd-madkhal-mufassal"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-158",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:air-mustamal-untuk-bersuci-hanafi",
+    "target": "quran:25:48",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-159",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:air-mustamal-untuk-bersuci-maliki",
+    "target": "quran:25:48",
+    "sources": [
+      {
+        "bib_id": "jaziri-madhahib-arbaah"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-160",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:air-mustamal-untuk-bersuci-shafii",
+    "target": "quran:25:48",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-161",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:air-mustamal-untuk-bersuci-shafii-qadim",
+    "target": "quran:25:48",
+    "sources": [
+      {
+        "bib_id": "qawasimi-madkhal-shafii"
+      },
+      {
+        "bib_id": "zuhayli-fiqh-islami"
+      }
+    ]
+  },
+  {
+    "id": "e-dalil-162",
+    "type": "CITES_DALIL",
+    "source": "turath:ruling:air-mustamal-untuk-bersuci-hanbali",
+    "target": "quran:25:48",
     "sources": [
       {
         "bib_id": "abu-zayd-madkhal-mufassal"

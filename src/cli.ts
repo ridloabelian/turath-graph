@@ -7,6 +7,7 @@ import { exportAll } from './engine/exporter.js';
 import { TurathGraphEngine, type LineageTreeNode } from './engine/query.js';
 import { validateDataset } from './engine/validator.js';
 import { FourMadhhabSchema, type FourMadhhab } from './schema/graph.js';
+import { TURATH_GRAPH_VERSION } from './version.js';
 
 interface ParsedArgs {
   positional: string[];
@@ -49,11 +50,13 @@ function parseCliArgs(argv: string[]): ParsedArgs {
 }
 
 function printUsage(): void {
-  console.log(`turath-graph v0.1.0 — Open Epistemic Knowledge Graph for Sunni Fiqh
+  console.log(`turath-graph v${TURATH_GRAPH_VERSION} — Open Epistemic Knowledge Graph for Sunni Fiqh
 
 Usage:
   turath-graph validate [--json]
   turath-graph lineage <book_slug_or_uri> [--depth <n>] [--json]
+  turath-graph path <book_a> <book_b> [--json]
+  turath-graph authority <book_slug_or_uri> [--region <name>] [--json]
   turath-graph tarjih <hanafi|maliki|shafii|hanbali> [--region <name>] [--json]
   turath-graph compare <masalah_slug_or_uri> [--mutamad-only] [--json]
   turath-graph compare --list [--json]
@@ -96,7 +99,7 @@ function main(): void {
   const asJson = flags['json'] === true;
 
   if (flags['version'] === true) {
-    console.log('0.1.0');
+    console.log(TURATH_GRAPH_VERSION);
     return;
   }
 
@@ -154,7 +157,8 @@ function main(): void {
     try {
       const outDir = path.join(rootDir, 'dist', 'exports');
       const webJson = path.join(rootDir, 'web', 'public', 'turath-graph.json');
-      const artifacts = exportAll(engine.dataset, outDir, webJson);
+      const webExportsDir = path.join(rootDir, 'web', 'public', 'exports');
+      const artifacts = exportAll(engine.dataset, outDir, webJson, webExportsDir);
       console.log(JSON.stringify(artifacts, null, 2));
     } finally {
       engine.close();
@@ -227,6 +231,71 @@ function main(): void {
           for (const s of result.tarjih_relations.superseded_by) {
             console.log(`  SUPERSEDED BY <- ${s.source_book.title} (${s.edge.note ?? ''})`);
           }
+        }
+      }
+      return;
+    }
+
+    if (command === 'path') {
+      const fromArg = positional[1];
+      const toArg = positional[2];
+      if (!fromArg || !toArg) {
+        throw new Error('Missing <book_a> <book_b>. Example: turath-graph path tuhfat-al-muhtaj al-umm');
+      }
+      const res = engine.findLineagePath(fromArg, toArg);
+      if (asJson) {
+        console.log(JSON.stringify(res, null, 2));
+      } else {
+        console.log(`Path: ${res.from_book.title} <-> ${res.to_book.title}`);
+        console.log(`  Connected: ${res.connected ? `yes (distance ${res.distance})` : 'no'}`);
+        if (res.steps.length > 0) {
+          console.log('\nSteps:');
+          res.steps.forEach((s, idx) => {
+            const arrow = s.direction === 'upstream' ? '-> (base)' : '<- (derivative)';
+            console.log(
+              `  ${idx + 1}. ${s.from_book.title} ${arrow} [${s.edge.type}] ${s.to_book.title}`
+            );
+          });
+        }
+        if (res.common_ancestors.length > 0) {
+          console.log('\nShared Ancestors:');
+          for (const anc of res.common_ancestors.slice(0, 8)) {
+            console.log(
+              `  - ${anc.book.title} (distances: ${anc.from_distance} + ${anc.to_distance})`
+            );
+          }
+        }
+      }
+      return;
+    }
+
+    if (command === 'authority') {
+      const target = positional[1];
+      if (!target) {
+        throw new Error('Missing <book_slug_or_uri>. Example: turath-graph authority tuhfat-al-muhtaj --region Nusantara');
+      }
+      const region = typeof flags['region'] === 'string' ? flags['region'] : undefined;
+      const res = engine.checkBookAuthority(target, region);
+      if (asJson) {
+        console.log(JSON.stringify(res, null, 2));
+      } else {
+        console.log(`${res.book.title} (${res.book.title_ar}) — ${res.book.madhhab.toUpperCase()} [${res.book.book_type}]`);
+        console.log(`  Summary: ${res.authority_summary}`);
+        if (res.matching_tiers.length > 0) {
+          console.log('  Tarjih Tiers:');
+          for (const t of res.matching_tiers) {
+            console.log(`    - Rank ${t.rank}: ${t.label} (${t.matched_via})`);
+          }
+        }
+        if (res.matched_regional_convention) {
+          console.log(
+            `  Region Check (${res.matched_regional_convention.region}): ${res.is_preferred_in_matched_region ? 'PREFERRED' : 'NOT PRIMARY'} — ${res.matched_regional_convention.preferred_authority}`
+          );
+        }
+        if (res.lineage_root_matans.length > 0) {
+          console.log(
+            `  Root Matans: ${res.lineage_root_matans.map((m) => `${m.title} (${m.uri})`).join(', ')}`
+          );
         }
       }
       return;

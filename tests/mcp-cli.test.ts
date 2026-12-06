@@ -49,9 +49,30 @@ describe('CLI & MCP Server End-to-End', () => {
     const searchRes = await runCli(['search', 'Ibn Hajar', '--json']);
     const searchHits = JSON.parse(searchRes.stdout) as Array<{ slug: string }>;
     expect(searchHits.some((h) => h.slug === 'ibn-hajar-al-haytami')).toBe(true);
+
+    const pathRes = await runCli(['path', 'tuhfat-al-muhtaj', 'nihayat-al-muhtaj', '--json']);
+    const pathJson = JSON.parse(pathRes.stdout) as {
+      connected: boolean;
+      distance: number;
+      common_ancestors: Array<{ book: { slug: string } }>;
+    };
+    expect(pathJson.connected).toBe(true);
+    expect(pathJson.distance).toBe(2);
+    expect(pathJson.common_ancestors[0]?.book.slug).toBe('minhaj-al-talibin');
+
+    const authRes = await runCli(['authority', 'tuhfat-al-muhtaj', '--region', 'Nusantara', '--json']);
+    const authJson = JSON.parse(authRes.stdout) as {
+      is_preferred_in_matched_region: boolean;
+      matching_tiers: Array<{ rank: number }>;
+    };
+    expect(authJson.is_preferred_in_matched_region).toBe(true);
+    expect(authJson.matching_tiers.some((t) => t.rank === 3)).toBe(true);
+
+    const verRes = await runCli(['--version']);
+    expect(verRes.stdout.trim()).toBe('0.2.0');
   });
 
-  it('exposes all 5 MCP tools over stdio and executes them cleanly', async () => {
+  it('exposes all 7 MCP tools, 3 resources, and 2 prompts over stdio cleanly', async () => {
     const transport = new StdioClientTransport({
       command: process.execPath,
       args: [TSX_CLI, 'src/mcp.ts'],
@@ -65,7 +86,9 @@ describe('CLI & MCP Server End-to-End', () => {
       const { tools } = await client.listTools();
       const toolNames = tools.map((t) => t.name).sort();
       expect(toolNames).toEqual([
+        'check_book_authority',
         'compare_madhahib',
+        'find_lineage_path',
         'get_author_network',
         'get_book_lineage',
         'resolve_mutamad_hierarchy',
@@ -118,6 +141,70 @@ describe('CLI & MCP Server End-to-End', () => {
         arguments: { book: 'nonexistent-kitab' }
       });
       expect(missingCall.isError).toBe(true);
+
+      // New v0.2.0 MCP tools
+      const pathCall = await client.callTool({
+        name: 'find_lineage_path',
+        arguments: { from_book: 'tuhfat-al-muhtaj', to_book: 'nihayat-al-muhtaj' }
+      });
+      const pathText = (pathCall.content as Array<{ type: string; text: string }>)[0]?.text ?? '';
+      const pathData = JSON.parse(pathText) as { connected: boolean; distance: number };
+      expect(pathData.connected).toBe(true);
+      expect(pathData.distance).toBe(2);
+
+      const authCall = await client.callTool({
+        name: 'check_book_authority',
+        arguments: { book: 'tuhfat-al-muhtaj', region: 'Nusantara' }
+      });
+      const authText = (authCall.content as Array<{ type: string; text: string }>)[0]?.text ?? '';
+      const authData = JSON.parse(authText) as { is_preferred_in_matched_region: boolean };
+      expect(authData.is_preferred_in_matched_region).toBe(true);
+
+      // MCP Resources
+      const { resources } = await client.listResources();
+      const resourceUris = resources.map((r) => r.uri);
+      expect(resourceUris).toEqual(
+        expect.arrayContaining(['turath://stats', 'turath://masalah', 'turath://tarjih/shafii'])
+      );
+
+      const { resourceTemplates } = await client.listResourceTemplates();
+      expect(resourceTemplates.some((rt) => rt.uriTemplate === 'turath://tarjih/{madhhab}')).toBe(true);
+
+      const statsRes = await client.readResource({ uri: 'turath://stats' });
+      const statsJson = JSON.parse((statsRes.contents[0] as { text: string }).text) as { books: number };
+      expect(statsJson.books).toBeGreaterThanOrEqual(120);
+
+      const masalahRes = await client.readResource({ uri: 'turath://masalah' });
+      const masalahJson = JSON.parse((masalahRes.contents[0] as { text: string }).text) as {
+        topics: unknown[];
+        masalah: unknown[];
+      };
+      expect(masalahJson.topics.length).toBeGreaterThanOrEqual(9);
+      expect(masalahJson.masalah.length).toBeGreaterThanOrEqual(26);
+
+      const tarjihRes = await client.readResource({ uri: 'turath://tarjih/shafii' });
+      expect((tarjihRes.contents[0] as { text: string }).text).toContain('Ibn Hajar');
+
+      // MCP Prompts
+      const { prompts } = await client.listPrompts();
+      expect(prompts.map((p) => p.name).sort()).toEqual([
+        'comparative_fiqh_brief',
+        'kitab_lineage_study_guide'
+      ]);
+
+      const briefPrompt = await client.getPrompt({
+        name: 'comparative_fiqh_brief',
+        arguments: { masalah: 'wakaf-uang-tunai', region: 'Nusantara' }
+      });
+      const briefText = (briefPrompt.messages[0]?.content as { text: string }).text;
+      expect(briefText).toContain('wakaf-uang-tunai');
+
+      const studyPrompt = await client.getPrompt({
+        name: 'kitab_lineage_study_guide',
+        arguments: { book: 'minhaj-al-talibin' }
+      });
+      const studyText = (studyPrompt.messages[0]?.content as { text: string }).text;
+      expect(studyText).toContain('Minhaj al-Thalibin');
     } finally {
       await client.close();
     }

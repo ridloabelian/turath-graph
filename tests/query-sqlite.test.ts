@@ -104,4 +104,71 @@ describe('TurathGraphEngine & SQLite FTS5 Queries', () => {
     const qudamah = engine.getAuthorNetwork('ibn-qudamah');
     expect(qudamah.authored_books.length).toBe(4);
   });
+
+  it('normalizes Arabic orthographic variants and Latin transliterations in FTS5 search', () => {
+    expect(engine.search('الام').some((h) => h.slug === 'al-umm')).toBe(true);
+    expect(engine.search('الاقناع').some((h) => h.slug === 'al-iqna-sharbini')).toBe(true);
+    expect(engine.search('تحفه المحتاج').some((h) => h.slug === 'tuhfat-al-muhtaj')).toBe(true);
+    expect(engine.search('مختصر المزنى').some((h) => h.slug === 'mukhtashar-al-muzani')).toBe(true);
+
+    expect(engine.search('syafii').some((h) => h.slug === 'al-shafii')).toBe(true);
+    expect(engine.search('hasyiyah bajuri').some((h) => h.slug === 'hashiyat-al-bajuri')).toBe(true);
+  });
+
+  it('finds shortest lineage paths and common ancestors between books', () => {
+    const chain = engine.findLineagePath('tuhfat-al-muhtaj', 'al-umm');
+    expect(chain.connected).toBe(true);
+    expect(chain.distance).toBeGreaterThanOrEqual(5);
+    expect(chain.steps.some((s) => s.to_book.slug === 'mukhtashar-al-muzani')).toBe(true);
+
+    const throughMinhaj = engine.findLineagePath('hashiyat-al-syarwani', 'al-muharrar');
+    expect(throughMinhaj.connected).toBe(true);
+    expect(throughMinhaj.steps.some((s) => s.to_book.slug === 'minhaj-al-talibin')).toBe(true);
+
+    const siblings = engine.findLineagePath('tuhfat-al-muhtaj', 'nihayat-al-muhtaj');
+    expect(siblings.connected).toBe(true);
+    expect(siblings.distance).toBe(2);
+    expect(siblings.common_ancestors[0]?.book.slug).toBe('minhaj-al-talibin');
+
+    const disconnected = engine.findLineagePath('tuhfat-al-muhtaj', 'radd-al-muhtar');
+    expect(disconnected.connected).toBe(false);
+    expect(disconnected.distance).toBeNull();
+    expect(disconnected.steps).toEqual([]);
+  });
+
+  it('evaluates book authority tiers and regional preferences accurately', () => {
+    const tuhfahNusantara = engine.checkBookAuthority('tuhfat-al-muhtaj', 'Nusantara');
+    expect(tuhfahNusantara.matching_tiers.some((t) => t.rank === 3)).toBe(true);
+    expect(tuhfahNusantara.is_preferred_in_matched_region).toBe(true);
+    expect(tuhfahNusantara.lineage_root_matans.some((m) => m.slug === 'al-umm')).toBe(true);
+
+    const tuhfahEgypt = engine.checkBookAuthority('tuhfat-al-muhtaj', 'Egypt');
+    expect(tuhfahEgypt.matched_regional_convention?.preferred_authority).toContain('al-Ramli');
+    expect(tuhfahEgypt.is_preferred_in_matched_region).toBe(false);
+
+    const muntaha = engine.checkBookAuthority('muntaha-al-iradat');
+    expect(muntaha.matching_tiers.some((t) => t.rank === 1)).toBe(true);
+    expect(muntaha.supersedes.some((s) => s.target_book.slug === 'al-iqna-hajjawi')).toBe(true);
+  });
+
+  it('compares newly added comparative fiqh mas\'alah across all 4 madhahib', () => {
+    for (const slug of [
+      'wakaf-uang-tunai',
+      'hukum-umrah',
+      'waris-kakek-bersama-saudara',
+      'air-mustamal-untuk-bersuci'
+    ]) {
+      const cmp = engine.compareMadhahib(slug);
+      for (const m of ['hanafi', 'maliki', 'shafii', 'hanbali'] as const) {
+        expect(cmp.madhahib[m].mutamad.length).toBeGreaterThanOrEqual(1);
+      }
+    }
+
+    const wakaf = engine.compareMadhahib('wakaf-uang-tunai');
+    expect(wakaf.madhahib.hanafi.secondary.some((r) => r.ruling.epistemic_rank === 'marjuh')).toBe(true);
+    expect(wakaf.madhahib.hanbali.secondary.some((r) => r.ruling.epistemic_rank === 'khilaf_ali')).toBe(true);
+
+    const mustamal = engine.compareMadhahib('air-mustamal-untuk-bersuci');
+    expect(mustamal.madhahib.shafii.secondary.some((r) => r.ruling.epistemic_rank === 'qadim')).toBe(true);
+  });
 });

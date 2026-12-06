@@ -10,13 +10,17 @@ function cloneDataset(ds: TurathDataset): TurathDataset {
 describe('Dataset Epistemic & Chronological Integrity', () => {
   const dataset = loadDataset();
 
-  it('validates the live seed graph with zero errors and meets v0.1.0 coverage floors', () => {
+  it('validates the live seed graph with zero errors and meets v0.2.0 coverage floors', () => {
     const res = validateDataset(dataset);
     expect(res.errors).toEqual([]);
     expect(res.valid).toBe(true);
 
-    expect(dataset.books.length).toBeGreaterThanOrEqual(60);
-    expect(dataset.masalah.length).toBeGreaterThanOrEqual(15);
+    expect(dataset.books.length).toBeGreaterThanOrEqual(120);
+    expect(dataset.authors.length).toBeGreaterThanOrEqual(95);
+    expect(dataset.topics.length).toBeGreaterThanOrEqual(9);
+    expect(dataset.masalah.length).toBeGreaterThanOrEqual(26);
+    const nonMutamadCount = dataset.rulings.filter((r) => r.epistemic_rank !== 'mutamad').length;
+    expect(nonMutamadCount).toBeGreaterThanOrEqual(8);
     expect(Object.keys(res.stats.booksByMadhhab).sort()).toEqual([
       'comparative',
       'hanafi',

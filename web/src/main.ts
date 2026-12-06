@@ -1,4 +1,5 @@
 import cytoscape, { type Core, type ElementDefinition } from 'cytoscape';
+import { normalizeSearchText } from '../../src/engine/normalize.js';
 
 interface SourceCitation {
   bib_id: string;
@@ -20,7 +21,9 @@ interface AuthorNode {
   slug: string;
   name: string;
   name_ar: string;
+  full_name: string;
   death_ah: number;
+  death_ah_note?: string;
   century_ah: number;
   madhhab: string;
   tabaqah: string;
@@ -54,6 +57,7 @@ interface TopicNode {
   name_ar: string;
   name_id: string;
   order: number;
+  description: string;
 }
 
 interface MasalahNode {
@@ -134,6 +138,22 @@ interface DatasetBundle {
   };
 }
 
+type TabName = 'graph' | 'tarjih' | 'compare' | 'authors';
+type FourMadhhab = 'shafii' | 'hanafi' | 'maliki' | 'hanbali';
+
+interface BrowserPathStep {
+  direction: 'upstream' | 'downstream';
+  edge: GraphEdge;
+  fromUri: string;
+  toUri: string;
+}
+
+interface BrowserPathResult {
+  connected: boolean;
+  steps: BrowserPathStep[];
+  commonAncestors: Array<{ uri: string; distance: number }>;
+}
+
 const MADHHAB_COLORS: Record<string, string> = {
   shafii: '#0f766e',
   hanafi: '#1d4ed8',
@@ -184,6 +204,13 @@ function esc(str: string): string {
     .replace(/"/g, '&quot;');
 }
 
+function matchesNormalizedQuery(haystack: string, rawQuery: string): boolean {
+  const normQ = normalizeSearchText(rawQuery);
+  if (!normQ) return true;
+  const normH = normalizeSearchText(haystack);
+  return normQ.split(' ').every((tok) => normH.includes(tok));
+}
+
 async function init(): Promise<void> {
   const res = await fetch('./turath-graph.json');
   if (!res.ok) {
@@ -193,17 +220,22 @@ async function init(): Promise<void> {
 
   const bibMap = new Map(bundle.bibliography.map((b) => [b.id, b]));
   const authorMap = new Map(bundle.authors.map((a) => [a.uri, a]));
+  const authorBySlug = new Map(bundle.authors.map((a) => [a.slug, a]));
   const bookMap = new Map(bundle.books.map((b) => [b.uri, b]));
+  const bookBySlug = new Map(bundle.books.map((b) => [b.slug, b]));
   const topicMap = new Map(bundle.topics.map((t) => [t.uri, t]));
   const masalahMap = new Map(bundle.masalah.map((m) => [m.uri, m]));
+  const masalahBySlug = new Map(bundle.masalah.map((m) => [m.slug, m]));
 
   const bookGraphEdges = bundle.edges.filter((e) => e.type in LINEAGE_EDGE_COLORS);
+  const pureLineageEdges = bookGraphEdges.filter((e) => e.type !== 'SUPERSEDES_IN_TARJIH');
 
   // Header dynamic stats
   const statsBar = document.getElementById('stats-bar')!;
   statsBar.innerHTML = [
     `${bundle.books.length} Books`,
     `${bundle.authors.length} Authors`,
+    `${bundle.topics.length} Topics`,
     `${bundle.masalah.length} Mas'alah`,
     `${bundle.rulings.length} Rulings`,
     `${bundle.edges.length} Edges`
@@ -220,18 +252,72 @@ async function init(): Promise<void> {
     )
     .join('');
 
-  // Tab switching
+  // Navigation & URL deep-link state
   const tabBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('.tab-btn'));
-  const viewPanels = {
+  const viewPanels: Record<TabName, HTMLElement> = {
     graph: document.getElementById('view-graph')!,
     tarjih: document.getElementById('view-tarjih')!,
-    compare: document.getElementById('view-compare')!
+    compare: document.getElementById('view-compare')!,
+    authors: document.getElementById('view-authors')!
   };
 
   let cy: Core | null = null;
+  let activeTab: TabName = 'graph';
   let activeBookUri: string | null = null;
+  let pathTargetUri: string | null = null;
+  let selectedTarjihMadhhab: FourMadhhab = 'shafii';
+  let selectedTopicUri = 'all';
+  let masalahSearchQuery = '';
+  let selectedMasalahUri = bundle.masalah[0]?.uri ?? '';
+  let selectedAuthorMadhhab = 'all';
+  let authorSearchQuery = '';
+  const sortedAuthors = [...bundle.authors].sort(
+    (a, b) => a.death_ah - b.death_ah || a.name.localeCompare(b.name)
+  );
+  let selectedAuthorUri = sortedAuthors[0]?.uri ?? '';
 
-  function switchTab(target: 'graph' | 'tarjih' | 'compare'): void {
+  function syncUrlState(): void {
+    const params = new URLSearchParams();
+    params.set('tab', activeTab);
+    if (activeTab === 'graph' && activeBookUri) {
+      const b = bookMap.get(activeBookUri);
+      if (b) params.set('book', b.slug);
+    } else if (activeTab === 'tarjih') {
+      params.set('madhhab', selectedTarjihMadhhab);
+    } else if (activeTab === 'compare' && selectedMasalahUri) {
+      const m = masalahMap.get(selectedMasalahUri);
+      if (m) params.set('masalah', m.slug);
+    } else if (activeTab === 'authors' && selectedAuthorUri) {
+      const a = authorMap.get(selectedAuthorUri);
+      if (a) params.set('author', a.slug);
+    }
+    const nextUrl = `${window.location.pathname}?${params.toString()}`;
+    window.history.replaceState(null, '', nextUrl);
+  }
+
+  function wireCopyButtons(container: HTMLElement): void {
+    container.querySelectorAll<HTMLButtonElement>('[data-copy-link]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        syncUrlState();
+        const url = window.location.href;
+        try {
+          if (navigator.clipboard) {
+            await navigator.clipboard.writeText(url);
+          }
+          const orig = btn.textContent ?? 'Copy Link';
+          btn.textContent = 'Copied!';
+          window.setTimeout(() => {
+            btn.textContent = orig;
+          }, 1400);
+        } catch {
+          // Clipboard may be unavailable in insecure contexts
+        }
+      });
+    });
+  }
+
+  function switchTab(target: TabName, syncUrl = true): void {
+    activeTab = target;
     for (const btn of tabBtns) {
       const isMatch = btn.dataset.tab === target;
       btn.classList.toggle('active', isMatch);
@@ -243,11 +329,14 @@ async function init(): Promise<void> {
     if (target === 'graph' && cy) {
       cy.resize();
     }
+    if (syncUrl) {
+      syncUrlState();
+    }
   }
 
   for (const btn of tabBtns) {
     btn.addEventListener('click', () => {
-      const tab = btn.dataset.tab as 'graph' | 'tarjih' | 'compare';
+      const tab = btn.dataset.tab as TabName;
       switchTab(tab);
     });
   }
@@ -290,12 +379,162 @@ async function init(): Promise<void> {
       .join('');
   }
 
+  function computeBrowserLineagePath(fromUri: string, toUri: string): BrowserPathResult {
+    const computeUpstream = (start: string): Map<string, number> => {
+      const dist = new Map<string, number>([[start, 0]]);
+      const q: string[] = [start];
+      let head = 0;
+      while (head < q.length) {
+        const curr = q[head++]!;
+        const d = dist.get(curr) ?? 0;
+        for (const e of pureLineageEdges) {
+          if (e.source === curr && bookMap.has(e.target) && !dist.has(e.target)) {
+            dist.set(e.target, d + 1);
+            q.push(e.target);
+          }
+        }
+      }
+      return dist;
+    };
+
+    const dFrom = computeUpstream(fromUri);
+    const dTo = computeUpstream(toUri);
+    const commonAncestors: Array<{ uri: string; distance: number }> = [];
+    for (const [uri, aDist] of dFrom.entries()) {
+      const bDist = dTo.get(uri);
+      if (bDist !== undefined) {
+        commonAncestors.push({ uri, distance: aDist + bDist });
+      }
+    }
+    commonAncestors.sort((a, b) => a.distance - b.distance);
+
+    if (fromUri === toUri) {
+      return { connected: true, steps: [], commonAncestors };
+    }
+
+    const parent = new Map<string, { prev: string; direction: 'upstream' | 'downstream'; edge: GraphEdge }>();
+    const visited = new Set<string>([fromUri]);
+    const queue: string[] = [fromUri];
+    let head = 0;
+    let found = false;
+
+    while (head < queue.length && !found) {
+      const curr = queue[head++]!;
+      const neighbors: Array<{ next: string; direction: 'upstream' | 'downstream'; edge: GraphEdge }> = [];
+      for (const e of bookGraphEdges) {
+        if (e.source === curr && bookMap.has(e.target)) {
+          neighbors.push({ next: e.target, direction: 'upstream', edge: e });
+        } else if (e.target === curr && bookMap.has(e.source)) {
+          neighbors.push({ next: e.source, direction: 'downstream', edge: e });
+        }
+      }
+      neighbors.sort((a, b) => a.edge.id.localeCompare(b.edge.id));
+      for (const nb of neighbors) {
+        if (visited.has(nb.next)) continue;
+        visited.add(nb.next);
+        parent.set(nb.next, { prev: curr, direction: nb.direction, edge: nb.edge });
+        if (nb.next === toUri) {
+          found = true;
+          break;
+        }
+        queue.push(nb.next);
+      }
+    }
+
+    if (!found) {
+      return { connected: false, steps: [], commonAncestors };
+    }
+
+    const steps: BrowserPathStep[] = [];
+    let cursor = toUri;
+    while (cursor !== fromUri) {
+      const link = parent.get(cursor);
+      if (!link) break;
+      steps.push({
+        direction: link.direction,
+        edge: link.edge,
+        fromUri: link.prev,
+        toUri: cursor
+      });
+      cursor = link.prev;
+    }
+    steps.reverse();
+    return { connected: true, steps, commonAncestors };
+  }
+
+  function applyPathHighlight(nodeUris: Set<string>, edgeIds: Set<string>): void {
+    if (!cy) return;
+    cy.elements().removeClass('dimmed focused').addClass('dimmed');
+    cy.nodes().forEach((n) => {
+      if (nodeUris.has(n.id())) {
+        n.removeClass('dimmed').addClass('focused');
+      }
+    });
+    cy.edges().forEach((e) => {
+      if (edgeIds.has(e.id())) {
+        e.removeClass('dimmed').addClass('focused');
+      }
+    });
+  }
+
+  function applyHighlight(uri: string | null): void {
+    if (!cy) return;
+    cy.elements().removeClass('dimmed focused');
+    if (!uri) return;
+    const node = cy.getElementById(uri);
+    if (node.length === 0) return;
+
+    if (pathTargetUri && pathTargetUri !== uri) {
+      const pathRes = computeBrowserLineagePath(uri, pathTargetUri);
+      if (pathRes.connected && pathRes.steps.length > 0) {
+        const pathNodes = new Set<string>([uri, pathTargetUri]);
+        const pathEdges = new Set<string>();
+        for (const s of pathRes.steps) {
+          pathNodes.add(s.fromUri);
+          pathNodes.add(s.toUri);
+          pathEdges.add(s.edge.id);
+        }
+        applyPathHighlight(pathNodes, pathEdges);
+        return;
+      }
+    }
+
+    // Collect connected ancestor and descendant paths in visible graph
+    const visited = new Set<string>([uri]);
+    const walk = (currId: string, dir: 'out' | 'in') => {
+      const curr = cy!.getElementById(currId);
+      const edges = dir === 'out' ? curr.outgoers('edge') : curr.incomers('edge');
+      edges.forEach((edge) => {
+        const nextNode = dir === 'out' ? edge.target() : edge.source();
+        const nextId = nextNode.id();
+        if (!visited.has(nextId)) {
+          visited.add(nextId);
+          walk(nextId, dir);
+        }
+      });
+    };
+    walk(uri, 'out');
+    walk(uri, 'in');
+
+    cy.elements().addClass('dimmed');
+    cy.nodes().forEach((n) => {
+      if (visited.has(n.id())) {
+        n.removeClass('dimmed').addClass('focused');
+      }
+    });
+    cy.edges().forEach((e) => {
+      if (visited.has(e.source().id()) && visited.has(e.target().id())) {
+        e.removeClass('dimmed').addClass('focused');
+      }
+    });
+  }
+
   function renderInspector(bookUri: string | null): void {
     if (!bookUri) {
       inspectorEl.innerHTML = `
         <div class="inspector-empty">
           <h2>Select a Book Node</h2>
-          <p>Click any kitab node to highlight its <strong>Matan ↔ Syarah ↔ Hasyiyah</strong> lineage, Hijri author dates, and bibliographic provenance.</p>
+          <p>Click any kitab node to highlight its <strong>Matan ↔ Syarah ↔ Hasyiyah</strong> lineage, trace paths to another book, inspect Hijri author dates, and check bibliographic provenance.</p>
         </div>
       `;
       return;
@@ -315,10 +554,24 @@ async function init(): Promise<void> {
       .map((e) => masalahMap.get(e.target))
       .filter((m): m is MasalahNode => Boolean(m));
 
+    const otherBooks = [...bundle.books]
+      .filter((b) => b.uri !== book.uri)
+      .sort((a, b) => a.madhhab.localeCompare(b.madhhab) || a.title.localeCompare(b.title));
+
+    const pathResult =
+      pathTargetUri && pathTargetUri !== book.uri
+        ? computeBrowserLineagePath(book.uri, pathTargetUri)
+        : null;
+
     inspectorEl.innerHTML = `
       <div>
-        <span class="badge badge-${esc(book.madhhab)}">${esc(book.madhhab)}</span>
-        <span class="badge badge-comparative">${esc(book.book_type)}</span>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap">
+          <div>
+            <span class="badge badge-${esc(book.madhhab)}">${esc(book.madhhab)}</span>
+            <span class="badge badge-comparative">${esc(book.book_type)}</span>
+          </div>
+          <button type="button" class="share-btn" data-copy-link>Copy Link</button>
+        </div>
         <h2 style="margin:8px 0 4px">${esc(book.title)}</h2>
         <div class="arabic" style="font-size:19px;margin-bottom:6px">${esc(book.title_ar)}</div>
         <div class="uri-code">${esc(book.uri)}</div>
@@ -330,13 +583,65 @@ async function init(): Promise<void> {
           .map(
             (a) => `
           <div style="margin-bottom:6px">
-            <strong>${esc(a.name)}</strong> (<span class="arabic">${esc(a.name_ar)}</span>) —
+            <button type="button" class="inline-link-btn" data-jump-author="${esc(a.uri)}">${esc(a.name)}</button>
+            (<span class="arabic">${esc(a.name_ar)}</span>) —
             <strong>d. ${a.death_ah} AH</strong> (${a.century_ah}th c.)<br/>
             <span style="font-size:12px;color:var(--ink-muted)">${esc(a.tabaqah)} · ${esc(a.region)}</span>
           </div>
         `
           )
           .join('')}
+      </div>
+
+      <div class="inspector-section">
+        <h4>Trace Path to Another Book</h4>
+        <div class="path-trace-box">
+          <div style="display:flex;gap:6px;align-items:center">
+            <select id="path-target-select" aria-label="Target book for lineage path">
+              <option value="">Choose target kitab...</option>
+              ${otherBooks
+                .map(
+                  (b) =>
+                    `<option value="${esc(b.uri)}" ${b.uri === pathTargetUri ? 'selected' : ''}>[${esc(b.madhhab)}] ${esc(b.title)}</option>`
+                )
+                .join('')}
+            </select>
+            ${
+              pathTargetUri
+                ? `<button type="button" id="clear-path-btn" class="secondary-btn" style="padding:5px 8px;font-size:11px">Clear</button>`
+                : ''
+            }
+          </div>
+          ${
+            pathResult
+              ? pathResult.connected
+                ? `
+                  <div style="font-size:12px;color:var(--accent);font-weight:700">
+                    Connected in ${pathResult.steps.length} hop(s)
+                  </div>
+                  <ul class="path-step-list">
+                    ${pathResult.steps
+                      .map((s, idx) => {
+                        const fromTitle = bookMap.get(s.fromUri)?.title ?? s.fromUri;
+                        const toTitle = bookMap.get(s.toUri)?.title ?? s.toUri;
+                        const arrow = s.direction === 'upstream' ? '→ base' : '← deriv.';
+                        return `<li class="path-step-item"><strong>${idx + 1}.</strong> ${esc(fromTitle)} <span style="color:var(--ink-muted)">${arrow} [${esc(s.edge.type)}]</span> <button type="button" class="inline-link-btn" data-jump-book="${esc(s.toUri)}">${esc(toTitle)}</button></li>`;
+                      })
+                      .join('')}
+                  </ul>
+                  ${
+                    pathResult.commonAncestors.length > 0
+                      ? `<div style="font-size:11px;color:var(--ink-muted)"><strong>Shared ancestor(s):</strong> ${pathResult.commonAncestors
+                          .slice(0, 3)
+                          .map((a) => esc(bookMap.get(a.uri)?.title ?? a.uri))
+                          .join(', ')}</div>`
+                      : ''
+                  }
+                `
+                : `<div style="font-size:12px;color:var(--ink-muted)">No direct lineage path connects these two books in the graph.</div>`
+              : ''
+          }
+        </div>
       </div>
 
       <div class="inspector-section">
@@ -406,6 +711,26 @@ async function init(): Promise<void> {
       }
     `;
 
+    wireCopyButtons(inspectorEl);
+
+    const pathSelect = inspectorEl.querySelector<HTMLSelectElement>('#path-target-select');
+    if (pathSelect) {
+      pathSelect.addEventListener('change', () => {
+        pathTargetUri = pathSelect.value || null;
+        applyHighlight(activeBookUri);
+        renderInspector(activeBookUri);
+      });
+    }
+
+    const clearPathBtn = inspectorEl.querySelector<HTMLButtonElement>('#clear-path-btn');
+    if (clearPathBtn) {
+      clearPathBtn.addEventListener('click', () => {
+        pathTargetUri = null;
+        applyHighlight(activeBookUri);
+        renderInspector(activeBookUri);
+      });
+    }
+
     inspectorEl.querySelectorAll<HTMLButtonElement>('[data-jump-book]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const uri = btn.dataset.jumpBook!;
@@ -419,42 +744,12 @@ async function init(): Promise<void> {
         selectMasalahAndOpenCompare(mUri);
       });
     });
-  }
 
-  function applyHighlight(uri: string | null): void {
-    if (!cy) return;
-    cy.elements().removeClass('dimmed focused');
-    if (!uri) return;
-    const node = cy.getElementById(uri);
-    if (node.length === 0) return;
-
-    // Collect connected ancestor and descendant paths in visible graph
-    const visited = new Set<string>([uri]);
-    const walk = (currId: string, dir: 'out' | 'in') => {
-      const curr = cy!.getElementById(currId);
-      const edges = dir === 'out' ? curr.outgoers('edge') : curr.incomers('edge');
-      edges.forEach((edge) => {
-        const nextNode = dir === 'out' ? edge.target() : edge.source();
-        const nextId = nextNode.id();
-        if (!visited.has(nextId)) {
-          visited.add(nextId);
-          walk(nextId, dir);
-        }
+    inspectorEl.querySelectorAll<HTMLButtonElement>('[data-jump-author]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const aUri = btn.dataset.jumpAuthor!;
+        selectAuthorAndOpenTab(aUri);
       });
-    };
-    walk(uri, 'out');
-    walk(uri, 'in');
-
-    cy.elements().addClass('dimmed');
-    cy.nodes().forEach((n) => {
-      if (visited.has(n.id())) {
-        n.removeClass('dimmed').addClass('focused');
-      }
-    });
-    cy.edges().forEach((e) => {
-      if (visited.has(e.source().id()) && visited.has(e.target().id())) {
-        e.removeClass('dimmed').addClass('focused');
-      }
     });
   }
 
@@ -501,7 +796,6 @@ async function init(): Promise<void> {
       return;
     }
 
-    // Default: breadthfirst top-down from root matan nodes (nodes with 0 outgoing edges in visible subgraph)
     const roots = cy
       .nodes()
       .filter((n) => n.outgoers('edge').length === 0)
@@ -518,20 +812,19 @@ async function init(): Promise<void> {
   }
 
   function rebuildGraph(): void {
-    const q = searchQuery.trim().toLowerCase();
     const visibleBooks = bundle.books.filter((b) => {
       if (selectedMadhhab !== 'all' && b.madhhab !== selectedMadhhab) return false;
       if (b.century_ah < minCentury || b.century_ah > maxCentury) return false;
       if (!activeGenres.has(b.book_type)) return false;
-      if (q.length > 0) {
+      if (searchQuery.trim().length > 0) {
         const authorsText = b.author_uris
           .map((u) => {
             const a = authorMap.get(u);
-            return a ? `${a.name} ${a.name_ar} ${a.slug}` : '';
+            return a ? `${a.name} ${a.name_ar} ${a.full_name} ${a.slug}` : '';
           })
           .join(' ');
-        const haystack = `${b.title} ${b.title_ar} ${b.slug} ${b.alternate_titles.join(' ')} ${authorsText}`.toLowerCase();
-        if (!haystack.includes(q)) return false;
+        const haystack = `${b.title} ${b.title_ar} ${b.slug} ${b.book_type} ${b.madhhab} ${b.alternate_titles.join(' ')} ${authorsText}`;
+        if (!matchesNormalizedQuery(haystack, searchQuery)) return false;
       }
       return true;
     });
@@ -640,15 +933,19 @@ async function init(): Promise<void> {
 
     cy.on('tap', 'node', (evt) => {
       activeBookUri = evt.target.id();
+      pathTargetUri = null;
       applyHighlight(activeBookUri);
       renderInspector(activeBookUri);
+      syncUrlState();
     });
 
     cy.on('tap', (evt) => {
       if (evt.target === cy) {
         activeBookUri = null;
+        pathTargetUri = null;
         applyHighlight(null);
         renderInspector(null);
+        syncUrlState();
       }
     });
 
@@ -658,9 +955,8 @@ async function init(): Promise<void> {
     }
   }
 
-  function focusBookInGraph(uri: string): void {
-    switchTab('graph');
-    // Ensure filters do not hide target book
+  function focusBookInGraph(uri: string, syncUrl = true): void {
+    switchTab('graph', false);
     const book = bookMap.get(uri);
     if (!book) return;
     selectedMadhhab = 'all';
@@ -680,12 +976,16 @@ async function init(): Promise<void> {
     });
 
     activeBookUri = uri;
+    pathTargetUri = null;
     rebuildGraph();
     if (cy) {
       const node = cy.getElementById(uri);
       if (node.length > 0) {
         cy.animate({ center: { eles: node }, zoom: 1.25 }, { duration: 250 });
       }
+    }
+    if (syncUrl) {
+      syncUrlState();
     }
   }
 
@@ -727,6 +1027,7 @@ async function init(): Promise<void> {
   layoutSelect.addEventListener('change', () => runLayout());
   resetGraphBtn.addEventListener('click', () => {
     activeBookUri = null;
+    pathTargetUri = null;
     selectedMadhhab = 'all';
     searchQuery = '';
     searchInput.value = '';
@@ -744,20 +1045,15 @@ async function init(): Promise<void> {
     });
     renderInspector(null);
     rebuildGraph();
+    syncUrlState();
   });
 
   // TAB 2: TARJIH HIERARCHY
-  let selectedTarjihMadhhab: 'shafii' | 'hanafi' | 'maliki' | 'hanbali' = 'shafii';
   const tarjihPillsEl = document.getElementById('tarjih-madhhab-pills')!;
   const tarjihContentEl = document.getElementById('tarjih-content')!;
 
   function renderTarjih(): void {
-    const four: Array<'shafii' | 'hanafi' | 'maliki' | 'hanbali'> = [
-      'shafii',
-      'hanafi',
-      'maliki',
-      'hanbali'
-    ];
+    const four: FourMadhhab[] = ['shafii', 'hanafi', 'maliki', 'hanbali'];
     tarjihPillsEl.innerHTML = four
       .map(
         (m) =>
@@ -844,8 +1140,9 @@ async function init(): Promise<void> {
 
     tarjihPillsEl.querySelectorAll<HTMLButtonElement>('.pill-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
-        selectedTarjihMadhhab = btn.dataset.madhhab as typeof selectedTarjihMadhhab;
+        selectedTarjihMadhhab = btn.dataset.madhhab as FourMadhhab;
         renderTarjih();
+        syncUrlState();
       });
     });
 
@@ -857,12 +1154,10 @@ async function init(): Promise<void> {
   }
 
   // TAB 3: COMPARE MAS'ALAH
+  const masalahSearchEl = document.getElementById('masalah-search') as HTMLInputElement;
   const topicFilterEl = document.getElementById('topic-filter') as HTMLSelectElement;
   const masalahListEl = document.getElementById('masalah-list')!;
   const masalahDetailEl = document.getElementById('masalah-detail')!;
-
-  let selectedTopicUri = 'all';
-  let selectedMasalahUri = bundle.masalah[0]?.uri ?? '';
 
   topicFilterEl.innerHTML = [
     `<option value="all">All Topics (${bundle.masalah.length})</option>`,
@@ -873,36 +1168,52 @@ async function init(): Promise<void> {
   ].join('');
 
   function renderMasalahList(): void {
-    const filtered = bundle.masalah.filter(
-      (m) => selectedTopicUri === 'all' || m.topic_uri === selectedTopicUri
-    );
+    const filtered = bundle.masalah.filter((m) => {
+      if (selectedTopicUri !== 'all' && m.topic_uri !== selectedTopicUri) return false;
+      if (masalahSearchQuery.trim().length > 0) {
+        const rulingsText = bundle.rulings
+          .filter((r) => r.masalah_uri === m.uri)
+          .map((r) => `${r.epistemic_rank} ${r.madhhab_term} ${r.summary} ${r.summary_id}`)
+          .join(' ');
+        const haystack = `${m.title} ${m.title_ar} ${m.title_id} ${m.slug} ${m.question} ${m.question_id} ${rulingsText}`;
+        if (!matchesNormalizedQuery(haystack, masalahSearchQuery)) return false;
+      }
+      return true;
+    });
     if (!filtered.some((m) => m.uri === selectedMasalahUri) && filtered[0]) {
       selectedMasalahUri = filtered[0].uri;
     }
 
-    masalahListEl.innerHTML = filtered
-      .map(
-        (m) => `
+    masalahListEl.innerHTML =
+      filtered.length === 0
+        ? '<p style="font-size:12px;color:var(--ink-muted)">No matching mas\'alah found.</p>'
+        : filtered
+            .map(
+              (m) => `
       <button type="button" class="masalah-item ${m.uri === selectedMasalahUri ? 'active' : ''}" data-masalah-uri="${esc(m.uri)}">
         <div style="font-weight:700;font-size:13px">${esc(m.title_id)}</div>
         <div style="font-size:11px;color:var(--ink-muted)">${esc(m.title)}</div>
       </button>
     `
-      )
-      .join('');
+            )
+            .join('');
 
     masalahListEl.querySelectorAll<HTMLButtonElement>('.masalah-item').forEach((btn) => {
       btn.addEventListener('click', () => {
         selectedMasalahUri = btn.dataset.masalahUri!;
         renderMasalahList();
         renderMasalahDetail();
+        syncUrlState();
       });
     });
   }
 
   function renderMasalahDetail(): void {
     const m = masalahMap.get(selectedMasalahUri);
-    if (!m) return;
+    if (!m) {
+      masalahDetailEl.innerHTML = '<div class="rule-card"><p>Select a mas\'alah from the list.</p></div>';
+      return;
+    }
     const topic = topicMap.get(m.topic_uri);
     const rulings = bundle.rulings.filter((r) => r.masalah_uri === m.uri);
     const four: Array<'hanafi' | 'maliki' | 'shafii' | 'hanbali'> = [
@@ -914,7 +1225,10 @@ async function init(): Promise<void> {
 
     masalahDetailEl.innerHTML = `
       <div class="rule-card">
-        <span class="badge badge-comparative">${esc(topic?.name ?? m.topic_uri)}</span>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="badge badge-comparative">${esc(topic?.name ?? m.topic_uri)}</span>
+          <button type="button" class="share-btn" data-copy-link>Copy Link</button>
+        </div>
         <h2 style="margin:8px 0 4px">${esc(m.title)}</h2>
         <div class="arabic" style="font-size:20px;margin-bottom:4px">${esc(m.title_ar)}</div>
         <div style="font-weight:600;color:var(--accent);margin-bottom:8px">${esc(m.title_id)}</div>
@@ -973,6 +1287,8 @@ async function init(): Promise<void> {
       </div>
     `;
 
+    wireCopyButtons(masalahDetailEl);
+
     masalahDetailEl.querySelectorAll<HTMLButtonElement>('[data-jump-book]').forEach((btn) => {
       btn.addEventListener('click', () => {
         focusBookInGraph(btn.dataset.jumpBook!);
@@ -980,27 +1296,270 @@ async function init(): Promise<void> {
     });
   }
 
-  function selectMasalahAndOpenCompare(mUri: string): void {
+  function selectMasalahAndOpenCompare(mUri: string, syncUrl = true): void {
     selectedTopicUri = 'all';
     topicFilterEl.value = 'all';
+    masalahSearchQuery = '';
+    masalahSearchEl.value = '';
     selectedMasalahUri = mUri;
     renderMasalahList();
     renderMasalahDetail();
-    switchTab('compare');
+    switchTab('compare', syncUrl);
   }
 
   topicFilterEl.addEventListener('change', () => {
     selectedTopicUri = topicFilterEl.value;
     renderMasalahList();
     renderMasalahDetail();
+    syncUrlState();
   });
 
-  // Initial renders
-  rebuildGraph();
-  renderInspector(null);
-  renderTarjih();
-  renderMasalahList();
-  renderMasalahDetail();
+  masalahSearchEl.addEventListener('input', () => {
+    masalahSearchQuery = masalahSearchEl.value;
+    renderMasalahList();
+    renderMasalahDetail();
+  });
+
+  // TAB 4: AUTHORS & TABAQAT
+  const authorSearchEl = document.getElementById('author-search') as HTMLInputElement;
+  const authorMadhhabFiltersEl = document.getElementById('author-madhhab-filters')!;
+  const authorListEl = document.getElementById('author-list')!;
+  const authorDetailEl = document.getElementById('author-detail')!;
+
+  authorMadhhabFiltersEl.innerHTML = MADHHAB_LIST.map(
+    (m) =>
+      `<button type="button" class="pill-btn ${m === 'all' ? 'active' : ''}" data-madhhab="${m}">${m}</button>`
+  ).join('');
+
+  function renderAuthorList(): void {
+    const filtered = sortedAuthors.filter((a) => {
+      if (selectedAuthorMadhhab !== 'all' && a.madhhab !== selectedAuthorMadhhab) return false;
+      if (authorSearchQuery.trim().length > 0) {
+        const haystack = `${a.name} ${a.name_ar} ${a.full_name} ${a.slug} ${a.tabaqah} ${a.region} ${a.madhhab} ${a.verified_summary}`;
+        if (!matchesNormalizedQuery(haystack, authorSearchQuery)) return false;
+      }
+      return true;
+    });
+    if (!filtered.some((a) => a.uri === selectedAuthorUri) && filtered[0]) {
+      selectedAuthorUri = filtered[0].uri;
+    }
+
+    authorListEl.innerHTML =
+      filtered.length === 0
+        ? '<p style="font-size:12px;color:var(--ink-muted)">No matching jurist found.</p>'
+        : filtered
+            .map(
+              (a) => `
+      <button type="button" class="masalah-item ${a.uri === selectedAuthorUri ? 'active' : ''}" data-author-uri="${esc(a.uri)}">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
+          <span style="font-weight:700;font-size:13px">${esc(a.name)}</span>
+          <span style="font-size:11px;color:var(--ink-muted)">d. ${a.death_ah} AH</span>
+        </div>
+        <div style="font-size:11px;color:var(--ink-muted)">${esc(a.madhhab.toUpperCase())} · ${esc(a.tabaqah)}</div>
+      </button>
+    `
+            )
+            .join('');
+
+    authorListEl.querySelectorAll<HTMLButtonElement>('.masalah-item').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selectedAuthorUri = btn.dataset.authorUri!;
+        renderAuthorList();
+        renderAuthorDetail();
+        syncUrlState();
+      });
+    });
+  }
+
+  function renderAuthorDetail(): void {
+    const a = authorMap.get(selectedAuthorUri);
+    if (!a) {
+      authorDetailEl.innerHTML = '<div class="rule-card"><p>Select a jurist from the list.</p></div>';
+      return;
+    }
+
+    const authoredBooks = bundle.books
+      .filter((b) => b.author_uris.includes(a.uri))
+      .sort((x, y) => x.century_ah - y.century_ah || x.title.localeCompare(y.title));
+
+    authorDetailEl.innerHTML = `
+      <div class="rule-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+          <div>
+            <span class="badge badge-${esc(a.madhhab)}">${esc(a.madhhab)}</span>
+            <span class="badge badge-comparative">${esc(a.rank_in_madhhab)}</span>
+          </div>
+          <button type="button" class="share-btn" data-copy-link>Copy Link</button>
+        </div>
+        <h2 style="margin:8px 0 4px">${esc(a.name)}</h2>
+        <div class="arabic" style="font-size:20px;margin-bottom:4px">${esc(a.name_ar)}</div>
+        <div style="font-weight:600;color:var(--ink-muted);margin-bottom:6px">${esc(a.full_name)}</div>
+        <div class="uri-code" style="margin-bottom:10px">${esc(a.uri)}</div>
+        <p style="margin:0 0 6px">
+          <strong>Death:</strong> ${a.death_ah} AH (${a.century_ah}th century) ·
+          <strong>Tabaqah:</strong> ${esc(a.tabaqah)} ·
+          <strong>Region:</strong> ${esc(a.region)}
+        </p>
+        <p style="margin:0">${esc(a.verified_summary)}</p>
+      </div>
+
+      <div class="rule-card">
+        <h3 style="margin:0 0 8px">Authored Books &amp; Commentary Network (${authoredBooks.length})</h3>
+        <div class="author-books-grid">
+          ${authoredBooks
+            .map((b) => {
+              const basedOn = pureLineageEdges.filter((e) => e.source === b.uri);
+              const commentedBy = pureLineageEdges.filter((e) => e.target === b.uri);
+              return `
+                <div class="ruling-box">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+                    <div>
+                      <strong>${esc(b.title)}</strong>
+                      <span class="arabic" style="margin-left:6px">${esc(b.title_ar)}</span>
+                      <span class="badge badge-comparative" style="margin-left:6px">${esc(b.book_type)}</span>
+                    </div>
+                    <button type="button" class="book-pill" data-jump-book="${esc(b.uri)}">Open in Graph</button>
+                  </div>
+                  <p style="margin:6px 0;font-size:12px;color:var(--ink-muted)">${esc(b.verified_summary)}</p>
+                  ${
+                    basedOn.length > 0
+                      ? `<div style="margin-top:4px;font-size:12px"><strong>Based on:</strong> ${basedOn
+                          .map((e) => {
+                            const tgt = bookMap.get(e.target);
+                            return tgt
+                              ? `<button type="button" class="book-pill" data-jump-book="${esc(tgt.uri)}">[${esc(e.type)}] ${esc(tgt.title)}</button>`
+                              : '';
+                          })
+                          .join('')}</div>`
+                      : ''
+                  }
+                  ${
+                    commentedBy.length > 0
+                      ? `<div style="margin-top:4px;font-size:12px"><strong>Commented by (${commentedBy.length}):</strong> ${commentedBy
+                          .map((e) => {
+                            const src = bookMap.get(e.source);
+                            if (!src) return '';
+                            const auths = src.author_uris
+                              .map((u) => authorMap.get(u)?.name ?? u)
+                              .join(', ');
+                            return `<button type="button" class="book-pill" data-jump-book="${esc(src.uri)}">[${esc(e.type)}] ${esc(src.title)} (${esc(auths)})</button>`;
+                          })
+                          .join('')}</div>`
+                      : ''
+                  }
+                </div>
+              `;
+            })
+            .join('')}
+        </div>
+      </div>
+
+      <div class="rule-card">
+        <h4 style="margin:0 0 6px;font-size:12px;text-transform:uppercase;color:var(--ink-muted)">Bibliographic Sources</h4>
+        <ul style="margin:0;padding-left:20px;font-size:12px">${formatSourcesHtml(a.sources)}</ul>
+      </div>
+    `;
+
+    wireCopyButtons(authorDetailEl);
+
+    authorDetailEl.querySelectorAll<HTMLButtonElement>('[data-jump-book]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        focusBookInGraph(btn.dataset.jumpBook!);
+      });
+    });
+  }
+
+  function selectAuthorAndOpenTab(aUri: string, syncUrl = true): void {
+    selectedAuthorMadhhab = 'all';
+    authorSearchQuery = '';
+    authorSearchEl.value = '';
+    authorMadhhabFiltersEl.querySelectorAll<HTMLButtonElement>('.pill-btn').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.madhhab === 'all');
+    });
+    selectedAuthorUri = aUri;
+    renderAuthorList();
+    renderAuthorDetail();
+    switchTab('authors', syncUrl);
+  }
+
+  authorMadhhabFiltersEl.addEventListener('click', (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.pill-btn');
+    if (!btn) return;
+    selectedAuthorMadhhab = btn.dataset.madhhab ?? 'all';
+    authorMadhhabFiltersEl.querySelectorAll<HTMLButtonElement>('.pill-btn').forEach((b) => {
+      b.classList.toggle('active', b === btn);
+    });
+    renderAuthorList();
+    renderAuthorDetail();
+  });
+
+  authorSearchEl.addEventListener('input', () => {
+    authorSearchQuery = authorSearchEl.value;
+    renderAuthorList();
+    renderAuthorDetail();
+  });
+
+  // Hydrate initial state from URL parameters
+  function hydrateFromUrl(): void {
+    const params = new URLSearchParams(window.location.search);
+    const tabParam = params.get('tab');
+    const bookParam = params.get('book');
+    const madhhabParam = params.get('madhhab');
+    const masalahParam = params.get('masalah');
+    const authorParam = params.get('author');
+
+    if (
+      madhhabParam &&
+      (['shafii', 'hanafi', 'maliki', 'hanbali'] as const).includes(madhhabParam as FourMadhhab)
+    ) {
+      selectedTarjihMadhhab = madhhabParam as FourMadhhab;
+    }
+
+    if (masalahParam) {
+      const foundMasalah = masalahBySlug.get(masalahParam) ?? masalahMap.get(masalahParam);
+      if (foundMasalah) {
+        selectedMasalahUri = foundMasalah.uri;
+      }
+    }
+
+    if (authorParam) {
+      const foundAuthor = authorBySlug.get(authorParam) ?? authorMap.get(authorParam);
+      if (foundAuthor) {
+        selectedAuthorUri = foundAuthor.uri;
+      }
+    }
+
+    const foundBook = bookParam ? bookBySlug.get(bookParam) ?? bookMap.get(bookParam) : undefined;
+
+    rebuildGraph();
+    renderInspector(null);
+    renderTarjih();
+    renderMasalahList();
+    renderMasalahDetail();
+    renderAuthorList();
+    renderAuthorDetail();
+
+    if (tabParam === 'tarjih' || tabParam === 'compare' || tabParam === 'authors' || tabParam === 'graph') {
+      if (tabParam === 'graph' && foundBook) {
+        focusBookInGraph(foundBook.uri, false);
+      } else {
+        switchTab(tabParam, false);
+      }
+      return;
+    }
+
+    if (foundBook) {
+      focusBookInGraph(foundBook.uri, false);
+    } else if (masalahParam && masalahMap.has(selectedMasalahUri)) {
+      switchTab('compare', false);
+    } else if (authorParam && authorMap.has(selectedAuthorUri)) {
+      switchTab('authors', false);
+    } else if (madhhabParam) {
+      switchTab('tarjih', false);
+    }
+  }
+
+  hydrateFromUrl();
 }
 
 init().catch((err) => {

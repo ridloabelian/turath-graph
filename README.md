@@ -7,6 +7,9 @@
 [![License: MIT](https://img.shields.io/badge/code-MIT-0f766e.svg)](./LICENSE)
 [![Data License: CC-BY-4.0](https://img.shields.io/badge/data-CC--BY--4.0-b45309.svg)](./LICENSE-DATA)
 [![Node.js >= 22](https://img.shields.io/badge/node-%3E%3D22.12-1d4ed8.svg)](https://nodejs.org/)
+[![Live Explorer](https://img.shields.io/badge/web%20explorer-live-0f6d52.svg)](https://ridloabelian.github.io/turath-graph/)
+
+**Interactive Web Explorer:** <https://ridloabelian.github.io/turath-graph/>
 
 ---
 
@@ -18,21 +21,21 @@
 
 ---
 
-## Verified Seed Corpus (`v0.1.0`)
+## Verified Seed Corpus (`v0.2.0`)
 
 Measured directly from the validated `data/graph/` corpus via `node dist/cli.js stats`:
 
 | Metric | Count | Breakdown |
 |---|---:|---|
-| **Books** | **94** | Syafi'i: `38` · Hanafi: `21` · Maliki: `17` · Hanbali: `15` · Comparative: `3` |
-| **Book Genres** | **8** | `matan` (`21`), `mukhtashar` (`20`), `sharh` (`32`), `hashiyah` (`11`), `taqrirat` (`1`), `nazm` (`2`), `fatwa_collection` (`4`), `comparative_fiqh` (`3`) |
-| **Jurists (Authors)** | **76** | Verified `death_ah` (2nd–15th AH), `tabaqah`, and `rank_in_madhhab` |
-| **Topics (`Bab`)** | **6** | `taharah`, `salah`, `zakah`, `siyam`, `muamalat`, `munakahat` |
-| **Comparative Mas'alah** | **18** | Core cross-school questions with canonical `quran:` / `hadith:` URIs |
-| **Ruling Positions** | **75** | `72` `mutamad` rulings (all 4 madhahib × 18 mas'alah) + `3` explicit `qadim` / `marjuh` / `khilaf_ali` contrasts |
-| **Graph Edges** | **567** | `AUTHORED_BY` (`95`), `SHARH_OF` (`32`), `HASHIYAH_OF` (`11`), `TAQRIRAT_OF` (`1`), `MUKHTASHAR_OF` (`12`), `NAZM_OF` (`1`), `DEPENDS_ON` (`15`), `SUPERSEDES_IN_TARJIH` (`7`), `ADDRESSES_MASALAH` (`285`), `CITES_DALIL` (`108`) |
+| **Books** | **122** | Syafi'i: `47` · Hanafi: `27` · Maliki: `22` · Hanbali: `23` · Comparative: `3` |
+| **Book Genres** | **8** | `matan` (`27`), `mukhtashar` (`22`), `sharh` (`47`), `hashiyah` (`15`), `taqrirat` (`1`), `nazm` (`2`), `fatwa_collection` (`5`), `comparative_fiqh` (`3`) |
+| **Jurists (Authors)** | **98** | Syafi'i: `35` · Hanafi: `24` · Maliki: `21` · Hanbali: `16` · Comparative: `2` (2nd–15th AH) |
+| **Topics (`Bab`)** | **9** | `taharah`, `salah`, `zakah`, `siyam`, `muamalat`, `munakahat`, `hajj`, `waqf`, `faraidh` |
+| **Comparative Mas'alah** | **26** | Cross-school questions with canonical `quran:` / `hadith:` URIs |
+| **Ruling Positions** | **115** | `104` `mutamad` rulings (all 4 madhahib × 26 mas'alah) + `11` explicit `marjuh` (`6`) / `khilaf_ali` (`3`) / `qadim` (`2`) contrasts |
+| **Graph Edges** | **835** | `AUTHORED_BY` (`123`), `SHARH_OF` (`47`), `HASHIYAH_OF` (`15`), `TAQRIRAT_OF` (`1`), `MUKHTASHAR_OF` (`12`), `NAZM_OF` (`1`), `DEPENDS_ON` (`38`), `SUPERSEDES_IN_TARJIH` (`7`), `ADDRESSES_MASALAH` (`429`), `CITES_DALIL` (`162`) |
 | **Bibliography Sources** | **14** | Classical *madkhal*, *tarjih*, *tabaqat*, comparative *fiqh*, & pesantren curriculum studies |
-| **Verified Shamela IDs** | **0 / 94** | Set strictly to `null` until directly verified against live `shamela.ws` records |
+| **Verified Shamela IDs** | **0 / 122** | Set strictly to `null` until directly verified against live `shamela.ws` records |
 
 ---
 
@@ -188,6 +191,14 @@ node dist/cli.js stats
 node dist/cli.js lineage minhaj-al-talibin
 node dist/cli.js lineage matan-abi-syuja
 
+# Trace shortest lineage path & shared ancestors between two books
+node dist/cli.js path tuhfat-al-muhtaj nihayat-al-muhtaj
+node dist/cli.js path tuhfat-al-muhtaj al-umm
+
+# Inspect a book's tarjih authority tier and regional fatwa preference
+node dist/cli.js authority tuhfat-al-muhtaj --region Nusantara
+node dist/cli.js authority muntaha-al-iradat
+
 # Inspect madhhab mu'tamad hierarchy (with optional region)
 node dist/cli.js tarjih shafii --region Nusantara
 node dist/cli.js tarjih hanafi
@@ -195,27 +206,45 @@ node dist/cli.js tarjih hanafi
 # Compare 4 madhahib on a mas'alah (highlighting mu'tamad vs qadim/marjuh/khilaf_ali)
 node dist/cli.js compare --list
 node dist/cli.js compare bacaan-alfatihah-makmum
+node dist/cli.js compare wakaf-uang-tunai
 node dist/cli.js compare talak-tiga-sekaligus
 
-# SQLite FTS5 search (Arabic or Latin)
+# SQLite FTS5 search with Arabic orthographic & transliteration normalization
 node dist/cli.js search "تحفة المحتاج"
+node dist/cli.js search "الام"
+node dist/cli.js search "syafii"
 node dist/cli.js search "Ibn Hajar"
 
 # Inspect a jurist's works and commentary network
 node dist/cli.js author al-nawawi
+
+# Regenerate derived AUTHORED_BY / ADDRESSES_MASALAH / CITES_DALIL edges
+npm run sync:edges
 ```
 
 ---
 
 ## MCP Server (`turath-graph-mcp`)
 
-Expose all 5 tools over standard `stdio` JSON-RPC for Claude Code, Antigravity, Cursor, or OpenClaw:
+Expose **7 tools**, **3 resources**, and **2 prompts** over standard `stdio` JSON-RPC for Claude Code, Antigravity, Cursor, or OpenClaw:
 
+### Tools
 - `get_book_lineage`
+- `find_lineage_path`
+- `check_book_authority`
 - `resolve_mutamad_hierarchy`
 - `compare_madhahib`
 - `search_turath_graph`
 - `get_author_network`
+
+### Resources
+- `turath://stats` — Live dataset coverage statistics
+- `turath://masalah` — Full topics (`bab`) & comparative *mas'alah* index
+- `turath://tarjih/{madhhab}` — Ranked *mu'tamad* authority hierarchy per *madhhab*
+
+### Prompts
+- `comparative_fiqh_brief` — Grounded 4-school comparison prompt with optional regional convention
+- `kitab_lineage_study_guide` — Grounded *Matan → Syarah → Hasyiyah* curriculum roadmap prompt
 
 Example MCP client configuration:
 
@@ -240,7 +269,7 @@ Running `npm run build` produces:
 - `dist/exports/turath-graph.graphml` — GraphML 1.0 XML for Gephi / Cytoscape Desktop / NetworkX
 - `dist/exports/turath-graph.jsonld` — JSON-LD 1.1 with canonical `@context` namespaces
 - `dist/exports/turath-graph.json` — Complete JSON bundle
-- `web/dist/` — Zero-backend static Vite + Cytoscape.js explorer ready for **GitHub Pages** or **Cloudflare Pages** (`npm run dev:web` for local preview)
+- `web/dist/` — Zero-backend static Vite + Cytoscape.js explorer (with **Lineage Graph + Path Tracer**, **Tarjih Hierarchy**, **Compare Mas'alah**, **Authors & Tabaqat**, URL deep-linking, and bundled `./exports/` downloads) deployed to **GitHub Pages** at <https://ridloabelian.github.io/turath-graph/> (`npm run dev:web` for local preview)
 
 ---
 

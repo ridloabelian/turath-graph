@@ -102,10 +102,54 @@ body {
   color: var(--ink-muted);
 }
 
+.topbar-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
 .stats-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.exports-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.exports-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.export-link {
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--accent);
+}
+
+.export-link:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.export-link-gh {
+  color: var(--ink);
 }
 
 .stat-chip {
@@ -409,6 +453,66 @@ select {
   background: var(--accent-soft);
 }
 
+.inline-link-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font: inherit;
+  font-weight: 700;
+  color: var(--accent);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.inline-link-btn:hover {
+  color: var(--ink);
+}
+
+.share-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink);
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.share-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.path-trace-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.path-step-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 5px;
+}
+
+.path-step-item {
+  font-size: 12px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 8px;
+}
+
+.author-books-grid {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
 /* TAB 2: TARJIH */
 .tarjih-container {
   width: 100%;
@@ -548,6 +652,13 @@ select {
 }
 
 @media (max-width: 1024px) {
+  .topbar-meta {
+    align-items: flex-start;
+  }
+  .stats-bar,
+  .exports-bar {
+    justify-content: flex-start;
+  }
   .view-panel.active {
     flex-direction: column;
     overflow-y: auto;
