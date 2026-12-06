@@ -35,7 +35,7 @@ Measured directly from the validated `data/graph/` corpus via `node dist/cli.js 
 | **Ruling Positions** | **115** | `104` `mutamad` rulings (all 4 madhahib × 26 mas'alah) + `11` explicit `marjuh` (`6`) / `khilaf_ali` (`3`) / `qadim` (`2`) contrasts |
 | **Graph Edges** | **835** | `AUTHORED_BY` (`123`), `SHARH_OF` (`47`), `HASHIYAH_OF` (`15`), `TAQRIRAT_OF` (`1`), `MUKHTASHAR_OF` (`12`), `NAZM_OF` (`1`), `DEPENDS_ON` (`38`), `SUPERSEDES_IN_TARJIH` (`7`), `ADDRESSES_MASALAH` (`429`), `CITES_DALIL` (`162`) |
 | **Bibliography Sources** | **14** | Classical *madkhal*, *tarjih*, *tabaqat*, comparative *fiqh*, & pesantren curriculum studies |
-| **Verified Shamela IDs** | **0 / 122** | Set strictly to `null` until directly verified against live `shamela.ws` records |
+| **Verified Shamela IDs** | **93 / 122** | Live-verified against `shamela.ws/book/<id>` via `scripts/verify-shamela-uris.mjs` (`29` composite/absent works remain strictly `null`) |
 
 ---
 
@@ -45,7 +45,7 @@ Measured directly from the validated `data/graph/` corpus via `node dist/cli.js 
 |---|---|---|
 | **Book Node** | `turath:<book_slug>` | `turath:minhaj-al-talibin` |
 | **Typed / Sub-Node** | `turath:<kind>:<slug>` | `turath:author:al-nawawi`, `turath:masalah:nikah-tanpa-wali` |
-| **Shamela Link** | `shamela:<book_id>` / `shamela:<id>:<vol>:<page>` / `null` | `null` (strictly `null` until live-verified) |
+| **Shamela Link** | `shamela:<book_id>` / `shamela:<id>:<vol>:<page>` / `null` | `shamela:12096` (`null` if unverified/composite) |
 | **Qur'an Reference** | `quran:<surah>:<ayah>` | `quran:5:6` |
 | **Hadith Reference** | `hadith:<collection>:<number>` | `hadith:bukhari:756`, `hadith:muslim:1587` |
 | **Fatwa Reference** | `fatwa:<authority>:<id>` | `fatwa:mui:12-2024` |
