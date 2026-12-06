@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>turath-graph — Open Epistemic Knowledge Graph for Sunni Fiqh</title>
+    <script type="module" crossorigin src="./assets/index-BFEkTLvE.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CkbiQeoj.css">
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">تُراث</div>
+          <div>
+            <h1>turath-graph <span class="version-pill">v0.2.0</span></h1>
+            <p class="subtitle">
+              Open Epistemic Knowledge Graph — Matan → Syarah → Hasyiyah, Tarjih Hierarchy &amp; Comparative Fiqh
+            </p>
+          </div>
+        </div>
+        <div class="topbar-meta">
+          <div id="stats-bar" class="stats-bar" aria-live="polite"></div>
+          <div class="exports-bar" aria-label="Open Graph Downloads">
+            <span class="exports-label">Exports:</span>
+            <a class="export-link" href="./exports/turath-graph.sqlite" download>SQLite</a>
+            <a class="export-link" href="./exports/turath-graph.graphml" download>GraphML</a>
+            <a class="export-link" href="./exports/turath-graph.jsonld" download>JSON-LD</a>
+            <a class="export-link" href="./exports/turath-graph.json" download>JSON</a>
+            <a
+              class="export-link export-link-gh"
+              href="https://github.com/ridloabelian/turath-graph"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+          </div>
+        </div>
+        <nav class="main-tabs" role="tablist" aria-label="Primary Views">
+          <button class="tab-btn active" data-tab="graph" role="tab" aria-selected="true">
+            Lineage Graph
+          </button>
+          <button class="tab-btn" data-tab="tarjih" role="tab" aria-selected="false">
+            Tarjih Hierarchy
+          </button>
+          <button class="tab-btn" data-tab="compare" role="tab" aria-selected="false">
+            Compare Mas'alah
+          </button>
+          <button class="tab-btn" data-tab="authors" role="tab" aria-selected="false">
+            Authors &amp; Tabaqat
+          </button>
+        </nav>
+      </header>
+
+      <main class="main-stage">
+        <!-- TAB 1: LINEAGE GRAPH -->
+        <section id="view-graph" class="view-panel active">
+          <aside class="filter-rail">
+            <div class="control-group">
+              <label for="graph-search">Search Book or Author (Latin / العربية)</label>
+              <input
+                id="graph-search"
+                type="search"
+                placeholder="e.g. Minhaj, الام, syafii, hasyiyah bajuri..."
+              />
+            </div>
+
+            <div class="control-group">
+              <label>Madhhab</label>
+              <div id="madhhab-filters" class="pill-group"></div>
+            </div>
+
+            <div class="control-group">
+              <label>Hijri Century Range: <span id="century-label">2 – 15 AH</span></label>
+              <div class="range-row">
+                <input id="century-min" type="range" min="2" max="15" value="2" />
+                <input id="century-max" type="range" min="2" max="15" value="15" />
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label>Book Genre (Type)</label>
+              <div id="book-type-filters" class="checkbox-grid"></div>
+            </div>
+
+            <div class="control-group">
+              <label for="layout-select">Graph Layout</label>
+              <div class="layout-row">
+                <select id="layout-select">
+                  <option value="breadthfirst">Tree (Matan → Hasyiyah)</option>
+                  <option value="chronological">Chronological Lanes (AH)</option>
+                  <option value="cose">Force-Directed (CoSE)</option>
+                </select>
+                <button id="reset-graph-btn" type="button" class="secondary-btn">Reset</button>
+              </div>
+            </div>
+
+            <div class="legend-box">
+              <h3>Edge Semantics</h3>
+              <div id="edge-legend" class="legend-list"></div>
+            </div>
+          </aside>
+
+          <div class="canvas-wrap">
+            <div id="cy" class="cy-canvas" aria-label="Interactive Fiqh Book Lineage Graph"></div>
+            <div id="canvas-status" class="canvas-status"></div>
+          </div>
+
+          <aside id="inspector-panel" class="inspector-panel">
+            <div class="inspector-empty">
+              <h2>Select a Book Node</h2>
+              <p>
+                Click any kitab node to highlight its complete <strong>Matan ↔ Syarah ↔ Hasyiyah</strong>
+                lineage, trace paths to another book, inspect Hijri dates, and verify bibliographic sources.
+              </p>
+            </div>
+          </aside>
+        </section>
+
+        <!-- TAB 2: TARJIH HIERARCHY -->
+        <section id="view-tarjih" class="view-panel">
+          <div class="tarjih-container">
+            <div class="tarjih-header-row">
+              <h2>Madhhab Tarjih &amp; Mu'tamad Authority Hierarchies</h2>
+              <div id="tarjih-madhhab-pills" class="pill-group"></div>
+            </div>
+            <div id="tarjih-content" class="tarjih-content"></div>
+          </div>
+        </section>
+
+        <!-- TAB 3: COMPARE MAS'ALAH -->
+        <section id="view-compare" class="view-panel">
+          <div class="compare-layout">
+            <aside class="masalah-sidebar">
+              <div class="control-group">
+                <label for="masalah-search">Search Mas'alah (Latin / العربية / ID)</label>
+                <input
+                  id="masalah-search"
+                  type="search"
+                  placeholder="e.g. wakaf, umrah, الصلاه, qadim..."
+                />
+              </div>
+              <div class="control-group">
+                <label for="topic-filter">Filter by Topic</label>
+                <select id="topic-filter"></select>
+              </div>
+              <div id="masalah-list" class="masalah-list"></div>
+            </aside>
+            <div id="masalah-detail" class="masalah-detail"></div>
+          </div>
+        </section>
+
+        <!-- TAB 4: AUTHORS & TABAQAT -->
+        <section id="view-authors" class="view-panel">
+          <div class="compare-layout">
+            <aside class="masalah-sidebar">
+              <div class="control-group">
+                <label for="author-search">Search Jurist (Latin / العربية)</label>
+                <input
+                  id="author-search"
+                  type="search"
+                  placeholder="e.g. Nawawi, النووي, Ibn Abidin, Khalil..."
+                />
+              </div>
+              <div class="control-group">
+                <label>Madhhab</label>
+                <div id="author-madhhab-filters" class="pill-group"></div>
+              </div>
+              <div id="author-list" class="masalah-list"></div>
+            </aside>
+            <div id="author-detail" class="masalah-detail"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
